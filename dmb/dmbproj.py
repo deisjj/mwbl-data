@@ -7,6 +7,9 @@ from a completed MLB season, with probability bands.
 Usage
   python3 dmbproj.py --year 2026 --teams Havana,Onett --out proj.csv
   python3 dmbproj.py --year 2026 --players "Randy Arozarena,Steven Kwan" --out proj.csv
+  python3 dmbproj.py --year 2026 --players "Alex Bregman" --mlbam 571970 --out fa.csv
+  Players not on an MWBL roster (auction free agents) are projected too, with team "FA".
+  If a free agent's name matches several MLB players, pass his MLBAM id with --mlbam.
 
 Inputs (directory --data, default ./mwbl/dmb):
   ratings_history.txt   DMB ratings from MWBL roster pages, one line per player-season:
@@ -147,6 +150,7 @@ def main():
     ap.add_argument('--year', type=int, required=True, help='completed MLB season driving the new disk')
     ap.add_argument('--teams', default=''); ap.add_argument('--players', default='')
     ap.add_argument('--data', default='mwbl/dmb'); ap.add_argument('--out', default='dmb_projections.csv')
+    ap.add_argument('--mlbam', default='', help='comma-separated MLBAM ids to project (e.g. free agents with ambiguous names)')
     ap.add_argument('--roster-dir', default='', help='use contracts.csv/war.csv from this folder instead of downloading <year>/ from the repo')
     a = ap.parse_args(); Y = a.year; D = a.data
     fld, oaa, arm, frv = load_mlb(range(Y - 7, Y + 1), f'{D}/cache')
@@ -191,11 +195,27 @@ def main():
         if bad: sys.exit(f'unknown team(s) {bad}; teams in {Y}/contracts.csv: {sorted(con.Team.dropna().unique())}')
         con = con[con.Team.isin(want)]
         print(f'roster {src}contracts.csv: ' + ', '.join(f'{t} {n}' for t, n in con.Team.value_counts().sort_index().items()), file=sys.stderr)
-    if a.players: con = con[con.Name.map(norm).isin([norm(x) for x in a.players.split(',')])]
+    extra = []  # free agents: requested players who aren't on any MWBL roster
+    if a.players:
+        want = [x.strip() for x in a.players.split(',') if x.strip()]
+        on = set(con.Name.map(norm)); con = con[con.Name.map(norm).isin([norm(x) for x in want])]
+        mlb = fld[fld.year >= Y - 1].assign(nn=fld.name.map(norm))
+        for x in want:
+            if norm(x) in on: continue
+            ids = sorted(mlb[mlb.nn == norm(x)].pid.unique())
+            if len(ids) == 1: extra.append(int(ids[0]))
+            elif not ids: print(f'no MLB fielding found for {x}; skipped', file=sys.stderr)
+            else: sys.exit(f'{x} matches several MLB players {ids}; pass the right one with --mlbam')
+    if a.mlbam: extra += [int(i) for i in a.mlbam.split(',') if i.strip()]
     last = fld.assign(nn=fld.name.map(norm)).sort_values('year').drop_duplicates('nn', keep='last')[['nn', 'pid']]
     con = con.assign(nn=con.Name.map(norm)).merge(last, on='nn', how='left')
     con['pid'] = pd.to_numeric(con.mlbam, errors='coerce').fillna(con.pid)
     tg = con.dropna(subset=['pid']).rename(columns={'Name': 'name'})[['name', 'Team', 'pid']]; tg['pid'] = tg.pid.astype(int)
+    nm = fld.sort_values('year').drop_duplicates('pid', keep='last').set_index('pid').name
+    fa = [dict(name=nm.get(i, str(i)), Team='FA', pid=i) for i in extra if i not in set(tg.pid)]
+    if fa:
+        tg = pd.concat([tg, pd.DataFrame(fa)], ignore_index=True)
+        print('free agents: ' + ', '.join(f"{r['name']} ({r['pid']})" for r in fa), file=sys.stderr)
     hp = pinn[(pinn.year == Y) & pinn.pid.isin(tg.pid) & (pinn.pinn > 0)]
     out, calib = [], {}
 
