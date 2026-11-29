@@ -1,0 +1,2422 @@
+25|Luisangel Acuna|23|2b|2b:Vg/71 3b:Vg/98 ss:Av/93 cf:Av/99 OF:Fr
+25|Adael Amador|22|2b|2b:Fr/123
+25|Miguel Andujar|30|3b|1b:Pr/97 3b:Pr/83 lf:Pr/52 rf:Pr/52 OF:Av
+25|Andrew Benintendi|30|lf|lf:Fr/175 OF:Av
+25|Willi Castro|28|2b|2b:Fr/47 3b:Fr/145 ss:Pr/138 lf:Av/141 cf:Fr/141 rf:Av/141 OF:Av
+25|Griffin Conine|27|lf|lf:Av/65 rf:Av/65 OF:Fr
+25|Rafael Devers|28|dh|1b:Av/124 3b:Fr/98
+25|Drew Gilbert|24|rf|lf:Av/46 cf:Fr/46 rf:Av/46 OF:Av
+25|Kyle Isbel|28|cf|cf:Vg/25 OF:Av
+25|Trevor Larnach|28|dh|lf:Av/12 rf:Av/12 OF:Fr
+25|Brooks Lee|24|ss|2b:Av/170 3b:Av/43 ss:Fr/110
+25|Francisco Lindor|31|ss|ss:Av/90
+25|Jake McCarthy|27|lf|lf:Vg/3 cf:Av/3 rf:Vg/3 OF:Fr
+25|Zach McKinstry|30|3b|2b:Av/128 3b:Av/102 ss:Av/115 lf:Vg/42 rf:Vg/42 OF:Av
+25|Ryan Mountcastle|28|1b|1b:Av/12
+25|Tyler O'Neill|30|rf|lf:Fr/161 rf:Fr/161 OF:Vg
+25|Geraldo Perdomo|25|ss|ss:Av/120
+25|Salvador Perez|35|c|c:Fr/0 1b:Pr/86 Cthr:Ex PB:1
+25|Blake Perkins|28|cf|cf:Vg/80 OF:Vg
+25|Keibert Ruiz|26|c|c:Av/77 Cthr:Av PB:1
+25|Javier Sanoja|22|3b|2b:Vg/58 3b:Vg/88 ss:Av/104 lf:Fr/53 cf:Pr/53 OF:Av
+25|Dominic Smith|30|1b|1b:Av/51
+25|Austin Wynns|34|c|c:Fr/83 1b:Pr/99 Cthr:Av PB:3
+25|Willy Adames|29|ss|ss:Av/109
+25|Michael Busch|27|1b|1b:Av/64
+25|Michael Conforto|32|lf|lf:Fr/168 OF:Vg
+25|Ke'Bryan Hayes|28|3b|3b:Ex/35
+25|Tyler Heineman|34|c|c:Vg/221 Cthr:Fr PB:0
+25|Ryan Jeffers|28|c|c:Av/101 Cthr:Av PB:2
+25|Jake Mangum|29|lf|lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Pr
+25|Brice Matthews|23|2b|2b:Av/108
+25|Max P. Muncy|22|3b|2b:Av/181 3b:Av/163 ss:Fr/89
+25|Brandon Nimmo|32|lf|lf:Av/32 cf:Av/32 OF:Av
+25|Bryan Reynolds|30|rf|rf:Av/68 OF:Pr
+25|Victor Robles|28|rf|cf:Fr/50 rf:Av/50 OF:Fr
+25|Josh Smith|27|ss|1b:Vg/96 2b:Av/96 3b:Av/71 ss:Fr/109 lf:Fr/75 cf:Pr/75 rf:Fr/75 OF:Av
+25|Sal Stewart|21|1b|1b:Av/119 3b:Fr/93
+25|Ildemaro Vargas|33|2b|1b:Vg/84 2b:Av/79 3b:Vg/114 ss:Fr/100
+25|Miguel Vargas|25|3b|1b:Av/81 3b:Fr/140 lf:Pr/100 OF:Fr
+25|Connor Wong|29|c|c:Vg/163 Cthr:Av PB:2
+25|Randy Arozarena|30|lf|lf:Av/138 OF:Vg
+25|Addison Barger|25|3b|3b:Av/94 rf:Fr/227 OF:Ex
+25|Lawrence Butler|24|rf|cf:Av/46 rf:Vg/46 OF:Fr
+25|Byron Buxton|31|cf|cf:Av/59 OF:Fr
+25|Yandy Diaz|33|dh|1b:Fr/38
+25|Christian Encarnacn-Stran|25|1b|1b:Av/137 3b:Fr/125
+25|Yanquiel Fernandez|22|dh|lf:Fr/177 rf:Fr/177 OF:Ex
+25|Maikel Garcia|25|3b|2b:Av/87 3b:Vg/56 ss:Av/102 cf:Av/93 rf:Av/93 OF:Av
+25|Darell Hernaiz|23|ss|2b:Av/112 3b:Av/106 ss:Fr/86
+25|Leo Jimenez|24|2b|2b:Av/85 ss:Av/99
+25|Alejandro Kirk|26|c|c:Av/129 Cthr:Vg PB:2
+25|Gavin Lux|27|dh|2b:Fr/128 3b:Fr/110 lf:Pr/199 OF:Av
+25|Martin Maldonado|38|c|c:Av/72 Cthr:Fr PB:7
+25|Ronny Mauricio|24|3b|2b:Vg/140 3b:Vg/88 ss:Av/96
+25|MJ Melendez|26|lf|lf:Fr/73 rf:Fr/73 OF:Vg
+25|Bo Naylor|25|c|c:Av/102 Cthr:Av PB:1
+25|Tyler Soderstrom|23|lf|1b:Fr/141 lf:Vg/69 OF:Av
+25|Giancarlo Stanton|35|dh|lf:Pr/156 rf:Pr/156 OF:Pr
+25|Alek Thomas|25|cf|cf:Av/77 OF:Av
+25|Spencer Torkelson|25|1b|1b:Av/74
+25|Bobby Witt|25|ss|ss:Ex/72
+25|Junior Caminero|21|3b|3b:Fr/152
+25|Colton Cowser|25|cf|lf:Vg/80 cf:Av/80 rf:Vg/80 OF:Pr
+25|Romy Gonzalez|28|1b|1b:Av/170 2b:Fr/123 3b:Fr/164
+25|Riley Greene|24|lf|lf:Vg/58 cf:Av/58 rf:Vg/58 OF:Av
+25|Vladimir Guerrero|26|1b|1b:Av/159
+25|Gunnar Henderson|24|ss|ss:Av/57
+25|Ivan Herrera|25|dh|c:Ex/112 lf:Pr/94 OF:Fr Cthr:Pr PB:4
+25|Jeremiah Jackson|25|rf|3b:Av/141 rf:Av/114 OF:Pr
+25|Christian Koss|27|2b|2b:Vg/105 3b:Vg/123 ss:Av/118
+25|Wyatt Langford|23|lf|lf:Ex/55 cf:Vg/55 OF:Vg
+25|Jung Hoo Lee|26|cf|cf:Fr/78 OF:Av
+25|Manny Machado|32|3b|3b:Av/121
+25|Miles Mastrobuoni|29|3b|1b:Av/98 2b:Av/115 3b:Fr/68 lf:Vg/77 rf:Vg/77 OF:Fr
+25|Zach Neto|24|ss|ss:Av/89
+25|Pedro Pages|26|c|c:Av/88 1b:Pr/99 2b:Pr/99 Cthr:Av PB:4
+25|Edgar Quero|22|c|c:Fr/51 Cthr:Pr PB:0
+25|Rob Refsnyder|34|rf|lf:Av/117 rf:Av/117 OF:Av
+25|Colby Thomas|24|rf|lf:Fr/46 cf:Fr/46 rf:Fr/46 OF:Av
+25|Kyle Tucker|28|rf|rf:Av/97 OF:Av
+25|Ozzie Albies|28|2b|2b:Av/22
+25|Nolan Arenado|34|3b|3b:Vg/49
+25|Kerry Carpenter|27|rf|lf:Av/180 rf:Av/180 OF:Av
+25|Billy Cook|26|cf|cf:Vg/98 rf:Vg/98 OF:Vg
+25|Yainer Diaz|26|c|c:Av/39 Cthr:Av PB:3
+25|Brenton Doyle|27|cf|cf:Vg/44 OF:Vg
+25|Jose Fermin|26|2b|2b:Av/81 3b:Av/96 lf:Fr/95 rf:Fr/95 OF:Av
+25|Ian Happ|30|lf|lf:Vg/28 OF:Vg
+25|Austin Hays|29|lf|lf:Av/199 OF:Vg
+25|Jose Herrera|28|c|c:Av/89 Cthr:Av PB:1
+25|Jose Iglesias|35|2b|2b:Fr/64 3b:Av/106 ss:Fr/101 lf:Fr/100 OF:Pr
+25|Jahmai Jones|27|dh|lf:Pr/168 rf:Pr/168 OF:Av
+25|Reese McGuire|30|c|c:Fr/63 Cthr:Av PB:0
+25|Andruw Monasterio|28|ss|1b:Av/96 2b:Av/86 3b:Av/90 ss:Fr/83 lf:Av/100 OF:Fr
+25|Nasim Nunez|24|ss|2b:Ex/82 ss:Ex/74 cf:Av/99 OF:Fr
+25|Ryan O'Hearn|31|1b|1b:Vg/174 lf:Fr/67 rf:Fr/67 OF:Fr
+25|Richie Palacios|28|2b|1b:Av/147 2b:Av/114 lf:Fr/93 rf:Fr/93 OF:Av
+25|Ezequiel Tovar|23|ss|ss:Vg/96
+25|Jacob Young|25|cf|cf:Ex/0 OF:Vg
+25|Javier Baez|32|ss|2b:Vg/92 3b:Av/90 ss:Av/154 cf:Vg/19 OF:Fr
+25|Tyler Black|24|1b|1b:Av/132 lf:Av/100 OF:Av
+25|Alec Bohm|28|3b|1b:Av/77 3b:Av/51
+25|Xavier Edwards|25|2b|2b:Av/71 ss:Fr/149
+25|Santiago Espinal|30|3b|1b:Av/97 2b:Av/106 3b:Av/23 ss:Fr/99 lf:Fr/221 rf:Fr/221 OF:Av
+25|Mitch Garver|34|c|c:Av/109 Cthr:Fr PB:1
+25|Austin Hedges|32|c|c:Pr/32 Cthr:Vg PB:0
+25|Aaron Judge|33|rf|rf:Av/42 OF:Ex
+25|Brandon Lowe|30|2b|1b:Av/96 2b:Fr/103
+25|Josh Lowe|27|rf|rf:Av/45 OF:Av
+25|Kyle Manzardo|24|dh|1b:Av/167
+25|Starling Marte|36|dh|lf:Pr/87 rf:Pr/87 OF:Av
+25|Cedric Mullins|30|cf|cf:Av/80 OF:Pr
+25|Yohel Pozo|28|c|c:Av/200 1b:Pr/97 Cthr:Pr PB:5
+25|Marcus Semien|34|2b|2b:Vg/26
+25|Lane Thomas|29|cf|cf:Fr/95 rf:Av/95 OF:Av
+25|Joey Wiemer|26|rf|lf:Vg/70 rf:Vg/70 OF:Av
+25|Jacob T. Wilson|23|ss|ss:Fr/87
+25|Nick Yorke|23|2b|1b:Av/94 2b:Av/78 3b:Fr/99 rf:Av/95 OF:Av
+25|Samuel Basallo|20|c|c:Vg/122 1b:Fr/96 Cthr:Ex PB:3
+25|Evan Carter|22|cf|cf:Vg/8 OF:Fr
+25|Jackson Chourio|21|cf|lf:Vg/58 cf:Av/58 rf:Vg/58 OF:Fr
+25|Jasson Dominguez|22|lf|lf:Fr/92 OF:Pr
+25|Liam Hicks|26|c|c:Av/76 1b:Pr/97 Cthr:Pr PB:3
+25|Keston Hiura|28|1b|1b:Fr/184
+25|Jackson Holliday|21|2b|2b:Fr/120 ss:Fr/89
+25|Ha-Seong Kim|29|ss|2b:Vg/91 ss:Av/28
+25|Heston Kjerstad|26|lf|lf:Fr/26 rf:Fr/26 OF:Fr
+25|Ramon Laureano|30|lf|lf:Fr/218 cf:Fr/218 rf:Fr/218 OF:Vg
+25|Matt McLain|25|2b|2b:Av/78 ss:Av/115
+25|Alejandro Osuna|22|lf|lf:Vg/22 cf:Av/22 rf:Vg/22 OF:Fr
+25|Agustin Ramirez|23|c|c:Fr/244 Cthr:Pr PB:13
+25|Brayan Rocchio|24|ss|2b:Av/126 ss:Av/156
+25|Endy Rodriguez|25|1b|c:Vg/150 1b:Fr/152 Cthr:Av PB:3
+25|Dalton Rushing|24|c|c:Ex/61 1b:Fr/94 Cthr:Vg PB:3
+25|Thomas Saggese|23|2b|2b:Av/142 3b:Av/116 ss:Fr/76
+25|Matt Shaw|23|3b|2b:Fr/99 3b:Av/64
+25|George Valera|24|dh|rf:Fr/94 OF:Av
+25|Mark Vientos|25|3b|1b:Av/95 3b:Pr/138
+25|Cole Young|21|2b|2b:Av/101
+25|Brooks Baldwin|24|lf|2b:Av/91 3b:Av/122 ss:Fr/91 lf:Av/300 cf:Fr/300 rf:Av/300 OF:Av
+25|Drake Baldwin|24|c|c:Ex/74 Cthr:Fr PB:2
+25|Elly De La Cruz|23|ss|ss:Av/187
+25|Bryce Eldridge|20|dh|1b:Av/93
+25|Ty France|30|1b|1b:Av/62
+25|Jhostynxon Garcia|22|rf|lf:Av/95 rf:Av/95 OF:Av
+25|Zack Gelof|25|2b|2b:Av/80
+25|Paul Goldschmidt|37|1b|1b:Av/93
+25|Sam Haggerty|31|lf|2b:Fr/98 lf:Fr/46 cf:Pr/46 rf:Fr/46 OF:Av
+25|Jarred Kelenic|25|rf|lf:Av/229 rf:Av/229 OF:Fr
+25|Otto Kemp|25|3b|1b:Av/106 2b:Pr/138 3b:Pr/158 lf:Av/87 OF:Av
+25|Nick Loftin|26|lf|1b:Vg/97 2b:Ex/82 3b:Ex/95 lf:Fr/58 OF:Av
+25|Nathan Lukes|30|rf|lf:Av/74 cf:Av/74 rf:Av/74 OF:Vg
+25|Rafael Marchan|26|c|c:Fr/101 Cthr:Av PB:3
+25|Dane Myers|29|cf|lf:Av/112 cf:Av/112 rf:Av/112 OF:Av
+25|Connor Norby|25|3b|3b:Fr/127
+25|James Outman|28|cf|lf:Av/97 cf:Av/97 rf:Av/97 OF:Av
+25|Isaac Paredes|26|3b|3b:Fr/68
+25|Everson Pereira|24|cf|cf:Fr/67 rf:Av/67 OF:Av
+25|Cam Smith|22|rf|rf:Vg/66 OF:Vg
+25|George Springer|35|dh|lf:Fr/102 cf:Fr/102 rf:Fr/102 OF:Fr
+25|Kyle Stowers|27|lf|lf:Av/37 cf:Fr/37 rf:Av/37 OF:Vg
+25|Ramon Urias|31|3b|1b:Av/97 2b:Av/63 3b:Vg/58
+25|Jordan Westburg|26|3b|2b:Fr/72 3b:Av/72
+25|Joey Bart|28|c|c:Av/72 Cthr:Av PB:3
+25|Dylan Beavers|23|lf|lf:Av/282 rf:Av/282 OF:Vg
+25|Dylan Carlson|26|lf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Av
+25|Elias Diaz|34|c|c:Vg/164 Cthr:Vg PB:1
+25|Tommy Edman|30|2b|2b:Vg/28 3b:Vg/95 cf:Av/64 OF:Av
+25|Kyle Farmer|34|2b|1b:Vg/140 2b:Fr/52 3b:Av/107 ss:Fr/101
+25|Max Kepler|32|lf|lf:Av/40 cf:Av/40 rf:Av/40 OF:Fr
+25|Isiah Kiner-Falefa|30|ss|2b:Vg/95 3b:Vg/104 ss:Av/74
+25|Andrew McCutchen|38|dh|lf:Fr/88 rf:Fr/88 OF:Pr
+25|Colson Montgomery|23|ss|3b:Vg/111 ss:Vg/76
+25|Luke Raley|30|rf|1b:Fr/134 lf:Av/134 cf:Fr/134 rf:Av/134 OF:Ex
+25|Luis Rengifo|28|2b|2b:Fr/76 3b:Fr/140 lf:Av/96 rf:Av/96 OF:Av
+25|Gary Sanchez|32|c|c:Av/176 Cthr:Fr PB:3
+25|Carlos Santana|39|1b|1b:Vg/45
+25|Max Schuemann|28|2b|2b:Av/84 3b:Vg/76 ss:Av/122 lf:Fr/90 cf:Pr/90 rf:Fr/90 OF:Av
+25|Gavin Sheets|29|lf|1b:Av/121 lf:Fr/87 OF:Av
+25|Jorge Soler|33|rf|rf:Pr/37 OF:Fr
+25|Jack Suwinski|26|cf|lf:Av/82 cf:Av/82 rf:Av/82 OF:Av
+25|Tyrone Taylor|31|cf|lf:Ex/66 cf:Vg/66 rf:Ex/66 OF:Vg
+25|Eli White|31|rf|1b:Fr/98 lf:Vg/64 cf:Av/64 rf:Vg/64 OF:Ex
+25|Jonathan Aranda|27|1b|1b:Av/117
+25|Ryan Bliss|25|2b|2b:Vg/80
+25|Tyler Callihan|25|lf|2b:Av/99 lf:Fr/97 OF:Av
+25|Triston Casas|25|1b|1b:Fr/123
+25|Carlos Correa|30|ss|3b:Vg/76 ss:Av/120
+25|Dylan Crews|23|rf|cf:Av/300 rf:Vg/300 OF:Av
+25|Henry Davis|25|c|c:Fr/61 Cthr:Vg PB:1
+25|Nick Fortes|28|c|c:Vg/166 Cthr:Fr PB:4
+25|Tyler Freeman|26|rf|2b:Pr/110 rf:Fr/78 OF:Fr
+25|Randal Grichuk|33|dh|lf:Fr/121 cf:Fr/121 rf:Fr/121 OF:Ex
+25|Kyle Karros|22|3b|3b:Vg/68
+25|Daylen Lile|22|rf|lf:Fr/55 rf:Fr/55 OF:Fr
+25|Brandon Lockridge|28|lf|lf:Av/154 cf:Av/154 rf:Av/154 OF:Vg
+25|Jorge Mateo|30|cf|2b:Fr/144 3b:Fr/100 ss:Fr/140 lf:Av/139 cf:Fr/139 OF:Av
+25|Garrett Mitchell|26|cf|cf:Vg/64 OF:Av
+25|Max Muncy|34|3b|3b:Av/136
+25|Matt Olson|31|1b|1b:Ex/66
+25|Joey Ortiz|26|ss|ss:Vg/75
+25|Ceddanne Rafaela|24|cf|2b:Av/155 cf:Ex/128 OF:Vg
+25|Austin Slater|32|rf|lf:Av/169 cf:Av/169 rf:Av/169 OF:Ex
+25|Pavin Smith|29|dh|1b:Pr/82
+25|Tyler Stephenson|28|c|c:Fr/51 Cthr:Av PB:1
+25|Brice Turang|25|2b|2b:Vg/94 ss:Av/133
+25|Matt Vierling|28|cf|3b:Av/100 lf:Av/59 cf:Av/59 rf:Av/59 OF:Av
+25|Eric Wagaman|27|1b|1b:Av/211 3b:Fr/99 lf:Av/76 rf:Av/76 OF:Vg
+25|Christian Yelich|33|dh|lf:Av/130 OF:Av
+25|Wilyer Abreu|26|rf|rf:Ex/187 OF:Ex
+25|Riley Adams|29|c|c:Vg/101 Cthr:Av PB:2
+25|Kristian Campbell|23|2b|2b:Fr/195 lf:Av/86 cf:Fr/86 OF:Av
+25|Jazz Chisholm|27|2b|2b:Vg/193 3b:Vg/157
+25|Nathan Church|24|cf|lf:Vg/115 cf:Vg/115 rf:Vg/115 OF:Ex
+25|Denzel Clarke|25|cf|cf:Vg/133 OF:Pr
+25|Kody Clemens|29|1b|1b:Ex/20 2b:Av/93 lf:Av/76 rf:Av/76 OF:Av
+25|Willson Contreras|33|1b|1b:Av/147
+25|Nico Hoerner|28|2b|2b:Ex/42 ss:Vg/93
+25|Andy Ibanez|32|3b|1b:Vg/97 2b:Ex/94 3b:Ex/91
+25|Jace Jung|24|3b|3b:Fr/89
+25|Steven Kwan|27|lf|lf:Ex/205 OF:Vg
+25|Noelvi Marte|23|rf|3b:Pr/144 cf:Fr/11 rf:Fr/11 OF:Ex
+25|Angel Martinez|23|cf|2b:Fr/191 lf:Av/180 cf:Fr/180 rf:Av/180 OF:Fr
+25|Marcelo Mayer|22|3b|2b:Av/89 3b:Av/70 ss:Fr/112
+25|Jake Meyers|29|cf|cf:Vg/37 OF:Fr
+25|Gabriel Moreno|25|c|c:Av/26 Cthr:Vg PB:2
+25|Sean Murphy|30|c|c:Av/43 Cthr:Av PB:1
+25|Jeremy Pena|27|ss|ss:Vg/87
+25|Ben Rice|26|dh|c:Pr/111 1b:Fr/138 Cthr:Av PB:8
+25|Davis Schneider|26|lf|2b:Av/74 lf:Vg/164 OF:Fr
+25|Myles Straw|30|cf|lf:Ex/45 cf:Vg/45 rf:Ex/45 OF:Fr
+25|Nick Allen|26|ss|2b:Vg/116 ss:Vg/50
+25|William Contreras|27|c|c:Av/73 Cthr:Ex PB:2
+25|Brendan Donovan|28|2b|2b:Av/63 ss:Fr/92 lf:Av/70 OF:Av
+25|Wilmer Flores|33|dh|1b:Av/58 3b:Fr/98
+25|Trent Grisham|28|cf|cf:Fr/62 OF:Fr
+25|Enrique Hernandez|33|3b|1b:Vg/66 2b:Av/108 3b:Av/117 lf:Vg/150 cf:Av/150 OF:Av
+25|Luke Maile|34|c|c:Fr/71 Cthr:Vg PB:5
+25|Vinnie Pasquantino|27|1b|1b:Av/67
+25|Graham Pauley|24|3b|1b:Vg/94 2b:Vg/95 3b:Ex/54
+25|Jorge Polanco|31|dh|2b:Fr/43 3b:Fr/91
+25|Julio Y. Rodriguez|24|cf|cf:Vg/77 OF:Av
+25|Brent Rooker|30|dh|lf:Pr/136 rf:Pr/136 OF:Fr
+25|Dansby Swanson|31|ss|ss:Vg/79
+25|Michael A. Taylor|34|cf|lf:Ex/107 cf:Vg/107 rf:Ex/107 OF:Av
+25|Matt Thaiss|30|c|c:Av/170 1b:Pr/99 Cthr:Fr PB:2
+25|Taylor Ward|31|lf|lf:Vg/109 OF:Pr
+25|Pete Alonso|30|1b|1b:Fr/131
+25|Orlando Arcia|30|ss|1b:Av/85 2b:Av/103 3b:Vg/129 ss:Av/118
+25|Zach Cole|24|rf|lf:Av/77 cf:Fr/77 rf:Av/77 OF:Av
+25|Adrian Del Castillo|25|dh|c:Av/93 Cthr:Fr PB:4
+25|Adam Frazier|33|2b|2b:Av/23 3b:Av/93 lf:Av/177 rf:Av/177 OF:Fr
+25|Sal Frelick|25|rf|cf:Av/83 rf:Vg/83 OF:Fr
+25|Tyler Locklear|24|1b|1b:Fr/83
+25|Otto Lopez|26|ss|2b:Ex/96 ss:Vg/106
+25|Coby Mayo|23|1b|1b:Av/33 3b:Pr/117
+25|Ryan McMahon|30|3b|3b:Vg/66
+25|Jeff McNeil|33|2b|1b:Fr/100 2b:Av/107 lf:Av/108 cf:Fr/108 rf:Av/108 OF:Pr
+25|Christian Moore|22|2b|2b:Fr/108
+25|Heliot Ramos|25|lf|lf:Av/256 OF:Vg
+25|Will Smith|30|c|c:Av/63 Cthr:Av PB:1
+25|Donovan Solano|37|1b|1b:Av/25 2b:Pr/98 3b:Fr/100
+25|Michael Toglia|26|1b|1b:Av/67
+25|C.J. Abrams|24|ss|ss:Fr/159
+25|Ronald Acuna|27|rf|rf:Pr/99 OF:Vg
+25|Kevin Alcantara|22|cf|lf:Av/93 cf:Av/93 rf:Av/93 OF:Av
+25|Luis Arraez|28|1b|1b:Av/22 2b:Pr/84
+25|Moises Ballesteros|21|dh|c:Av/99 1b:Av/100 Cthr:Fr PB:4
+25|Brett Baty|25|3b|2b:Av/78 3b:Av/87
+25|Jose Caballero|28|ss|2b:Vg/207 3b:Vg/96 ss:Vg/101 lf:Av/121 cf:Av/121 rf:Av/121 OF:Vg
+25|Owen Caissie|22|rf|lf:Av/90 rf:Av/90 OF:Av
+25|Chase DeLauter|23|cf|lf:Fr/95 cf:Pr/95 rf:Fr/95 OF:Vg
+25|Zach Dezenzo|25|lf|1b:Pr/97 lf:Av/131 rf:Av/131 OF:Fr
+25|Luis V. Garcia|25|2b|1b:Av/97 2b:Fr/82
+25|Nolan Jones|27|rf|lf:Fr/38 cf:Pr/38 rf:Fr/38 OF:Av
+25|Chase Meidroth|23|ss|2b:Av/101 ss:Fr/157
+25|J.T. Realmuto|34|c|c:Fr/69 Cthr:Vg PB:1
+25|Adley Rutschman|27|c|c:Av/53 Cthr:Av PB:1
+25|Victor Scott|24|cf|lf:Ex/148 cf:Ex/148 rf:Ex/148 OF:Fr
+25|Trevor Story|32|ss|ss:Av/125
+25|Cody Bellinger|29|lf|1b:Av/95 lf:Vg/82 cf:Av/82 rf:Vg/82 OF:Ex
+25|Alex Bregman|31|3b|3b:Av/86
+25|Isaac Collins|27|lf|2b:Fr/100 3b:Fr/100 lf:Av/237 rf:Av/237 OF:Av
+25|Jarren Duran|28|lf|lf:Vg/194 cf:Av/194 rf:Vg/194 OF:Av
+25|J.C. Escarra|30|c|c:Fr/136 1b:Pr/98 3b:Pr/100 Cthr:Fr PB:1
+25|Hunter Feduccia|28|c|c:Av/53 Cthr:Fr PB:1
+25|Rafael Flores|24|1b|c:Av/98 1b:Fr/93 Cthr:Av PB:4
+25|Bryce Harper|32|1b|1b:Vg/34
+25|Spencer Horwitz|27|1b|1b:Av/96 2b:Pr/100
+25|C.J. Kayfus|23|rf|1b:Av/156 rf:Av/59 OF:Vg
+25|Carson Kelly|30|c|c:Fr/36 Cthr:Vg PB:2
+25|Hyeseong Kim|26|2b|2b:Vg/131 ss:Vg/91 cf:Fr/83 OF:Av
+25|Andrew Knizner|30|c|c:Vg/150 Cthr:Av PB:1
+25|Joey Loperfido|26|lf|lf:Av/55 rf:Av/55 OF:Av
+25|Drew Millas|27|c|c:Av/195 Cthr:Av PB:2
+25|Carlos Narvaez|26|c|c:Vg/131 Cthr:Av PB:4
+25|Ryan Ritter|24|ss|2b:Av/79 ss:Av/132
+25|Amed Rosario|29|3b|2b:Pr/126 3b:Pr/141 rf:Fr/97 OF:Fr
+25|Anthony Santander|30|dh|lf:Av/64 rf:Av/64 OF:Av
+25|Corey Seager|31|ss|ss:Vg/49
+25|Will Wagner|26|3b|1b:Av/85 2b:Av/98 3b:Av/115
+25|Matt Wallner|27|rf|rf:Fr/169 OF:Av
+25|Alexander Canario|25|lf|lf:Vg/114 cf:Av/114 rf:Vg/114 OF:Vg
+25|Nate Eaton|28|rf|3b:Pr/85 lf:Fr/73 cf:Fr/73 rf:Fr/73 OF:Ex
+25|Tyler Fitzgerald|27|2b|2b:Av/93 rf:Vg/96 OF:Av
+25|Nolan Gorman|25|3b|1b:Av/92 2b:Fr/84 3b:Fr/128
+25|Robert Hassell|23|cf|lf:Av/65 cf:Fr/65 rf:Av/65 OF:Vg
+25|Brady House|22|3b|3b:Fr/107
+25|Alex Jackson|29|c|c:Av/106 Cthr:Vg PB:3
+25|Korey Lee|26|c|c:Av/83 Cthr:Av PB:3
+25|Dylan Moore|32|2b|1b:Vg/133 2b:Av/113 3b:Vg/117 ss:Av/93 rf:Fr/146 OF:Av
+25|Josh Naylor|28|1b|1b:Av/87
+25|Oswald Peraza|25|3b|1b:Vg/217 2b:Av/111 3b:Vg/72 ss:Av/104
+25|Tommy Pham|37|lf|lf:Av/158 rf:Av/158 OF:Av
+25|Leo Rivas|27|2b|2b:Av/89 3b:Av/99 ss:Fr/92 lf:Av/98 rf:Av/98 OF:Fr
+25|Jesus Sanchez|27|rf|lf:Av/252 cf:Fr/252 rf:Av/252 OF:Ex
+25|Tim Tawa|26|2b|1b:Vg/115 2b:Av/153 3b:Av/97 lf:Av/66 cf:Av/66 rf:Av/66 OF:Av
+25|Kyle Teel|23|c|c:Fr/142 Cthr:Av PB:7
+25|Mike Trout|33|dh|rf:Av/63 OF:Av
+25|Justin Turner|40|1b|1b:Av/96 3b:Fr/93
+25|Zac Veen|23|rf|lf:Av/83 rf:Av/83 OF:Vg
+25|LaMonte Wade|31|1b|1b:Av/156 lf:Fr/74 rf:Fr/74 OF:Av
+25|Drew Waters|26|lf|lf:Av/205 cf:Av/205 rf:Av/205 OF:Ex
+25|Masataka Yoshida|31|dh|lf:Fr/92 rf:Fr/92 OF:Av
+25|Mauricio Dubon|30|2b|1b:Vg/97 2b:Ex/89 3b:Ex/72 ss:Ex/81 lf:Ex/246 cf:Vg/246 rf:Ex/246 OF:Vg
+25|Ezequiel Duran|26|ss|1b:Vg/72 2b:Av/83 3b:Vg/121 ss:Av/91 lf:Av/89 rf:Av/89 OF:Vg
+25|Andres Gimenez|26|2b|2b:Ex/38 ss:Vg/92
+25|Kyle Higashioka|35|c|c:Av/72 Cthr:Fr PB:3
+25|Kameron Misner|27|cf|lf:Vg/169 cf:Av/169 rf:Vg/169 OF:Fr
+25|Mickey Moniak|27|rf|lf:Av/235 cf:Fr/235 rf:Av/235 OF:Pr
+25|Christopher Morel|26|lf|2b:Pr/100 lf:Pr/234 rf:Pr/234 OF:Fr
+25|Lars Nootbaar|27|lf|lf:Av/37 cf:Av/37 rf:Av/37 OF:Av
+25|Liover Peguero|24|ss|1b:Av/89 2b:Fr/91 ss:Fr/80
+25|Austin Riley|28|3b|3b:Fr/130
+25|Luis Robert|27|cf|cf:Av/29 OF:Av
+25|Alan Roden|25|lf|lf:Av/91 cf:Fr/91 rf:Av/91 OF:Vg
+25|Jake Rogers|30|c|c:Av/155 Cthr:Av PB:1
+25|Johan Rojas|24|cf|cf:Vg/139 OF:Ex
+25|Lenyn Sosa|25|2b|1b:Av/125 2b:Fr/190 3b:Fr/96
+25|Jacob Stallings|35|c|c:Av/188 Cthr:Fr PB:4
+25|Seiya Suzuki|30|dh|lf:Av/239 cf:Fr/239 rf:Av/239 OF:Av
+25|Mike Tauchman|34|rf|rf:Av/0 OF:Fr
+25|Abraham Toro|28|1b|1b:Av/108 3b:Fr/134
+25|Jared Triolo|27|ss|1b:Ex/77 2b:Vg/84 3b:Vg/88 ss:Av/129
+25|Daulton Varsho|28|cf|cf:Ex/57 OF:Av
+25|Christian Walker|34|1b|1b:Vg/89
+25|Blaze Alexander|26|3b|2b:Av/77 3b:Av/124 lf:Av/94 cf:Av/94 OF:Ex
+25|Jose Altuve|35|2b|2b:Fr/121 lf:Pr/129 OF:Av
+25|Harrison Bader|31|cf|lf:Vg/106 cf:Vg/106 rf:Vg/106 OF:Av
+25|Jordan Beck|24|lf|lf:Av/89 OF:Av
+25|Dominic Canzone|27|rf|rf:Av/73 OF:Fr
+25|Andres Chaparro|26|1b|1b:Vg/70
+25|Jake Cronenworth|31|2b|1b:Av/83 2b:Fr/160 ss:Pr/84
+25|Dillon Dingler|26|c|c:Av/95 Cthr:Vg PB:0
+25|Jake Fraley|30|rf|lf:Av/182 rf:Av/182 OF:Fr
+25|Rhys Hoskins|32|1b|1b:Av/149
+25|Justyn-Henry Malloy|25|dh|lf:Fr/83 rf:Fr/83 OF:Av
+25|Chas McCormick|30|cf|lf:Vg/42 cf:Av/42 rf:Vg/42 OF:Av
+25|Curtis Mead|24|3b|1b:Av/59 2b:Fr/110 3b:Fr/103
+25|Yoan Moncada|30|3b|3b:Pr/147
+25|Logan O'Hoppe|25|c|c:Fr/92 Cthr:Vg PB:2
+25|Joc Pederson|33|dh|1b:Av/96 rf:Fr/99 OF:Fr
+25|Jurickson Profar|32|lf|lf:Fr/51 OF:Fr
+25|Johnathan Rodriguez|25|rf|lf:Pr/279 rf:Pr/279 OF:Vg
+25|Spencer Steer|27|1b|1b:Vg/40 lf:Fr/85 OF:Av
+25|Jose Tena|24|3b|2b:Pr/118 3b:Pr/129
+25|Austin Wells|25|c|c:Av/42 Cthr:Av PB:2
+25|Masyn Winn|23|ss|ss:Vg/25
+25|Vidal Brujan|27|3b|2b:Fr/98 3b:Fr/136 ss:Pr/91 lf:Vg/89 cf:Vg/89 rf:Vg/89 OF:Av
+25|Jake Burger|29|1b|1b:Av/124
+25|Alec Burleson|26|1b|1b:Av/157 lf:Fr/68 rf:Fr/68 OF:Fr
+25|Nick Castellanos|33|rf|rf:Fr/0 OF:Av
+25|Oneil Cruz|26|cf|cf:Fr/292 OF:Ex
+25|Braxton Fulford|26|c|c:Av/250 Cthr:Av PB:2
+25|Teoscar Hernandez|32|rf|rf:Fr/64 OF:Vg
+25|Shea Langeliers|27|c|c:Av/124 Cthr:Fr PB:4
+25|Royce Lewis|26|3b|3b:Av/93
+25|Brandon Marsh|27|cf|lf:Av/139 cf:Fr/139 rf:Av/139 OF:Vg
+25|Austin Martin|26|lf|2b:Fr/130 lf:Fr/32 cf:Pr/32 OF:Pr
+25|Andy Pages|24|cf|lf:Av/249 cf:Av/249 rf:Av/249 OF:Ex
+25|Miguel Rojas|36|2b|1b:Av/99 2b:Ex/72 3b:Vg/85 ss:Vg/95
+25|Casey Schmitt|26|2b|1b:Av/110 2b:Fr/117 3b:Fr/152 ss:Pr/98
+25|Nick Sogard|27|1b|1b:Av/118 2b:Av/87 3b:Av/92 ss:Fr/100 rf:Av/97 OF:Av
+25|Bryson Stott|27|2b|2b:Vg/37 ss:Av/97
+25|Luis Torrens|29|c|c:Av/105 Cthr:Ex PB:3
+25|Francisco Alvarez|23|c|c:Av/171 Cthr:Av PB:5
+25|Josh Bell|32|dh|1b:Fr/150
+25|Bo Bichette|27|ss|ss:Fr/118
+25|Alex Call|30|rf|lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Fr
+25|Carlos Cortes|28|rf|lf:Av/145 rf:Av/145 OF:Pr
+25|Blaine Crim|28|1b|1b:Av/72
+25|Caleb Durbin|25|3b|2b:Av/120 3b:Av/57 ss:Fr/99
+25|Jerar Encarnacion|27|rf|1b:Av/129 lf:Ex/79 rf:Ex/79 OF:Fr
+25|TJ Friedl|29|cf|cf:Fr/67 OF:Pr
+25|Lourdes Gurriel|31|lf|lf:Av/116 OF:Av
+25|Heriberto Hernandez|25|lf|lf:Av/240 rf:Av/240 OF:Fr
+25|Danny Jansen|30|c|c:Fr/113 Cthr:Av PB:1
+25|Bryce Johnson|29|lf|lf:Vg/56 cf:Vg/56 rf:Vg/56 OF:Av
+25|Troy Johnston|28|1b|1b:Av/78 lf:Av/156 rf:Av/156 OF:Fr
+25|Jacob Melton|24|cf|lf:Vg/59 cf:Av/59 rf:Vg/59 OF:Av
+25|Matt Mervis|27|1b|1b:Fr/99
+25|Rowdy Tellez|30|1b|1b:Fr/90
+25|Bryce Teodosio|26|cf|cf:Av/68 OF:Av
+25|Gleyber Torres|28|2b|2b:Fr/62
+25|Alan Trejo|29|ss|ss:Av/107
+25|Luis Urias|28|2b|2b:Fr/94 3b:Fr/123
+25|Andrew Vaughn|27|1b|1b:Fr/107
+25|Jordan Walker|23|rf|rf:Fr/159 OF:Av
+25|Taylor Walls|28|ss|2b:Ex/94 ss:Vg/57
+25|Jake Bauers|29|1b|1b:Av/99 lf:Fr/231 rf:Fr/231 OF:Av
+25|JJ Bleday|27|cf|lf:Fr/159 cf:Pr/159 rf:Fr/159 OF:Ex
+25|Oswaldo Cabrera|26|3b|1b:Av/99 3b:Av/144
+25|Jimmy Crooks|23|c|c:Fr/79 Cthr:Av PB:5
+25|Paul DeJong|31|3b|1b:Av/98 2b:Av/113 3b:Av/91 ss:Fr/86
+25|Thairo Estrada|29|2b|2b:Av/147
+25|Freddy Fermin|30|c|c:Vg/83 Cthr:Ex PB:3
+25|Eric Haase|32|c|c:Vg/94 Cthr:Av PB:3
+25|Edouard Julien|26|2b|1b:Av/151 2b:Pr/119
+25|Nick Kurtz|22|1b|1b:Av/212
+25|Michael Massey|27|2b|2b:Av/26 lf:Vg/138 OF:Av
+25|Luis Matos|23|rf|lf:Pr/300 cf:Pr/300 rf:Pr/300 OF:Fr
+25|Jackson Merrill|22|cf|cf:Av/29 OF:Av
+25|Juan Soto|26|rf|rf:Fr/33 OF:Av
+25|Jose Trevino|32|c|c:Vg/74 Cthr:Av PB:2
+25|Trea Turner|32|ss|ss:Av/66
+25|Anthony Volpe|24|ss|ss:Av/154
+25|Ben Williamson|24|3b|3b:Av/41
+25|James Wood|22|lf|lf:Av/106 OF:Av
+25|Roman Anthony|21|rf|lf:Vg/91 rf:Vg/91 OF:Vg
+25|Patrick Bailey|26|c|c:Ex/94 Cthr:Vg PB:3
+25|Will Benson|27|rf|lf:Av/106 cf:Av/106 rf:Av/106 OF:Av
+25|Xander Bogaerts|32|ss|ss:Av/82
+25|Victor Caratini|31|c|c:Av/150 1b:Pr/81 Cthr:Pr PB:1
+25|Matt Chapman|32|3b|3b:Vg/108
+25|J.P. Crawford|30|ss|ss:Av/95
+25|Bryan De La Cruz|28|lf|lf:Fr/82 OF:Av
+25|Jonny Deluca|26|cf|cf:Vg/72 OF:Fr
+25|Adolis Garcia|32|rf|rf:Av/61 OF:Ex
+25|David Hamilton|27|2b|2b:Vg/159 ss:Vg/102
+25|Michael Harris|24|cf|cf:Av/21 OF:Ex
+25|Jordan Lawlar|22|3b|2b:Pr/134 3b:Pr/154 ss:Pr/121
+25|Nathaniel Lowe|29|1b|1b:Av/111
+25|Jakob Marsee|24|cf|lf:Vg/62 cf:Av/62 rf:Vg/62 OF:Fr
+25|Ketel Marte|31|2b|2b:Av/89
+25|James McCann|35|c|c:Vg/70 Cthr:Vg PB:0
+25|Parker Meadows|25|cf|cf:Vg/73 OF:Av
+25|Wenceel Perez|25|rf|lf:Av/136 cf:Av/136 rf:Av/136 OF:Fr
+25|Eugenio Suarez|33|3b|1b:Fr/128 3b:Fr/125
+25|Christian Vazquez|34|c|c:Fr/26 Cthr:Av PB:1
+25|Nacho Alvarez|22|3b|3b:Av/61
+25|Yordan Alvarez|28|dh|lf:Pr/152 OF:Av
+25|Miguel Amaya|26|c|c:Fr/85 Cthr:Vg PB:1
+25|Gabriel Arias|25|ss|2b:Vg/66 3b:Av/111 ss:Av/140
+25|Mookie Betts|32|ss|ss:Vg/61
+25|Corbin Carroll|24|rf|cf:Av/27 rf:Vg/27 OF:Fr
+25|Ernie Clement|29|3b|1b:Ex/129 2b:Ex/121 3b:Vg/57 ss:Vg/106
+25|Pete Crow-Armstrong|23|cf|cf:Ex/39 OF:Ex
+25|Harry Ford|22|c|c:Vg/97 Cthr:Av PB:4
+25|Freddie Freeman|35|1b|1b:Av/47
+25|Hunter Goodman|25|c|c:Av/185 Cthr:Av PB:3
+25|Carter Jensen|21|dh|c:Fr/87 Cthr:Av PB:3
+25|Luke Keaschall|22|2b|2b:Av/187
+25|Colt Keith|23|dh|1b:Vg/71 2b:Av/174 3b:Av/88
+25|Cal Raleigh|28|c|c:Av/52 Cthr:Av PB:0
+25|Daniel Schneemann|28|2b|2b:Av/56 3b:Av/72 ss:Fr/89 lf:Ex/55 cf:Vg/55 rf:Ex/55 OF:Fr
+25|Edmundo Sosa|29|3b|2b:Vg/79 3b:Av/86 ss:Vg/99 lf:Av/98 OF:Av
+25|Fernando Tatis|26|rf|rf:Ex/71 OF:Ex
+25|Jo Adell|26|cf|cf:Fr/172 rf:Av/172 OF:Fr
+25|Austin Barnes|35|c|c:Fr/79 Cthr:Pr PB:3
+25|Jac Caglianone|22|rf|1b:Av/95 rf:Fr/163 OF:Vg
+25|Travis d'Arnaud|36|c|c:Fr/63 Cthr:Fr PB:1
+25|Alex Freeland|23|3b|2b:Vg/83 3b:Vg/104
+25|Nick Gonzales|26|2b|2b:Av/163 ss:Fr/111
+25|Jonah Heim|30|c|c:Vg/55 Cthr:Av PB:2
+25|Jonathan India|28|2b|2b:Fr/151 3b:Fr/151 lf:Pr/148 OF:Vg
+25|Josh Jung|27|3b|3b:Av/61
+25|Jose E. Ramirez|32|3b|3b:Vg/108
+25|Hunter Renfroe|33|rf|rf:Fr/129 OF:Pr
+25|Brendan Rodgers|28|2b|2b:Av/144
+25|Nolan Schanuel|23|1b|1b:Av/98
+25|Kyle Schwarber|32|dh|lf:Pr/153 OF:Fr
+25|Chandler Simpson|24|cf|lf:Av/42 cf:Fr/42 rf:Av/42 OF:Av
+25|Trey Sweeney|25|ss|ss:Av/81
+25|Alex Verdugo|29|lf|lf:Av/174 OF:Av
+25|Carson Williams|22|ss|ss:Av/145
+25|Mike Yastrzemski|34|rf|lf:Av/35 cf:Fr/35 rf:Av/35 OF:Av
+24|Ozzie Albies|27|2b|2b:Av/50
+24|Nolan Arenado|33|3b|3b:Vg/58
+24|Luken Baker|27|dh|1b:Pr/99
+24|Kerry Carpenter|26|rf|lf:Av/92 rf:Av/92 OF:Av
+24|Billy Cook|25|1b|1b:Av/132 lf:Ex/83 cf:Vg/83 rf:Ex/83 OF:Ex
+24|Yainer Diaz|25|c|c:Av/56 1b:Pr/126 Cthr:Av PB:0
+24|Brenton Doyle|26|cf|cf:Ex/76 OF:Av
+24|Garrett Hampson|29|cf|1b:Ex/97 2b:Av/106 3b:Vg/98 ss:Av/98 lf:Vg/137 cf:Vg/137 rf:Vg/137 OF:Av
+24|Ian Happ|29|lf|lf:Vg/26 OF:Av
+24|Austin Hays|28|lf|lf:Av/71 rf:Av/71 OF:Fr
+24|Jose Herrera|27|c|c:Av/67 Cthr:Av PB:4
+24|Connor Joe|31|1b|1b:Vg/49 lf:Av/222 rf:Av/222 OF:Pr
+24|Reese McGuire|29|c|c:Av/175 Cthr:Vg PB:3
+24|Nasim Nunez|23|ss|2b:Ex/126 ss:Ex/107
+24|Richie Palacios|27|2b|2b:Vg/174 3b:Vg/115 lf:Av/26 rf:Av/26 OF:Fr
+24|Nick Senzel|29|3b|3b:Fr/106 rf:Fr/98 OF:Av
+24|Michael Toglia|25|1b|1b:Av/155 rf:Fr/79 OF:Fr
+24|Luis Torrens|28|c|c:Av/66 Cthr:Vg PB:4
+24|Ezequiel Tovar|22|ss|ss:Vg/42
+24|Luisangel Acuna|22|ss|2b:Ex/99 ss:Ex/97
+24|Adael Amador|21|2b|2b:Fr/112
+24|Harrison Bader|30|cf|cf:Vg/118 OF:Vg
+24|Ji Hwan Bae|24|cf|cf:Av/62 rf:Vg/62 OF:Pr
+24|Jon Berti|34|3b|2b:Vg/98 3b:Vg/125
+24|Dairon Blanco|31|lf|lf:Av/234 cf:Av/234 rf:Av/234 OF:Fr
+24|Griffin Conine|26|rf|lf:Vg/130 rf:Vg/130 OF:Av
+24|Rafael Devers|27|3b|3b:Fr/102
+24|Adam Duvall|35|rf|lf:Av/106 rf:Av/106 OF:Fr
+24|Lourdes Gurriel|30|lf|lf:Vg/168 OF:Av
+24|Kyle Isbel|27|cf|cf:Vg/112 OF:Fr
+24|Carson Kelly|29|c|c:Av/60 Cthr:Av PB:2
+24|Trevor Larnach|27|dh|lf:Av/14 rf:Av/14 OF:Av
+24|Brooks Lee|23|ss|2b:Fr/157 3b:Av/81 ss:Fr/96
+24|Brandon Lockridge|27|rf|lf:Av/93 cf:Av/93 rf:Av/93 OF:Av
+24|Zach McKinstry|29|ss|2b:Vg/79 3b:Vg/158 ss:Av/124 lf:Vg/75 rf:Vg/75 OF:Fr
+24|Ryan Mountcastle|27|1b|1b:Av/57
+24|Geraldo Perdomo|24|ss|ss:Av/47
+24|Amed Rosario|28|rf|2b:Fr/101 3b:Fr/105 ss:Fr/80 rf:Pr/63 OF:Vg
+24|Keibert Ruiz|25|c|c:Av/28 Cthr:Av PB:2
+24|Javier Sanoja|21|2b|2b:Fr/95 ss:Fr/96 lf:Av/93 cf:Av/93 OF:Av
+24|Juan Yepez|26|1b|1b:Fr/97
+24|Wilyer Abreu|25|rf|lf:Vg/245 rf:Vg/245 OF:Ex
+24|Tim Anderson|31|ss|ss:Fr/131
+24|Luis Arraez|27|1b|1b:Av/190 2b:Pr/135
+24|Addison Barger|24|3b|3b:Fr/146 lf:Fr/120 rf:Fr/120 OF:Ex
+24|Byron Buxton|30|cf|cf:Av/0 OF:Fr
+24|Mark Canha|35|1b|1b:Av/141 lf:Av/120 rf:Av/120 OF:Fr
+24|Maikel Garcia|24|3b|2b:Av/138 3b:Av/100 ss:Fr/96
+24|Gunnar Henderson|23|ss|ss:Av/141
+24|Darell Hernaiz|22|3b|2b:Fr/98 3b:Fr/96 ss:Pr/87
+24|Keston Hiura|27|2b|2b:Pr/133
+24|Leo Jimenez|23|ss|2b:Av/119 ss:Av/74
+24|Gavin Lux|26|2b|2b:Av/132
+24|Grant McCray|23|cf|cf:Fr/154 OF:Pr
+24|Bo Naylor|24|c|c:Av/87 Cthr:Vg PB:3
+24|Tyler O'Neill|29|lf|lf:Av/300 rf:Av/300 OF:Av
+24|J.T. Realmuto|33|c|c:Av/72 Cthr:Av PB:2
+24|Anthony Santander|29|rf|rf:Av/62 OF:Av
+24|Tyler Soderstrom|22|1b|c:Fr/99 1b:Fr/131 Cthr:Fr PB:4
+24|Spencer Torkelson|24|1b|1b:Av/94
+24|Enmanuel Valdez|25|2b|2b:Pr/179 3b:Fr/98
+24|Jordan Walker|22|rf|rf:Pr/118 OF:Fr
+24|Bobby Witt Jr|24|ss|ss:Vg/92
+24|Tyler Black|23|dh|1b:Av/92
+24|Alec Bohm|27|3b|1b:Vg/114 3b:Av/101
+24|Xavier Edwards|24|ss|2b:Fr/98 ss:Pr/103
+24|Freddy Fermin|29|c|c:Av/100 Cthr:Ex PB:2
+24|Mitch Haniger|33|rf|rf:Av/244 OF:Av
+24|Brandon Lowe|29|2b|1b:Ex/81 2b:Av/8
+24|Kyle Manzardo|23|dh|1b:Av/95
+24|Cade Marlowe|27|rf|cf:Vg/96 rf:Ex/96 OF:Av
+24|Drew Romo|22|c|c:Av/107 Cthr:Av PB:5
+24|Ben Rortvedt|26|c|c:Av/154 Cthr:Av PB:3
+24|Carlos Santana|38|1b|1b:Vg/65
+24|Marcus Semien|33|2b|2b:Ex/76
+24|Gavin Sheets|28|1b|1b:Av/70 rf:Fr/113 OF:Av
+24|Michael Siani|24|cf|lf:Vg/0 cf:Vg/0 rf:Vg/0 OF:Av
+24|George Springer|34|rf|cf:Fr/74 rf:Av/74 OF:Av
+24|Lane Thomas|28|rf|cf:Fr/216 rf:Av/216 OF:Fr
+24|Joey Wiemer|25|lf|lf:Vg/180 cf:Av/180 rf:Vg/180 OF:Av
+24|Jacob T. Wilson|22|ss|ss:Pr/53
+24|Nick Yorke|22|2b|2b:Pr/88 3b:Pr/119 lf:Av/95 rf:Av/95 OF:Av
+24|Riley Adams|28|c|c:Av/182 Cthr:Av PB:4
+24|Lawrence Butler|23|rf|cf:Fr/129 rf:Av/129 OF:Av
+24|Evan Carter|21|lf|lf:Vg/105 cf:Av/105 rf:Vg/105 OF:Vg
+24|Jackson Chourio|20|lf|lf:Vg/0 rf:Vg/0 OF:Vg
+24|Elias Diaz|33|c|c:Av/108 Cthr:Vg PB:1
+24|Santiago Espinal|29|3b|2b:Av/117 3b:Av/81 ss:Fr/93 lf:Av/93 rf:Av/93 OF:Av
+24|Dominic Fletcher|26|rf|lf:Vg/279 cf:Av/279 rf:Vg/279 OF:Fr
+24|Derek Hill|28|cf|lf:Vg/89 cf:Av/89 rf:Vg/89 OF:Vg
+24|Jose Iglesias|34|2b|2b:Av/69 3b:Av/87 ss:Av/96
+24|Ha-Seong Kim|28|ss|ss:Av/94
+24|Isiah Kiner-Falefa|29|2b|2b:Vg/76 3b:Vg/62 ss:Av/51
+24|Heston Kjerstad|25|lf|lf:Vg/73 rf:Vg/73 OF:Av
+24|Max Muncy|33|3b|3b:Av/92
+24|Salvador Perez|34|c|c:Av/89 1b:Fr/22 Cthr:Ex PB:2
+24|Luke Raley|29|lf|1b:Fr/86 lf:Av/147 cf:Fr/147 rf:Av/147 OF:Ex
+24|Brayan Rocchio|23|ss|ss:Av/93
+24|Thomas Saggese|22|2b|2b:Av/109 3b:Av/111 ss:Fr/108
+24|Mark Vientos|24|3b|1b:Av/95 3b:Fr/52
+24|LaMonte Wade|30|1b|1b:Av/25 lf:Pr/92 rf:Pr/92 OF:Av
+24|Ronald Acuna|26|rf|rf:Fr/154 OF:Ex
+24|Miguel Andujar|29|lf|lf:Fr/118 OF:Av
+24|Gabriel Arias|24|3b|1b:Ex/97 2b:Av/146 3b:Av/100 ss:Av/94 lf:Pr/92 cf:Pr/92 rf:Pr/92 OF:Pr
+24|Andres Chaparro|25|dh|1b:Vg/80
+24|Jonatan Clase|22|lf|lf:Av/68 cf:Av/68 OF:Av
+24|Elly De La Cruz|22|ss|ss:Vg/163
+24|Christian Encarnacn-Stran|24|1b|1b:Av/49
+24|Ty France|29|1b|1b:Fr/95
+24|Zack Gelof|24|2b|2b:Av/77
+24|Paul Goldschmidt|36|1b|1b:Av/67
+24|Jarred Kelenic|24|lf|lf:Av/105 cf:Fr/105 rf:Av/105 OF:Vg
+24|Nick Loftin|25|2b|1b:Ex/138 2b:Vg/111 3b:Vg/92 lf:Av/100 OF:Av
+24|Nathan Lukes|29|lf|lf:Av/118 cf:Av/118 rf:Av/118 OF:Av
+24|Rafael Marchan|25|c|c:Av/126 Cthr:Vg PB:2
+24|Noelvi Marte|22|3b|3b:Pr/226
+24|Gabriel Moreno|24|c|c:Av/40 Cthr:Ex PB:2
+24|Dane Myers|28|rf|lf:Av/166 cf:Fr/166 rf:Av/166 OF:Vg
+24|Brandon Nimmo|31|lf|lf:Av/68 cf:Av/68 OF:Av
+24|Connor Norby|24|3b|2b:Pr/127 3b:Pr/150
+24|Anthony Rendon|34|3b|3b:Fr/100
+24|Kyle Stowers|26|lf|lf:Av/16 cf:Fr/16 rf:Av/16 OF:Av
+24|Alek Thomas|24|cf|cf:Av/53 OF:Av
+24|Chadwick Tromp|29|c|c:Fr/71 Cthr:Av PB:2
+24|Jordan Westburg|25|3b|2b:Fr/138 3b:Fr/37 ss:Fr/118
+24|Shay Whitcomb|25|3b|2b:Pr/97 3b:Pr/157
+24|Weston Wilson|29|lf|1b:Pr/99 2b:Pr/97 3b:Pr/116 lf:Fr/70 rf:Fr/70 OF:Fr
+24|Nick Allen|25|ss|2b:Vg/100 3b:Ex/94 ss:Vg/140
+24|Jake Burger|28|3b|1b:Av/87 3b:Pr/189
+24|Michael Busch|26|1b|1b:Av/70 2b:Fr/96
+24|Brandon Crawford|37|ss|3b:Vg/91 ss:Av/90
+24|Yasmani Grandal|35|c|c:Fr/162 1b:Pr/99 Cthr:Fr PB:4
+24|Riley Greene|23|lf|lf:Vg/119 cf:Av/119 rf:Vg/119 OF:Vg
+24|Sam Huff|26|c|c:Av/98 Cthr:Av PB:4
+24|Ryan Jeffers|27|c|c:Av/103 Cthr:Av PB:2
+24|Manuel Margot|29|lf|lf:Av/151 cf:Fr/151 rf:Av/151 OF:Vg
+24|MJ Melendez|25|lf|lf:Fr/86 rf:Fr/86 OF:Vg
+24|Ryan O'Hearn|30|dh|1b:Av/238 lf:Fr/68 rf:Fr/68 OF:Vg
+24|Josh Rojas|30|3b|2b:Vg/87 3b:Vg/92 lf:Av/94 OF:Av
+24|Rowdy Tellez|29|1b|1b:Av/44
+24|Miguel Vargas|24|3b|3b:Fr/108 lf:Pr/146 OF:Av
+24|Tyler Wade|29|3b|2b:Fr/89 3b:Fr/102 ss:Pr/108 lf:Fr/87 cf:Fr/87 rf:Fr/87 OF:Av
+24|Connor Wong|28|c|c:Vg/63 1b:Pr/164 2b:Pr/96 Cthr:Vg PB:1
+24|Brett Baty|24|3b|3b:Av/56
+24|Travis d'Arnaud|35|c|c:Av/54 Cthr:Av PB:1
+24|Kyle Farmer|33|2b|1b:Ex/99 2b:Av/100 3b:Av/72 ss:Fr/90
+24|Luis Guillorme|29|2b|2b:Av/67 3b:Av/97 ss:Fr/93
+24|Kyle McCann|26|c|c:Av/150 Cthr:Fr PB:6
+24|Jake McCarthy|26|cf|lf:Vg/61 cf:Av/61 rf:Vg/61 OF:Av
+24|Andrew McCutchen|37|dh|rf:Fr/96 OF:Fr
+24|Matt Olson|30|1b|1b:Av/78
+24|Jeremy Pena|26|ss|ss:Av/109
+24|Wenceel Perez|24|rf|lf:Vg/87 cf:Av/87 rf:Vg/87 OF:Fr
+24|Jurickson Profar|31|lf|1b:Av/96 lf:Fr/35 OF:Vg
+24|Cal Raleigh|27|c|c:Av/68 Cthr:Av PB:2
+24|Max Schuemann|27|ss|2b:Av/90 3b:Av/119 ss:Fr/127 lf:Pr/92 cf:Pr/92 OF:Av
+24|Jorge Soler|32|dh|lf:Pr/121 rf:Pr/121 OF:Pr
+24|Jack Suwinski|25|cf|lf:Av/47 cf:Fr/47 rf:Av/47 OF:Fr
+24|Tyrone Taylor|30|rf|lf:Ex/126 cf:Vg/126 rf:Ex/126 OF:Av
+24|Matt Vierling|27|cf|3b:Av/60 lf:Av/81 cf:Av/81 rf:Av/81 OF:Vg
+24|Jonathan Aranda|26|1b|1b:Av/64 2b:Fr/92
+24|Randy Arozarena|29|lf|lf:Av/58 cf:Fr/58 OF:Av
+24|Ryan Bliss|24|2b|2b:Vg/94
+24|Daz Cameron|27|lf|lf:Fr/23 cf:Pr/23 rf:Fr/23 OF:Av
+24|Triston Casas|24|1b|1b:Fr/177
+24|Dylan Crews|22|rf|cf:Vg/45 rf:Vg/45 OF:Fr
+24|Justin Foscue|25|dh|1b:Av/98 2b:Av/99
+24|Tyler Freeman|25|cf|2b:Fr/95 3b:Fr/96 ss:Pr/126 cf:Fr/41 OF:Av
+24|Romy Gonzalez|27|2b|1b:Vg/81 2b:Fr/136 3b:Fr/132 ss:Pr/84 lf:Fr/95 cf:Fr/95 rf:Fr/95 OF:Av
+24|Eric Haase|31|c|c:Av/125 Cthr:Fr PB:2
+24|Ke'Bryan Hayes|27|3b|3b:Ex/48
+24|Edouard Julien|25|2b|2b:Fr/129
+24|Jorge Mateo|29|2b|2b:Vg/122 ss:Av/94 cf:Fr/97 OF:Fr
+24|Jake Meyers|28|cf|cf:Ex/24 OF:Av
+24|Garrett Mitchell|25|cf|cf:Av/9 rf:Vg/9 OF:Av
+24|Joey Ortiz|25|3b|2b:Vg/94 3b:Vg/75 ss:Av/93
+24|James Outman|27|cf|cf:Av/90 OF:Fr
+24|Ceddanne Rafaela|23|ss|2b:Fr/91 3b:Av/99 ss:Fr/114 cf:Vg/134 rf:Vg/134 OF:Ex
+24|Pavin Smith|28|lf|1b:Fr/87 lf:Fr/53 rf:Fr/53 OF:Fr
+24|Tyler Stephenson|27|c|c:Fr/55 Cthr:Av PB:2
+24|Trevor Story|31|ss|ss:Ex/72
+24|Brice Turang|24|2b|2b:Vg/74
+24|Gio Urshela|32|3b|1b:Ex/73 3b:Av/71
+24|Christian Yelich|32|lf|lf:Av/104 OF:Av
+24|Kevin Alcantara|21|rf|rf:Av/95 OF:Av
+24|Josh Bell|31|1b|1b:Fr/169
+24|Jose Caballero|27|ss|2b:Vg/133 3b:Ex/73 ss:Vg/114
+24|Kody Clemens|28|1b|1b:Vg/80 2b:Av/92 3b:Av/129 lf:Av/96 OF:Av
+24|Tommy Edman|29|cf|ss:Vg/116 cf:Vg/117 OF:Fr
+24|Jonah Heim|29|c|c:Av/94 Cthr:Av PB:0
+24|Greg Jones|26|rf|rf:Av/97 OF:Av
+24|Jace Jung|23|3b|3b:Pr/142
+24|Max Kepler|31|rf|rf:Vg/0 OF:Av
+24|Nicky Lopez|29|2b|2b:Vg/70 ss:Av/47
+24|Angel Martinez|22|cf|2b:Fr/145 3b:Fr/111 lf:Fr/116 cf:Pr/116 rf:Fr/116 OF:Av
+24|Ben Rice|25|1b|1b:Av/116
+24|Davis Schneider|25|lf|2b:Av/35 lf:Av/104 OF:Av
+24|Austin Slater|31|rf|lf:Av/161 cf:Av/161 rf:Av/161 OF:Ex
+24|Garrett Stubbs|31|c|c:Vg/68 Cthr:Av PB:3
+24|Leody Taveras|25|cf|cf:Av/64 OF:Av
+24|Mike Trout|32|cf|cf:Av/59 OF:Av
+24|Ildemaro Vargas|32|3b|1b:Ex/100 2b:Av/51 3b:Vg/120 ss:Av/107 lf:Av/153 OF:Av
+24|Drew Waters|25|rf|lf:Av/159 rf:Av/159 OF:Vg
+24|Javier Baez|31|ss|ss:Av/100
+24|Jake Cave|31|rf|lf:Av/44 cf:Fr/44 rf:Av/44 OF:Av
+24|William Contreras|26|c|c:Av/98 Cthr:Vg PB:2
+24|Brendan Donovan|27|lf|2b:Av/42 3b:Av/106 lf:Av/0 OF:Fr
+24|Oliver Dunn|26|3b|3b:Ex/69
+24|Enrique Hernandez|32|3b|1b:Vg/81 2b:Fr/161 3b:Av/120 ss:Fr/106 lf:Vg/72 cf:Av/72 OF:Av
+24|Luis Matos|22|cf|lf:Fr/111 cf:Pr/111 rf:Fr/111 OF:Av
+24|Yoan Moncada|29|3b|3b:Av/111
+24|Sean Murphy|29|c|c:Vg/91 Cthr:Av PB:1
+24|Vinnie Pasquantino|26|1b|1b:Av/41
+24|Graham Pauley|23|3b|3b:Av/108
+24|Julio Y. Rodriguez|23|cf|cf:Av/121 OF:Av
+24|Brent Rooker|29|dh|lf:Pr/80 rf:Pr/80 OF:Av
+24|Jesus Sanchez|26|rf|lf:Av/143 rf:Av/143 OF:Ex
+24|Dansby Swanson|30|ss|ss:Ex/35
+24|Michael A. Taylor|33|cf|lf:Ex/106 cf:Vg/106 OF:Vg
+24|Matt Thaiss|29|c|c:Av/148 Cthr:Vg PB:1
+24|Luis Urias|27|3b|3b:Av/141
+24|Taylor Ward|30|lf|lf:Vg/132 OF:Fr
+24|Pete Alonso|29|1b|1b:Av/97
+24|Jake Bauers|28|1b|1b:Av/191 lf:Pr/86 rf:Pr/86 OF:Vg
+24|J.P. Crawford|29|ss|ss:Av/33
+24|Adrian Del Castillo|24|c|c:Av/145 Cthr:Pr PB:2
+24|Adam Frazier|32|2b|2b:Fr/101 3b:Fr/118 lf:Av/61 rf:Av/61 OF:Pr
+24|Sal Frelick|24|rf|3b:Av/99 lf:Ex/90 cf:Vg/90 rf:Ex/90 OF:Av
+24|Joey Gallo|30|1b|1b:Vg/4 lf:Av/129 rf:Av/129 OF:Fr
+24|Tyler Locklear|23|1b|1b:Av/78
+24|Otto Lopez|25|2b|2b:Ex/76 3b:Ex/116 ss:Vg/119 lf:Av/100 cf:Av/100 OF:Av
+24|Coby Mayo|22|3b|1b:Fr/96 3b:Pr/118
+24|Jeff McNeil|32|2b|2b:Av/111 lf:Vg/224 rf:Vg/224 OF:Pr
+24|Whit Merrifield|35|2b|2b:Av/136 3b:Av/97 lf:Av/63 OF:Vg
+24|Kevin Newman|30|ss|1b:Ex/96 2b:Av/73 3b:Vg/114 ss:Av/67 lf:Av/99 OF:Av
+24|Cristian Pache|25|cf|lf:Ex/193 cf:Vg/193 rf:Ex/193 OF:Fr
+24|Jorge Polanco|30|2b|2b:Fr/126
+24|Heliot Ramos|24|cf|lf:Av/36 cf:Fr/36 rf:Av/36 OF:Av
+24|Will Smith|29|c|c:Av/101 Cthr:Vg PB:2
+24|Justin Turner|39|dh|1b:Av/116 3b:Fr/141
+24|C.J. Abrams|23|ss|ss:Fr/115
+24|Joey Bart|27|c|c:Av/103 Cthr:Fr PB:3
+24|Oswaldo Cabrera|25|3b|1b:Ex/89 2b:Av/115 3b:Vg/75 ss:Av/93 lf:Av/97 rf:Av/97 OF:Av
+24|Dylan Carlson|25|lf|lf:Av/57 cf:Fr/57 rf:Av/57 OF:Vg
+24|Zach Dezenzo|24|1b|1b:Pr/123 3b:Pr/99
+24|Tyler Fitzgerald|26|ss|1b:Ex/98 2b:Av/118 ss:Fr/149 lf:Ex/212 cf:Vg/212 OF:Av
+24|Luis V. Garcia|24|2b|2b:Av/124
+24|Trent Grisham|27|cf|cf:Vg/114 OF:Vg
+24|Jason Heyward|34|rf|lf:Vg/112 cf:Av/112 rf:Vg/112 OF:Vg
+24|Nico Hoerner|27|2b|2b:Vg/92 ss:Vg/100
+24|Alejandro Kirk|25|c|c:Av/125 Cthr:Av PB:4
+24|Steven Kwan|26|lf|lf:Vg/39 OF:Av
+24|Marco Luciano|22|2b|2b:Pr/119 ss:Pr/146
+24|Nick Madrigal|27|3b|2b:Av/82 3b:Vg/109
+24|Dylan Moore|31|ss|1b:Ex/92 2b:Av/55 3b:Vg/54 ss:Av/111 lf:Vg/72 OF:Av
+24|Bryan Ramos|22|3b|3b:Pr/82
+24|Anthony Rizzo|34|1b|1b:Av/79
+24|Victor Robles|27|cf|lf:Av/145 cf:Av/145 rf:Av/145 OF:Ex
+24|Victor Scott II|23|cf|lf:Vg/154 cf:Av/154 rf:Vg/154 OF:Av
+24|Seiya Suzuki|29|rf|lf:Av/158 rf:Av/158 OF:Ex
+24|Nelson Velazquez|25|dh|lf:Fr/143 rf:Fr/143 OF:Av
+24|Jesse Winker|30|lf|lf:Fr/121 rf:Fr/121 OF:Av
+24|Jose Altuve|34|2b|2b:Fr/70
+24|Jacob Amaya|25|ss|ss:Av/83
+24|Orlando Arcia|29|ss|ss:Av/69
+24|Cody Bellinger|28|cf|1b:Vg/73 cf:Av/85 rf:Av/85 OF:Vg
+24|Willson Contreras|32|c|c:Vg/105 Cthr:Av PB:4
+24|Hunter Feduccia|27|c|c:Av/94 Cthr:Fr PB:4
+24|Bryce Harper|31|1b|1b:Vg/78
+24|Spencer Horwitz|26|1b|1b:Av/81 2b:Fr/111
+24|DJ LeMahieu|35|3b|1b:Vg/133 3b:Av/57
+24|Joey Loperfido|25|lf|1b:Av/99 lf:Av/0 cf:Av/0 rf:Av/0 OF:Ex
+24|Justyn-Henry Malloy|24|dh|lf:Pr/76 OF:Av
+24|Drew Millas|26|c|c:Av/97 Cthr:Av PB:3
+24|Jose Miranda|26|3b|1b:Av/80 3b:Fr/105
+24|Jhonny Pereda|28|c|c:Vg/109 Cthr:Ex PB:3
+24|Rob Refsnyder|33|lf|lf:Fr/272 rf:Fr/272 OF:Fr
+24|Bryan Reynolds|29|lf|lf:Fr/66 rf:Fr/66 OF:Fr
+24|Gary Sanchez|31|dh|c:Vg/197 1b:Pr/97 Cthr:Fr PB:5
+24|Daniel Schneemann|27|ss|2b:Fr/94 3b:Fr/99 ss:Pr/165 lf:Ex/59 cf:Vg/59 rf:Ex/59 OF:Fr
+24|Austin Shenton|26|1b|1b:Av/86
+24|Josh Smith|26|3b|3b:Av/53 ss:Fr/159 lf:Vg/91 rf:Vg/91 OF:Av
+24|Edmundo Sosa|28|ss|2b:Vg/115 3b:Vg/89 ss:Av/76
+24|Jacob Stallings|34|c|c:Av/176 Cthr:Av PB:1
+24|Fernando Tatis|25|rf|rf:Av/229 OF:Av
+24|Ramon Urias|30|3b|1b:Vg/98 2b:Fr/97 3b:Av/89
+24|Will Wagner|25|2b|1b:Ex/99 2b:Vg/93
+24|Will Brennan|26|rf|lf:Av/104 cf:Fr/104 rf:Av/104 OF:Av
+24|Seth Brown|31|lf|1b:Av/123 lf:Av/116 rf:Av/116 OF:Fr
+24|Alexander Canario|24|lf|lf:Av/86 rf:Av/86 OF:Vg
+24|Victor Caratini|30|c|c:Av/80 1b:Pr/85 Cthr:Fr PB:0
+24|Matt Chapman|31|3b|3b:Vg/94
+24|Nolan Gorman|24|2b|2b:Fr/166 3b:Fr/100
+24|Vladimir Guerrero|25|1b|1b:Fr/187 3b:Pr/110
+24|Andy Ibanez|31|2b|1b:Ex/118 2b:Vg/78 3b:Ex/81 ss:Vg/98 lf:Av/96 OF:Av
+24|Alex Jackson|28|c|c:Av/160 Cthr:Vg PB:4
+24|Aaron Judge|32|cf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Vg
+24|Korey Lee|25|c|c:Av/63 Cthr:Vg PB:4
+24|Francisco Lindor|30|ss|ss:Vg/76
+24|Tommy Pham|36|rf|lf:Fr/41 cf:Fr/41 rf:Fr/41 OF:Fr
+24|Miguel Rojas|35|ss|2b:Ex/81 3b:Ex/104 ss:Ex/26
+24|Jose Siri|28|cf|cf:Ex/170 OF:Vg
+24|Chris Taylor|33|lf|2b:Fr/102 3b:Fr/72 lf:Av/118 cf:Av/118 OF:Vg
+24|Abraham Toro|27|3b|1b:Vg/94 2b:Av/71 3b:Av/99 lf:Av/98 OF:Av
+24|Carlos Correa|29|ss|ss:Av/61
+24|Mauricio Dubon|29|lf|1b:Ex/81 2b:Vg/72 3b:Vg/97 ss:Av/107 lf:Ex/300 cf:Vg/300 rf:Ex/300 OF:Av
+24|Andres Gimenez|25|2b|2b:Ex/93
+24|Kyle Higashioka|34|c|c:Fr/174 Cthr:Av PB:6
+24|Kameron Misner|26|lf|lf:Av/93 cf:Av/93 OF:Av
+24|Mickey Moniak|26|cf|lf:Vg/120 cf:Av/120 rf:Vg/120 OF:Fr
+24|Christopher Morel|25|3b|2b:Pr/144 3b:Fr/136 lf:Pr/191 OF:Av
+24|Lars Nootbaar|26|rf|lf:Vg/117 cf:Av/117 rf:Vg/117 OF:Fr
+24|Liover Peguero|23|ss|ss:Fr/112
+24|David Peralta|36|rf|lf:Av/94 rf:Av/94 OF:Av
+24|Kevin Pillar|35|cf|lf:Av/54 cf:Fr/54 rf:Av/54 OF:Vg
+24|Austin Riley|27|3b|3b:Av/102
+24|Jake Rogers|29|c|c:Av/52 Cthr:Vg PB:1
+24|Johan Rojas|23|cf|cf:Av/73 OF:Vg
+24|Lenyn Sosa|24|3b|1b:Av/100 2b:Fr/86 3b:Fr/87
+24|Mike Tauchman|33|rf|lf:Av/72 cf:Fr/72 rf:Av/72 OF:Fr
+24|Jared Triolo|26|3b|1b:Ex/92 2b:Av/52 3b:Vg/38 ss:Av/87
+24|Daulton Varsho|27|cf|lf:Ex/51 cf:Ex/51 rf:Ex/51 OF:Ex
+24|Christian Walker|33|1b|1b:Ex/34
+24|Blaze Alexander|25|ss|2b:Pr/100 3b:Pr/107 ss:Pr/156
+24|Jordan Beck|23|lf|lf:Av/85 cf:Fr/85 rf:Av/85 OF:Av
+24|Andrew Benintendi|29|lf|lf:Av/100 OF:Fr
+24|Alex Bregman|30|3b|3b:Vg/71
+24|Kris Bryant|32|dh|1b:Pr/117 rf:Pr/82 OF:Fr
+24|Nick Castellanos|32|rf|rf:Fr/93 OF:Pr
+24|Jake Cronenworth|30|1b|1b:Vg/111 2b:Fr/47
+24|Yandy Diaz|32|1b|1b:Av/192
+24|Dillon Dingler|25|c|c:Pr/90 Cthr:Vg PB:7
+24|Jarren Duran|27|cf|lf:Vg/134 cf:Av/134 OF:Av
+24|Stuart Fairchild|28|cf|lf:Vg/0 cf:Vg/0 rf:Vg/0 OF:Fr
+24|Jake Fraley|29|rf|lf:Av/84 cf:Av/84 rf:Av/84 OF:Av
+24|Randal Grichuk|32|rf|lf:Av/24 rf:Av/24 OF:Vg
+24|Rhys Hoskins|31|1b|1b:Av/81
+24|Ramon Laureano|29|rf|lf:Fr/57 cf:Fr/57 rf:Fr/57 OF:Ex
+24|Chas McCormick|29|lf|lf:Vg/51 cf:Av/51 rf:Vg/51 OF:Fr
+24|Curtis Mead|23|2b|1b:Av/99 2b:Fr/138 3b:Fr/111
+24|Carlos Narvaez|25|c|c:Av/93 Cthr:Av PB:4
+24|Logan O'Hoppe|24|c|c:Fr/80 Cthr:Vg PB:2
+24|Luis Rengifo|27|3b|2b:Fr/133 3b:Fr/72 ss:Pr/98
+24|Johnathan Rodriguez|24|rf|rf:Pr/85 OF:Ex
+24|Eguy Rosario|24|3b|2b:Ex/99 3b:Ex/94
+24|Spencer Steer|26|lf|1b:Av/44 2b:Pr/95 ss:Pr/99 lf:Fr/234 rf:Fr/234 OF:Vg
+24|Jose Tena|23|3b|2b:Pr/87 3b:Pr/209
+24|Matt Wallner|26|rf|lf:Fr/15 rf:Fr/15 OF:Fr
+24|Austin Wells|24|c|c:Av/159 Cthr:Av PB:2
+24|Masyn Winn|22|ss|ss:Av/105
+24|Cavan Biggio|29|2b|1b:Av/167 2b:Fr/113 3b:Fr/127 rf:Vg/83 OF:Fr
+24|Vidal Brujan|26|ss|2b:Fr/89 3b:Fr/165 ss:Pr/96 lf:Ex/131 cf:Ex/131 rf:Ex/131 OF:Vg
+24|Alec Burleson|25|dh|1b:Vg/77 lf:Pr/63 rf:Pr/63 OF:Pr
+24|Luis Campusano|25|c|c:Av/56 1b:Pr/99 Cthr:Vg PB:4
+24|Oneil Cruz|25|ss|ss:Fr/216 cf:Av/179 OF:Av
+24|Blake Dunn|25|lf|lf:Av/85 cf:Av/85 rf:Av/85 OF:Vg
+24|David Fry|28|dh|c:Av/74 1b:Pr/160 3b:Pr/99 lf:Pr/74 rf:Pr/74 OF:Pr Cthr:Pr PB:2
+24|Teoscar Hernandez|31|lf|lf:Av/95 rf:Av/95 OF:Av
+24|Nolan Jones|26|lf|lf:Fr/300 OF:Vg
+24|Shea Langeliers|26|c|c:Av/64 Cthr:Vg PB:3
+24|Royce Lewis|25|3b|2b:Av/112 3b:Av/119
+24|Brandon Marsh|26|lf|lf:Av/174 cf:Av/174 rf:Av/174 OF:Vg
+24|Austin Martin|25|cf|2b:Av/81 lf:Pr/66 cf:Pr/66 OF:Pr
+24|Andy Pages|23|cf|lf:Vg/83 cf:Av/83 rf:Vg/83 OF:Ex
+24|Emmanuel Rivera|28|3b|1b:Vg/80 3b:Av/58
+24|Casey Schmitt|25|2b|2b:Fr/112 3b:Fr/106 ss:Pr/102
+24|Nick Sogard|26|2b|2b:Vg/80 3b:Vg/89 ss:Av/104
+24|Bryson Stott|26|2b|2b:Vg/49 ss:Av/118
+24|Jacob Young|24|cf|cf:Ex/166 OF:Av
+24|Francisco Alvarez|22|c|c:Av/101 Cthr:Av PB:6
+24|Bo Bichette|26|ss|ss:Fr/103
+24|Charlie Blackmon|37|dh|cf:Pr/63 rf:Fr/63 OF:Pr
+24|Willie Calhoun|29|dh|1b:Av/94
+24|Alex Call|29|rf|lf:Vg/156 cf:Av/156 rf:Vg/156 OF:Ex
+24|Willi Castro|27|ss|2b:Av/113 3b:Av/92 ss:Av/68 lf:Fr/128 cf:Fr/128 OF:Av
+24|Jerar Encarnacion|26|dh|1b:Av/121 lf:Av/78 rf:Av/78 OF:Av
+24|Estevan Florial|26|dh|lf:Vg/136 cf:Av/136 rf:Vg/136 OF:Fr
+24|TJ Friedl|28|cf|cf:Fr/126 OF:Fr
+24|Vaughn Grissom|23|2b|2b:Pr/130
+24|Danny Jansen|29|c|c:Av/126 Cthr:Av PB:2
+24|Eloy Jimenez|27|dh|rf:Fr/98 OF:Av
+24|Ryan McMahon|29|3b|3b:Vg/87
+24|Matt Mervis|26|dh|1b:Pr/100
+24|Blake Perkins|27|cf|cf:Av/27 OF:Av
+24|Luis Robert|26|cf|cf:Av/65 OF:Fr
+24|Blake Sabol|26|c|c:Ex/162 Cthr:Fr PB:3
+24|Gleyber Torres|27|2b|2b:Av/205
+24|Alan Trejo|28|2b|2b:Av/102 3b:Vg/94 ss:Av/97
+24|Vaughn Grissom|23|1b|1b:Fr/80
+24|Taylor Walls|27|ss|ss:Av/42
+24|JJ Bleday|26|cf|cf:Pr/103 OF:Av
+24|Paul DeJong|30|ss|3b:Vg/84 ss:Av/150
+24|Thairo Estrada|28|2b|2b:Av/34
+24|Luke Maile|33|c|c:Av/49 Cthr:Av PB:3
+24|Michael Massey|26|2b|2b:Av/66
+24|Jackson Merrill|21|cf|cf:Av/62 OF:Vg
+24|Omar Narvaez|32|c|c:Av/193 Cthr:Pr PB:2
+24|Jon Singleton|32|1b|1b:Fr/223
+24|Donovan Solano|36|3b|1b:Av/109 2b:Pr/100 3b:Fr/50
+24|Juan Soto|25|rf|lf:Fr/53 rf:Fr/53 OF:Vg
+24|Eugenio Suarez|32|3b|3b:Av/65
+24|Jose Trevino|31|c|c:Vg/140 Cthr:Fr PB:4
+24|Trea Turner|31|ss|ss:Fr/137
+24|Anthony Volpe|23|ss|ss:Vg/100
+24|James Wood|21|lf|lf:Fr/243 OF:Av
+24|Nick Ahmed|34|ss|2b:Ex/98 ss:Vg/43
+24|Patrick Bailey|25|c|c:Vg/42 Cthr:Av PB:4
+24|Will Benson|26|lf|lf:Av/72 cf:Fr/72 rf:Av/72 OF:Fr
+24|Xander Bogaerts|31|2b|2b:Vg/124 ss:Av/121
+24|Jeimer Candelario|30|3b|1b:Av/138 3b:Fr/170
+24|Bryan De La Cruz|27|lf|lf:Av/175 rf:Av/175 OF:Av
+24|Jonny Deluca|25|rf|lf:Ex/73 cf:Vg/73 rf:Ex/73 OF:Av
+24|Brandon Drury|31|2b|1b:Vg/80 2b:Fr/151 3b:Av/75
+24|Wilmer Flores|32|1b|1b:Av/123 3b:Fr/97
+24|Adolis Garcia|31|rf|rf:Av/127 OF:Ex
+24|David Hamilton|26|ss|2b:Vg/123 ss:Av/126
+24|Michael Harris II|23|cf|cf:Av/71 OF:Vg
+24|Nathaniel Lowe|28|1b|1b:Av/83
+24|James McCann|34|c|c:Vg/192 Cthr:Vg PB:0
+24|Parker Meadows|24|cf|cf:Vg/43 OF:Av
+24|Jonathan Ornelas|24|3b|2b:Av/97 3b:Av/116 ss:Av/94
+24|Joshua Palacios|28|rf|lf:Av/67 cf:Fr/67 rf:Av/67 OF:Fr
+24|Kyle Schwarber|31|dh|lf:Pr/92 OF:Av
+24|Livan Soto|24|2b|2b:Fr/94 3b:Av/100 ss:Fr/100
+24|Christian Vazquez|33|c|c:Av/67 3b:Pr/100 Cthr:Vg PB:1
+24|Nacho Alvarez|21|2b|2b:Fr/88 3b:Fr/98
+24|Yordan Alvarez|27|dh|lf:Pr/109 OF:Av
+24|Miguel Amaya|25|c|c:Av/91 Cthr:Av PB:3
+24|Mookie Betts|31|ss|2b:Av/79 ss:Av/131 rf:Vg/241 OF:Ex
+24|Jonah Bride|28|1b|1b:Vg/123 2b:Fr/98 3b:Fr/104
+24|Corbin Carroll|23|cf|cf:Av/46 rf:Vg/46 OF:Fr
+24|Ernie Clement|28|3b|2b:Ex/96 3b:Ex/117 ss:Vg/84
+24|Michael Conforto|31|lf|lf:Av/105 OF:Av
+24|Pete Crow-Armstrong|22|cf|cf:Vg/79 OF:Av
+24|Hunter Goodman|24|c|c:Fr/66 1b:Pr/94 lf:Pr/183 rf:Pr/183 OF:Fr Cthr:Pr PB:6
+24|Sam Hilliard|30|lf|lf:Av/252 cf:Fr/252 rf:Av/252 OF:Av
+24|Colt Keith|22|2b|2b:Av/154
+24|Ketel Marte|30|2b|2b:Av/65
+24|Orelvis Martinez|22|2b|2b:Fr/116
+24|Tom Murphy|33|c|c:Fr/83 Cthr:Fr PB:8
+24|Isaac Paredes|25|3b|1b:Vg/112 3b:Av/132
+24|Adley Rutschman|26|c|c:Av/59 Cthr:Av PB:1
+24|Corey Seager|30|ss|ss:Av/60
+24|Brett Wisely|25|2b|2b:Ex/92 3b:Ex/96 ss:Vg/61
+24|Jo Adell|25|rf|cf:Av/138 rf:Vg/138 OF:Fr
+24|Austin Barnes|34|c|c:Av/156 2b:Pr/100 Cthr:Pr PB:1
+24|Ezequiel Duran|25|3b|1b:Vg/80 2b:Av/95 3b:Av/87 ss:Fr/103 lf:Av/194 rf:Av/194 OF:Vg
+24|Nick Gonzales|25|2b|2b:Av/86 3b:Av/98 ss:Fr/143
+24|Austin Hedges|31|c|c:Fr/94 Cthr:Av PB:0
+24|Jonathan India|27|2b|2b:Fr/58
+24|Josh Jung|26|3b|3b:Av/85
+24|Josh Lowe|26|rf|lf:Av/171 cf:Fr/171 rf:Av/171 OF:Av
+24|Starling Marte|35|rf|rf:Fr/114 OF:Fr
+24|Tyler Nevin|27|1b|1b:Fr/128 3b:Pr/107 lf:Av/64 rf:Av/64 OF:Av
+24|Jose E. Ramirez|31|3b|3b:Av/73
+24|Hunter Renfroe|32|rf|rf:Fr/79 OF:Av
+24|Brendan Rodgers|27|2b|2b:Av/100
+24|Nolan Schanuel|22|1b|1b:Av/114
+24|Trey Sweeney|24|ss|ss:Ex/99
+24|Alex Verdugo|28|lf|lf:Av/28 cf:Av/28 rf:Av/28 OF:Ex
+24|Mike Yastrzemski|33|rf|cf:Av/151 rf:Av/151 OF:Fr
+24|Willy Adames|28|ss|ss:Av/131
+24|Junior Caminero|20|3b|1b:Vg/98 3b:Av/146
+24|Jazz Chisholm|26|cf|2b:Vg/96 3b:Vg/143 cf:Fr/71 OF:Vg
+24|Colton Cowser|24|lf|lf:Vg/27 cf:Av/27 rf:Vg/27 OF:Fr
+24|Jasson Dominguez|21|lf|lf:Pr/147 cf:Pr/147 OF:Pr
+24|Nick Fortes|27|c|c:Av/139 Cthr:Av PB:2
+24|Freddie Freeman|34|1b|1b:Av/63
+24|Mitch Garver|33|dh|c:Fr/62 Cthr:Fr PB:2
+24|Ivan Herrera|24|c|c:Vg/83 Cthr:Fr PB:1
+24|Jackson Holliday|20|2b|2b:Av/97 ss:Fr/97
+24|Wyatt Langford|22|lf|lf:Vg/76 cf:Av/76 OF:Ex
+24|Jung Hoo Lee|25|cf|cf:Fr/39 OF:Av
+24|Manny Machado|31|3b|3b:Av/77
+24|Cedric Mullins|29|cf|cf:Av/30 OF:Fr
+24|Josh Naylor|27|1b|1b:Av/148
+24|Zach Neto|23|ss|ss:Av/98
+24|Jhonkensy Noel|22|rf|1b:Av/92 rf:Av/24 OF:Av
+24|Pedro Pages|25|c|c:Vg/78 Cthr:Fr PB:2
+24|Oswald Peraza|24|3b|3b:Vg/94
+24|Kyle Tucker|27|rf|rf:Av/0 OF:Ex
+23|Matthew Batten|28|3b|1b:Av/138 2b:Fr/74 3b:Fr/72 ss:Pr/107
+23|Jon Berti|33|ss|2b:Vg/130 3b:Vg/91 ss:Av/125 lf:Vg/132 OF:Fr
+23|Dairon Blanco|30|rf|lf:Vg/29 cf:Av/29 rf:Vg/29 OF:Ex
+23|Sean Bouchard|27|rf|lf:Vg/131 rf:Vg/131 OF:Av
+23|Willie Calhoun|28|dh|lf:Pr/85 rf:Pr/85 OF:Av
+23|Alex Call|28|cf|lf:Vg/28 cf:Av/28 rf:Vg/28 OF:Vg
+23|C.J. Cron|33|1b|1b:Av/188
+23|David Dahl|29|rf|rf:Pr/96 OF:Av
+23|Yonathan Daza|29|cf|cf:Fr/66 rf:Av/66 OF:Fr
+23|Rafael Devers|26|3b|3b:Fr/137
+23|Nick Fortes|26|c|c:Av/167 Cthr:Fr PB:1
+23|Lourdes Gurriel|29|lf|lf:Av/0 OF:Vg
+23|Danny Jansen|28|c|c:Av/116 Cthr:Av PB:1
+23|Carson Kelly|28|c|c:Av/24 Cthr:Vg PB:1
+23|Trevor Larnach|26|lf|lf:Av/17 rf:Av/17 OF:Av
+23|Andrew McCutchen|36|dh|rf:Av/87 OF:Av
+23|Owen Miller|26|2b|1b:Ex/175 2b:Av/109 3b:Av/85 lf:Av/92 rf:Av/92 OF:Av
+23|Rene Pinto|26|c|c:Av/69 Cthr:Av PB:7
+23|Anthony Santander|28|rf|1b:Av/86 lf:Av/41 rf:Av/41 OF:Fr
+23|Raimel Tapia|29|rf|lf:Av/35 cf:Fr/35 rf:Av/35 OF:Pr
+23|Alan Trejo|27|2b|2b:Vg/164 3b:Vg/73 ss:Av/101
+23|Andrew Vaughn|25|1b|1b:Fr/90
+23|Mark Vientos|23|dh|1b:Av/130 3b:Fr/125
+23|Juan Yepez|25|lf|lf:Pr/87 rf:Pr/87 OF:Av
+23|Miguel Andujar|28|rf|lf:Av/75 rf:Av/75 OF:Fr
+23|Maikel Garcia|23|3b|2b:Vg/94 3b:Vg/74 ss:Av/100
+23|Gunnar Henderson|22|3b|3b:Vg/101 ss:Av/116
+23|Ronny Mauricio|22|2b|2b:Av/64 3b:Av/105 ss:Fr/100
+23|Bo Naylor|23|c|c:Fr/95 Cthr:Fr PB:4
+23|Endy Rodriguez|23|c|c:Ex/42 1b:Fr/100 Cthr:Ex PB:5
+23|Esteury Ruiz|24|cf|lf:Av/217 cf:Fr/217 rf:Av/217 OF:Pr
+23|Tyler Soderstrom|21|c|c:Fr/75 1b:Pr/133 Cthr:Av PB:5
+23|Fernando Tatis|24|rf|cf:Vg/165 rf:Ex/165 OF:Ex
+23|Mike Trout|31|cf|cf:Av/0 OF:Av
+23|Joey Votto|39|1b|1b:Fr/69
+23|Jordan Walker|21|rf|lf:Pr/206 rf:Pr/206 OF:Fr
+23|Bobby Witt Jr|23|ss|ss:Fr/86
+23|Willy Adames|27|ss|ss:Vg/100
+23|Javier Baez|30|ss|ss:Av/143
+23|Junior Caminero|19|3b|2b:Av/118 3b:Vg/94 ss:Av/97
+23|Colton Cowser|23|cf|lf:Pr/134 cf:Pr/134 rf:Pr/134 OF:Av
+23|Oneil Cruz|24|ss|ss:Fr/103
+23|Jasson Dominguez|20|cf|cf:Fr/86 OF:Fr
+23|Garrett Hampson|28|ss|2b:Av/88 3b:Vg/92 ss:Av/90 lf:Av/205 cf:Fr/205 rf:Av/205 OF:Fr
+23|Ivan Herrera|23|c|c:Vg/82 Cthr:Vg PB:3
+23|Eloy Jimenez|26|dh|rf:Fr/78 OF:Av
+23|Ramon Laureano|28|rf|cf:Fr/245 rf:Av/245 OF:Vg
+23|Sean Murphy|28|c|c:Av/127 Cthr:Av PB:1
+23|Zach Neto|22|ss|ss:Av/80
+23|Vinnie Pasquantino|25|1b|1b:Fr/69
+23|Oswald Peraza|23|3b|2b:Av/110 3b:Vg/97 ss:Av/91
+23|Ceddanne Rafaela|22|cf|2b:Fr/98 ss:Fr/117 cf:Av/77 OF:Av
+23|Keibert Ruiz|24|c|c:Fr/105 Cthr:Fr PB:3
+23|Trevor Story|30|ss|ss:Vg/71
+23|Eugenio Suarez|31|3b|3b:Av/55
+23|Leody Taveras|24|cf|cf:Av/23 OF:Av
+23|Tyrone Taylor|29|rf|lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Av
+23|Spencer Torkelson|23|1b|1b:Fr/165
+23|Ildemaro Vargas|31|3b|2b:Vg/79 3b:Vg/105 ss:Av/104 lf:Av/89 OF:Av
+23|Ozzie Albies|26|2b|2b:Av/95
+23|Nolan Arenado|32|3b|3b:Vg/72
+23|Jose Barrero|25|ss|ss:Fr/92 cf:Pr/139 OF:Av
+23|Kerry Carpenter|25|rf|lf:Av/148 rf:Av/148 OF:Av
+23|Yainer Diaz|24|c|c:Fr/160 1b:Pr/87 Cthr:Vg PB:0
+23|Brenton Doyle|25|cf|cf:Ex/22 OF:Vg
+23|Ian Happ|28|lf|lf:Av/93 OF:Fr
+23|Austin Hays|27|lf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Vg
+23|Kevin Kiermaier|33|cf|cf:Ex/94 OF:Vg
+23|Tucupita Marcano|23|ss|2b:Av/82 ss:Fr/77
+23|Ryan McKenna|26|rf|lf:Vg/88 cf:Av/88 rf:Vg/88 OF:Vg
+23|Joey Meneses|31|dh|1b:Av/69 rf:Fr/98 OF:Fr
+23|Kevin Newman|29|3b|1b:Vg/89 2b:Av/81 3b:Av/109 ss:Fr/105
+23|Richie Palacios|26|lf|2b:Fr/98 lf:Fr/214 cf:Pr/214 rf:Fr/214 OF:Av
+23|Harold Ramirez|28|dh|1b:Pr/95 lf:Fr/82 rf:Fr/82 OF:Av
+23|Gary Sanchez|30|c|c:Vg/59 Cthr:Av PB:4
+23|Kevin Smith|26|ss|3b:Vg/100 ss:Av/71
+23|Ezequiel Tovar|21|ss|ss:Vg/45
+23|Chad Wallach|31|c|c:Fr/60 Cthr:Vg PB:4
+23|Alec Bohm|26|3b|1b:Av/191 3b:Fr/60
+23|Nick Castellanos|31|rf|rf:Fr/0 OF:Fr
+23|Xavier Edwards|23|2b|2b:Fr/68 cf:Fr/96 OF:Av
+23|Freddy Fermin|28|c|c:Av/218 Cthr:Vg PB:4
+23|Connor Joe|30|rf|1b:Vg/70 lf:Av/65 rf:Av/65 OF:Av
+23|Brandon Lowe|28|2b|2b:Av/140
+23|Cade Marlowe|26|lf|lf:Vg/57 cf:Vg/57 rf:Vg/57 OF:Av
+23|Zach McKinstry|28|3b|2b:Av/125 3b:Vg/139 ss:Av/90 lf:Vg/32 cf:Av/32 rf:Vg/32 OF:Pr
+23|Whit Merrifield|34|2b|2b:Av/111 lf:Av/62 rf:Av/62 OF:Av
+23|Brad Miller|33|dh|1b:Av/98
+23|Blake Perkins|26|rf|lf:Ex/78 cf:Vg/78 rf:Ex/78 OF:Fr
+23|Carlos Santana|37|1b|1b:Av/137
+23|Marcus Semien|32|2b|2b:Ex/63
+23|Lane Thomas|27|rf|cf:Fr/116 rf:Av/116 OF:Fr
+23|Christian Vazquez|32|c|c:Av/118 1b:Pr/95 2b:Pr/100 Cthr:Av PB:2
+23|Joey Wiemer|24|cf|lf:Vg/83 cf:Av/83 rf:Vg/83 OF:Av
+23|Riley Adams|27|c|c:Av/87 Cthr:Av PB:4
+23|Christian Arroyo|28|2b|2b:Av/60 3b:Av/99 ss:Fr/95
+23|Lawrence Butler|22|cf|cf:Fr/41 rf:Fr/41 OF:Ex
+23|Evan Carter|20|lf|lf:Vg/65 cf:Vg/65 rf:Vg/65 OF:Vg
+23|Christian Encarnacn-Stran|23|1b|1b:Av/135 3b:Fr/92 rf:Fr/99 OF:Fr
+23|Santiago Espinal|28|2b|2b:Av/236 3b:Vg/100 ss:Av/96
+23|Ke'Bryan Hayes|26|3b|3b:Ex/44
+23|Ha-Seong Kim|27|2b|2b:Ex/63 3b:Vg/68 ss:Av/108
+23|Heston Kjerstad|24|dh|lf:Av/96 rf:Av/96 OF:Av
+23|Andrew Knizner|28|c|c:Av/25 Cthr:Av PB:2
+23|Luis Matos|21|cf|lf:Fr/205 cf:Pr/205 rf:Fr/205 OF:Av
+23|Matt McLain|23|ss|2b:Vg/169 ss:Av/27
+23|Mickey Moniak|25|cf|lf:Vg/191 cf:Av/191 rf:Vg/191 OF:Fr
+23|Lars Nootbaar|25|cf|lf:Vg/60 cf:Av/60 rf:Vg/60 OF:Vg
+23|Matt Olson|29|1b|1b:Av/114
+23|Luke Raley|28|rf|1b:Av/96 lf:Av/0 cf:Av/0 rf:Av/0 OF:Vg
+23|Brayan Rocchio|22|ss|3b:Fr/126 ss:Pr/107
+23|Blake Sabol|25|c|c:Ex/143 lf:Fr/143 OF:Fr Cthr:Av PB:6
+23|Jose Siri|27|cf|cf:Vg/77 OF:Ex
+23|Matt Vierling|26|rf|3b:Av/71 lf:Av/35 cf:Fr/35 rf:Av/35 OF:Fr
+23|Ronald Acuna|25|rf|rf:Fr/140 OF:Vg
+23|Brian Anderson|30|3b|3b:Av/92 rf:Fr/43 OF:Vg
+23|Gabriel Arias|23|ss|1b:Vg/69 2b:Av/98 3b:Av/123 ss:Fr/57 rf:Fr/200 OF:Fr
+23|Xander Bogaerts|30|ss|ss:Av/55
+23|Triston Casas|23|1b|1b:Fr/97
+23|Elly De La Cruz|21|ss|3b:Vg/67 ss:Av/176
+23|Dominic Fletcher|25|cf|lf:Ex/109 cf:Vg/109 rf:Ex/109 OF:Av
+23|Ty France|28|1b|1b:Av/15
+23|Stone Garrett|27|lf|lf:Vg/139 rf:Vg/139 OF:Fr
+23|Zack Gelof|23|2b|2b:Av/74
+23|Alex Kirilloff|25|1b|1b:Pr/132 lf:Fr/77 rf:Fr/77 OF:Fr
+23|Nick Loftin|24|2b|1b:Vg/92 2b:Av/90 3b:Av/94
+23|Noelvi Marte|21|3b|3b:Fr/145 ss:Fr/95
+23|Jorge Mateo|28|ss|ss:Av/113 cf:Fr/96 OF:Av
+23|Gabriel Moreno|23|c|c:Av/42 Cthr:Ex PB:0
+23|Brandon Nimmo|30|cf|lf:Vg/92 cf:Av/92 OF:Av
+23|Everson Pereira|22|lf|lf:Av/53 OF:Av
+23|Cal Raleigh|26|c|c:Av/108 Cthr:Vg PB:1
+23|Jorge Soler|31|dh|rf:Fr/52 OF:Fr
+23|Alek Thomas|23|cf|cf:Vg/58 OF:Ex
+23|Taylor Walls|26|2b|2b:Vg/70 3b:Vg/86 ss:Av/137
+23|Jordan Westburg|24|2b|2b:Vg/35 3b:Vg/88
+23|Greg Allen|30|lf|lf:Av/83 cf:Av/83 rf:Av/83 OF:Av
+23|Nick Allen|24|ss|2b:Ex/99 ss:Vg/90
+23|Jake Burger|27|3b|1b:Av/95 2b:Pr/92 3b:Fr/102
+23|Michael Busch|25|3b|1b:Pr/98 2b:Pr/98 3b:Pr/159
+23|J.D. Davis|30|3b|1b:Vg/83 3b:Fr/88
+23|Riley Greene|22|cf|lf:Av/210 cf:Av/210 rf:Av/210 OF:Av
+23|Sam Huff|25|dh|c:Av/92 1b:Pr/99 Cthr:Fr PB:4
+23|Ryan Jeffers|26|c|c:Av/52 Cthr:Av PB:4
+23|Manuel Margot|28|cf|cf:Av/142 rf:Vg/142 OF:Fr
+23|Jeff McNeil|31|2b|2b:Av/57 lf:Vg/134 cf:Av/134 rf:Vg/134 OF:Fr
+23|MJ Melendez|24|rf|c:Vg/107 lf:Pr/251 rf:Pr/251 OF:Av Cthr:Fr PB:6
+23|Bryan Reynolds|28|lf|lf:Av/74 cf:Fr/74 OF:Av
+23|Josh Rojas|29|2b|2b:Av/126 3b:Av/116 lf:Av/100 OF:Fr
+23|Eddie Rosario|31|lf|lf:Av/143 OF:Av
+23|Andrew Stevenson|29|cf|lf:Vg/145 cf:Vg/145 OF:Av
+23|Mike Tauchman|32|cf|lf:Av/190 cf:Fr/190 rf:Av/190 OF:Av
+23|Miguel Vargas|23|2b|1b:Av/97 2b:Fr/124
+23|Connor Wong|27|c|c:Vg/133 2b:Pr/99 Cthr:Vg PB:3
+23|Jose Azocar|27|rf|lf:Vg/50 cf:Vg/50 rf:Vg/50 OF:Av
+23|Brett Baty|23|3b|3b:Fr/118
+23|Mark Canha|34|lf|1b:Av/113 3b:Fr/99 lf:Av/59 rf:Av/59 OF:Av
+23|Garrett Cooper|32|1b|1b:Vg/89
+23|Travis d'Arnaud|34|c|c:Av/105 Cthr:Fr PB:1
+23|Jason Delay|28|c|c:Av/130 Cthr:Av PB:0
+23|Mitch Haniger|32|lf|lf:Av/172 rf:Av/172 OF:Av
+23|Enrique Hernandez|31|ss|1b:Av/94 2b:Fr/119 3b:Fr/112 ss:Fr/212 lf:Vg/53 cf:Av/53 rf:Vg/53 OF:Ex
+23|Aaron Hicks|33|cf|lf:Av/116 cf:Fr/116 rf:Av/116 OF:Vg
+23|Sam Hilliard|29|cf|lf:Av/63 cf:Av/63 rf:Av/63 OF:Av
+23|J.P. Martinez|27|lf|lf:Av/84 cf:Fr/84 rf:Av/84 OF:Av
+23|Francisco Mejia|27|c|c:Av/163 Cthr:Fr PB:0
+23|Jeremy Pena|25|ss|ss:Vg/91
+23|Jace Peterson|33|3b|2b:Av/97 3b:Av/49
+23|Hunter Renfroe|31|rf|1b:Av/92 rf:Av/172 OF:Av
+23|Jonathan Schoop|31|3b|2b:Vg/95 3b:Vg/133
+23|Dominic Smith|28|1b|1b:Vg/108
+23|Jack Suwinski|24|cf|lf:Av/28 cf:Fr/28 rf:Av/28 OF:Av
+23|Rowdy Tellez|28|1b|1b:Av/71
+23|Luis Urias|26|2b|2b:Av/110 3b:Av/91
+23|Jonathan Aranda|25|dh|1b:Av/165 2b:Pr/95 3b:Fr/97
+23|Randy Arozarena|28|lf|lf:Av/0 OF:Av
+23|Osleivis Basabe|22|ss|2b:Fr/95 3b:Av/136 ss:Fr/69 lf:Av/99 rf:Av/99 OF:Fr
+23|Will Brennan|25|rf|lf:Av/98 cf:Av/98 rf:Av/98 OF:Vg
+23|Jazz Chisholm|25|cf|cf:Fr/139 OF:Vg
+23|Michael Conforto|30|rf|lf:Fr/102 rf:Fr/102 OF:Vg
+23|Henry Davis|23|rf|c:Av/100 rf:Pr/300 OF:Av Cthr:Fr PB:4
+23|Brandon Drury|30|2b|1b:Vg/42 2b:Av/42
+23|Tyler Freeman|24|3b|2b:Fr/107 3b:Fr/102 ss:Pr/106
+23|Andy Ibanez|30|2b|1b:Ex/96 2b:Vg/108 3b:Vg/105 lf:Vg/200 rf:Vg/200 OF:Av
+23|Edouard Julien|24|2b|1b:Vg/97 2b:Av/63
+23|J.D. Martinez|35|dh|lf:Fr/100 OF:Fr
+23|James McCann|33|c|c:Av/75 1b:Pr/100 Cthr:Vg PB:2
+23|Jake Meyers|27|cf|lf:Ex/134 cf:Ex/134 OF:Av
+23|Garrett Mitchell|24|cf|cf:Vg/69 OF:Fr
+23|Andruw Monasterio|26|3b|2b:Av/89 3b:Vg/106 ss:Av/93
+23|Joey Ortiz|24|2b|2b:Vg/91 3b:Vg/97 ss:Av/95
+23|James Outman|26|cf|lf:Vg/51 cf:Av/51 rf:Vg/51 OF:Av
+23|Jorge Polanco|29|2b|2b:Fr/162 3b:Av/100
+23|Nick Pratto|24|1b|1b:Fr/136 lf:Fr/69 rf:Fr/69 OF:Pr
+23|Nick Senzel|28|3b|2b:Av/95 3b:Av/123 lf:Fr/42 cf:Pr/42 rf:Fr/42 OF:Av
+23|Tyler Stephenson|26|c|c:Fr/73 1b:Pr/92 Cthr:Av PB:2
+23|Gio Urshela|31|3b|1b:Vg/112 2b:Av/100 3b:Av/130 ss:Fr/104
+23|Wilyer Abreu|24|cf|lf:Av/131 cf:Fr/131 rf:Av/131 OF:Vg
+23|Miguel Amaya|24|c|c:Vg/137 Cthr:Pr PB:3
+23|Tim Anderson|30|ss|2b:Av/138 ss:Fr/128
+23|Jonah Bride|27|3b|1b:Ex/97 3b:Vg/95
+23|Jose Caballero|26|2b|2b:Ex/115 3b:Ex/91 ss:Ex/101 lf:Pr/100 OF:Av
+23|Dominic Canzone|25|lf|lf:Av/109 rf:Av/109 OF:Av
+23|Aledmys Diaz|32|ss|1b:Ex/95 2b:Av/86 3b:Av/85 ss:Fr/91 lf:Av/189 OF:Av
+23|Eric Haase|30|c|c:Fr/75 lf:Pr/144 OF:Fr Cthr:Av PB:0
+23|Travis Jankowski|32|lf|lf:Vg/0 cf:Vg/0 rf:Vg/0 OF:Fr
+23|Max Kepler|30|rf|rf:Vg/37 OF:Av
+23|Isiah Kiner-Falefa|28|cf|3b:Vg/100 ss:Av/98 lf:Av/155 cf:Fr/155 rf:Av/155 OF:Av
+23|Nicky Lopez|28|2b|1b:Ex/96 2b:Vg/66 3b:Ex/58 ss:Vg/99 lf:Av/97 OF:Av
+23|Jake McCarthy|25|rf|cf:Av/123 rf:Vg/123 OF:Av
+23|Yoan Moncada|28|3b|3b:Av/79
+23|Tyler O'Neill|28|lf|lf:Vg/144 cf:Av/144 OF:Fr
+23|Kyren Paris|21|ss|2b:Vg/97 ss:Vg/85 cf:Av/97 OF:Av
+23|Salvador Perez|33|c|c:Av/18 1b:Pr/105 Cthr:Vg PB:1
+23|Emmanuel Rivera|27|3b|1b:Ex/123 3b:Av/70
+23|Miguel Rojas|34|ss|2b:Ex/99 ss:Vg/52
+23|Davis Schneider|24|2b|2b:Vg/63 3b:Vg/112 lf:Av/97 OF:Av
+23|Canaan Smith-Njigba|24|rf|lf:Fr/84 rf:Fr/84 OF:Av
+23|Myles Straw|28|cf|cf:Vg/0 OF:Av
+23|Enmanuel Valdez|24|2b|2b:Fr/232
+23|Jared Walsh|29|1b|1b:Av/102 rf:Av/85 OF:Av
+23|Drew Waters|24|cf|lf:Av/195 cf:Av/195 rf:Av/195 OF:Av
+23|Masataka Yoshida|29|lf|lf:Fr/186 OF:Av
+23|Mike Zunino|32|c|c:Fr/116 Cthr:Fr PB:6
+23|Nick Ahmed|33|ss|ss:Vg/138
+23|Luis Arraez|26|2b|1b:Vg/82 2b:Fr/52
+23|Akil Baddoo|24|lf|lf:Vg/91 cf:Av/91 rf:Vg/91 OF:Av
+23|Victor Caratini|29|c|c:Av/24 1b:Pr/98 Cthr:Av PB:0
+23|William Contreras|25|c|c:Av/133 Cthr:Av PB:1
+23|Brendan Donovan|26|2b|1b:Vg/81 2b:Fr/134 3b:Av/94 ss:Fr/98 lf:Fr/61 rf:Fr/61 OF:Ex
+23|Freddie Freeman|33|1b|1b:Av/15
+23|Joey Gallo|29|1b|1b:Av/36 lf:Av/164 cf:Fr/164 rf:Av/164 OF:Pr
+23|Evan Longoria|37|3b|3b:Av/77
+23|Julio Y. Rodriguez|22|cf|cf:Vg/46 OF:Vg
+23|Brent Rooker|28|dh|lf:Pr/254 rf:Pr/254 OF:Av
+23|Jesus Sanchez|25|rf|lf:Av/125 cf:Fr/125 rf:Av/125 OF:Ex
+23|Josh Smith|25|3b|2b:Av/98 3b:Av/96 ss:Fr/140 lf:Vg/137 OF:Ex
+23|Dansby Swanson|29|ss|ss:Ex/71
+23|Michael A. Taylor|32|cf|cf:Vg/85 OF:Av
+23|Matt Thaiss|28|c|c:Av/158 1b:Pr/97 Cthr:Av PB:1
+23|Kyle Tucker|26|rf|rf:Av/79 OF:Av
+23|Pete Alonso|28|1b|1b:Av/100
+23|Jake Bauers|27|rf|1b:Av/66 lf:Pr/270 rf:Pr/270 OF:Av
+23|Harold Castro|29|2b|2b:Pr/84 3b:Pr/96 ss:Pr/97 lf:Fr/81 cf:Fr/81 rf:Fr/81 OF:Av
+23|Elias Diaz|32|c|c:Av/141 Cthr:Vg PB:2
+23|Kyle Farmer|32|3b|1b:Vg/99 2b:Av/55 3b:Av/112 ss:Fr/68 lf:Av/100 OF:Fr
+23|Sal Frelick|23|rf|lf:Vg/11 cf:Vg/11 rf:Vg/11 OF:Pr
+23|Ben Gamel|31|lf|lf:Fr/190 rf:Fr/190 OF:Fr
+23|Max Muncy|32|3b|3b:Av/150
+23|Josh Naylor|26|1b|1b:Vg/101 rf:Pr/100 OF:Av
+23|Austin Nola|33|c|c:Vg/47 Cthr:Fr PB:1
+23|Cristian Pache|24|cf|lf:Ex/111 cf:Vg/111 rf:Ex/111 OF:Av
+23|Joc Pederson|31|dh|1b:Av/99 lf:Fr/300 rf:Fr/300 OF:Av
+23|David Peralta|35|lf|lf:Vg/79 rf:Vg/79 OF:Vg
+23|Jurickson Profar|30|lf|1b:Av/94 lf:Fr/192 rf:Fr/192 OF:Av
+23|Heliot Ramos|23|lf|lf:Fr/172 cf:Pr/172 rf:Fr/172 OF:Av
+23|Gavin Sheets|27|rf|1b:Fr/171 lf:Fr/78 rf:Fr/78 OF:Fr
+23|Zack Short|28|2b|2b:Av/100 3b:Av/138 ss:Fr/97 cf:Av/100 rf:Av/100 OF:Fr
+23|Trea Turner|30|ss|ss:Av/152
+23|Jared Young|27|1b|1b:Pr/164
+23|C.J. Abrams|22|ss|ss:Av/127
+23|Jake Alu|26|lf|2b:Vg/101 3b:Vg/93 lf:Av/59 OF:Av
+23|Joey Bart|26|c|c:Vg/104 Cthr:Av PB:2
+23|Oswaldo Cabrera|24|lf|2b:Av/129 3b:Vg/94 ss:Av/125 lf:Av/69 rf:Av/69 OF:Vg
+23|Dylan Carlson|24|cf|lf:Av/58 cf:Av/58 rf:Av/58 OF:Av
+23|Yandy Diaz|31|1b|1b:Av/79 3b:Pr/94
+23|Tommy Edman|28|ss|2b:Vg/96 ss:Vg/90 cf:Vg/29 rf:Vg/29 OF:Fr
+23|?||2b|2b:Fr/119
+23|Trent Grisham|26|cf|cf:Vg/107 OF:Av
+23|Nico Hoerner|26|2b|2b:Ex/82 ss:Vg/102
+23|Alejandro Kirk|24|c|c:Av/84 Cthr:Fr PB:1
+23|Steven Kwan|25|lf|lf:Ex/92 OF:Fr
+23|DJ LeMahieu|34|3b|1b:Ex/90 2b:Av/86 3b:Av/16
+23|Marco Luciano|21|ss|ss:Fr/96
+23|Jordan Luplow|29|lf|1b:Av/97 lf:Av/72 cf:Fr/72 rf:Av/72 OF:Ex
+23|Nick Madrigal|26|3b|2b:Av/85 3b:Ex/62
+23|Ryan Noda|27|1b|1b:Av/166 lf:Av/97 rf:Av/97 OF:Av
+23|Amed Rosario|27|ss|2b:Av/62 ss:Fr/135
+23|Austin Slater|30|cf|lf:Vg/149 cf:Av/149 rf:Vg/149 OF:Vg
+23|Will Smith|28|c|c:Av/50 Cthr:Av PB:1
+23|Nelson Velazquez|24|rf|lf:Fr/109 cf:Pr/109 rf:Fr/109 OF:Fr
+23|Jesse Winker|29|dh|lf:Pr/98 rf:Pr/98 OF:Fr
+23|Jose Altuve|33|2b|2b:Fr/171
+23|Jacob Amaya|24|ss|ss:Av/96
+23|Orlando Arcia|28|ss|ss:Av/87
+23|Harrison Bader|29|cf|cf:Vg/205 OF:Vg
+23|Cody Bellinger|27|cf|1b:Vg/124 cf:Av/83 OF:Av
+23|Willson Contreras|31|c|c:Vg/136 Cthr:Ex PB:3
+23|J.P. Crawford|28|ss|ss:Fr/102
+23|Hunter Goodman|23|rf|1b:Av/88 rf:Fr/84 OF:Av
+23|Bryce Harper|30|dh|1b:Av/80
+23|Manny Machado|30|3b|3b:Vg/67
+23|Nick Martini|33|dh|1b:Av/98 lf:Pr/84 rf:Pr/84 OF:Fr
+23|Reese McGuire|28|c|c:Av/36 Cthr:Av PB:1
+23|Wade Meckler|23|cf|lf:Av/137 cf:Av/137 OF:Pr
+23|Cedric Mullins|28|cf|cf:Av/95 OF:Pr
+23|?||cf|lf:Vg/69 cf:Av/69 OF:Pr
+23|Omar Narvaez|31|c|c:Av/144 Cthr:Fr PB:2
+23|Tommy Pham|35|lf|lf:Av/233 cf:Fr/233 rf:Av/233 OF:Av
+23|Rob Refsnyder|32|lf|lf:Fr/13 cf:Pr/13 rf:Fr/13 OF:Av
+23|Anthony Rendon|33|3b|3b:Fr/168
+23|Jacob Stallings|33|c|c:Av/103 Cthr:Av PB:2
+23|DJ Stewart|29|rf|lf:Fr/101 rf:Fr/101 OF:Fr
+23|Kyle Stowers|25|rf|lf:Av/147 rf:Av/147 OF:Av
+23|Garrett Stubbs|30|c|c:Vg/159 Cthr:Av PB:3
+23|Abraham Toro|26|3b|1b:Vg/97 3b:Fr/111
+23|Ramon Urias|29|3b|1b:Ex/86 2b:Av/73 3b:Av/88
+23|Seth Brown|30|rf|1b:Fr/78 lf:Av/0 rf:Av/0 OF:Av
+23|Alexander Canario|23|dh|lf:Fr/97 cf:Fr/97 rf:Fr/97 OF:Av
+23|Matt Chapman|30|3b|3b:Vg/85
+23|Mauricio Dubon|28|2b|1b:Ex/97 2b:Vg/152 ss:Av/102 lf:Vg/45 cf:Vg/45 rf:Vg/45 OF:Av
+23|Eduardo Escobar|34|3b|1b:Av/92 2b:Fr/78 3b:Fr/130
+23|Paul Goldschmidt|35|1b|1b:Av/32
+23|Nolan Gorman|23|2b|2b:Fr/112 3b:Fr/97
+23|Aaron Judge|31|rf|cf:Fr/62 rf:Av/62 OF:Av
+23|Jarred Kelenic|23|lf|lf:Av/133 cf:Av/133 rf:Av/133 OF:Av
+23|Jose Miranda|25|3b|1b:Av/100 3b:Fr/136
+23|Carlos Perez|32|c|c:Av/97 1b:Fr/88 Cthr:Ex PB:3
+23|Giancarlo Stanton|33|dh|lf:Pr/50 rf:Pr/50 OF:Fr
+23|Taylor Ward|29|lf|1b:Fr/99 lf:Av/0 OF:Pr
+23|Seby Zavala|29|c|c:Av/89 Cthr:Av PB:3
+23|Carlos Correa|28|ss|ss:Av/50
+23|Mitch Garver|32|dh|c:Fr/104 Cthr:Av PB:2
+23|Andres Gimenez|24|2b|2b:Ex/63
+23|Jason Heyward|33|rf|1b:Av/98 lf:Vg/211 cf:Av/211 rf:Vg/211 OF:Av
+23|Luke Maile|32|c|c:Av/108 Cthr:Fr PB:3
+23|Christopher Morel|24|dh|2b:Fr/96 3b:Fr/122 ss:Pr/98 lf:Pr/137 cf:Pr/137 rf:Pr/137 OF:Av
+23|Liover Peguero|22|ss|2b:Av/58 ss:Fr/129
+23|Kevin Pillar|34|lf|lf:Vg/83 cf:Av/83 rf:Vg/83 OF:Fr
+23|Pablo Reyes|29|ss|1b:Vg/100 2b:Av/216 3b:Av/97 ss:Fr/102
+23|Austin Riley|26|3b|3b:Av/75
+23|Jake Rogers|28|c|c:Av/102 Cthr:Vg PB:1
+23|Johan Rojas|22|cf|cf:Ex/114 OF:Av
+23|Lenyn Sosa|23|2b|2b:Fr/92 3b:Av/108
+23|George Springer|33|rf|rf:Av/0 OF:Fr
+23|Jared Triolo|25|3b|1b:Ex/90 2b:Ex/83 3b:Ex/82
+23|Daulton Varsho|26|lf|lf:Vg/26 cf:Vg/26 OF:Vg
+23|Christian Walker|32|1b|1b:Ex/32
+23|Andrew Benintendi|28|lf|lf:Av/118 OF:Av
+23|Mookie Betts|30|rf|2b:Av/63 ss:Av/128 rf:Vg/0 OF:Vg
+23|Alex Bregman|29|3b|3b:Av/99
+23|Kris Bryant|31|rf|1b:Pr/89 lf:Fr/232 rf:Fr/232 OF:Pr
+23|Oscar Colas|24|rf|cf:Av/295 rf:Av/295 OF:Fr
+23|Jake Cronenworth|29|1b|1b:Vg/46 2b:Fr/77
+23|Jordan Diaz|22|3b|1b:Fr/177 2b:Pr/61 3b:Pr/173
+23|Jarren Duran|26|cf|lf:Av/48 cf:Fr/48 rf:Av/48 OF:Av
+23|Stuart Fairchild|27|lf|lf:Vg/104 cf:Av/104 rf:Vg/104 OF:Vg
+23|Jake Fraley|28|rf|lf:Av/59 rf:Av/59 OF:Fr
+23|Wander Franco|22|ss|ss:Ex/77
+23|Robbie Grossman|33|lf|lf:Av/267 rf:Av/267 OF:Pr
+23|Jonah Heim|28|c|c:Fr/25 Cthr:Vg PB:3
+23|Chas McCormick|28|cf|lf:Vg/33 cf:Vg/33 rf:Vg/33 OF:Ex
+23|Curtis Mead|22|3b|2b:Vg/94 3b:Vg/105 ss:Av/99
+23|Logan O'Hoppe|23|c|c:Av/64 Cthr:Av PB:3
+23|J.T. Realmuto|32|c|c:Av/20 Cthr:Vg PB:2
+23|Luis Rengifo|26|2b|2b:Fr/100 3b:Fr/103 ss:Pr/181 lf:Av/127 cf:Av/127 rf:Av/127 OF:Av
+23|Jose A. Rodriguez|22|2b|2b:Av/100
+23|Eguy Rosario|23|3b|3b:Ex/98
+23|Spencer Steer|25|1b|1b:Av/214 2b:Pr/75 3b:Pr/136 lf:Fr/36 rf:Fr/36 OF:Av
+23|Matt Wallner|25|lf|lf:Fr/83 rf:Fr/83 OF:Av
+23|Austin Wells|23|c|c:Vg/90 Cthr:Pr PB:2
+23|Masyn Winn|21|ss|ss:Pr/85
+23|Cavan Biggio|28|2b|1b:Vg/79 2b:Av/64 3b:Av/89 rf:Av/141 OF:Fr
+23|Vidal Brujan|25|2b|2b:Fr/113 3b:Fr/97 ss:Pr/166 rf:Vg/93 OF:Av
+23|Alec Burleson|24|lf|1b:Fr/79 lf:Pr/23 rf:Pr/23 OF:Fr
+23|Luis Campusano|24|c|c:Av/106 Cthr:Fr PB:3
+23|David Fry|27|c|c:Vg/104 1b:Pr/86 3b:Pr/99 lf:Pr/206 rf:Pr/206 OF:Fr Cthr:Fr PB:5
+23|Oscar Gonzalez|25|rf|lf:Fr/51 rf:Fr/51 OF:Fr
+23|Teoscar Hernandez|30|rf|rf:Av/94 OF:Av
+23|Nolan Jones|25|lf|1b:Av/124 3b:Fr/98 lf:Fr/134 cf:Fr/134 rf:Fr/134 OF:Ex
+23|Corey Julks|27|lf|lf:Av/87 rf:Av/87 OF:Vg
+23|Shea Langeliers|25|c|c:Av/122 Cthr:Vg PB:3
+23|Korey Lee|24|c|c:Av/161 Cthr:Fr PB:4
+23|Royce Lewis|24|3b|3b:Vg/118
+23|Brandon Marsh|25|cf|lf:Vg/148 cf:Vg/148 rf:Vg/148 OF:Av
+23|Ryan O'Hearn|29|1b|1b:Vg/74 lf:Pr/165 rf:Pr/165 OF:Fr
+23|Victor Robles|26|cf|cf:Av/39 OF:Fr
+23|Casey Schmitt|24|ss|2b:Av/73 3b:Av/159 ss:Fr/79
+23|Kyle Schwarber|30|lf|lf:Pr/239 OF:Av
+23|Bryson Stott|25|2b|2b:Vg/58
+23|Brice Turang|23|2b|2b:Vg/95 ss:Av/75
+23|Patrick Wisdom|31|3b|1b:Av/154 3b:Fr/187 lf:Pr/183 rf:Pr/183 OF:Av
+23|Jacob Young|23|cf|cf:Av/99 OF:Av
+23|Francisco Alvarez|21|c|c:Av/171 Cthr:Av PB:4
+23|Brandon Belt|35|dh|1b:Av/95
+23|Charlie Blackmon|36|dh|rf:Fr/120 OF:Fr
+23|Rodolfo Castro|24|ss|2b:Fr/170 3b:Fr/112 ss:Pr/180
+23|Willi Castro|26|lf|2b:Vg/92 3b:Vg/56 ss:Av/95 lf:Av/124 cf:Fr/124 rf:Av/124 OF:Av
+23|Estevan Florial|25|cf|cf:Fr/132 OF:Av
+23|Mike Ford|30|dh|1b:Vg/89
+23|Yasmani Grandal|34|c|c:Av/64 1b:Pr/93 Cthr:Pr PB:2
+23|Vaughn Grissom|22|ss|2b:Pr/96 ss:Pr/181
+23|Kyle Isbel|26|cf|cf:Ex/41 OF:Fr
+23|Ryan McMahon|28|3b|2b:Vg/95 3b:Vg/84
+23|Matt Mervis|25|1b|1b:Av/130
+23|Elehuris Montero|24|1b|1b:Av/83 3b:Pr/150
+23|Ryan Mountcastle|26|1b|1b:Av/52
+23|Geraldo Perdomo|23|ss|2b:Vg/67 3b:Vg/92 ss:Av/40
+23|Luis Robert|25|cf|cf:Av/65 OF:Fr
+23|Seiya Suzuki|28|rf|rf:Av/110 OF:Vg
+23|Gleyber Torres|26|2b|2b:Av/176
+23|Christian Bethancourt|31|c|c:Fr/55 Cthr:Av PB:2
+23|JJ Bleday|25|lf|lf:Fr/148 cf:Pr/148 rf:Fr/148 OF:Av
+23|Paul DeJong|29|ss|ss:Vg/49
+23|Adam Duvall|34|cf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Vg
+23|Thairo Estrada|27|2b|2b:Av/75 ss:Av/120 lf:Fr/96 OF:Av
+23|Francisco Lindor|29|ss|ss:Vg/70
+23|Michael Massey|25|2b|2b:Fr/46
+23|Marcell Ozuna|32|dh|lf:Fr/97 OF:Fr
+23|Anthony Rizzo|33|1b|1b:Vg/97
+23|Donovan Solano|35|1b|1b:Av/113 2b:Fr/77 3b:Fr/120
+23|Edmundo Sosa|27|3b|2b:Vg/95 3b:Vg/146 ss:Av/80 cf:Pr/100 OF:Fr
+23|Juan Soto|24|lf|lf:Fr/93 OF:Fr
+23|Jose Trevino|30|c|c:Vg/87 Cthr:Vg PB:2
+23|Justin Turner|38|dh|1b:Vg/162 2b:Fr/90 3b:Fr/137
+23|Anthony Volpe|22|ss|ss:Vg/114
+23|LaMonte Wade|29|1b|1b:Av/195 lf:Fr/78 cf:Fr/78 rf:Fr/78 OF:Av
+23|Elvis Andrus|34|2b|2b:Vg/176 3b:Vg/95 ss:Av/136
+23|Ji Hwan Bae|23|2b|2b:Fr/241 ss:Pr/121 cf:Vg/147 OF:Pr
+23|Patrick Bailey|24|c|c:Ex/197 Cthr:Vg PB:4
+23|Josh Bell|30|dh|1b:Av/169
+23|Will Benson|25|rf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Pr
+23|Jeimer Candelario|29|3b|1b:Vg/109 3b:Av/76
+23|Brandon Crawford|36|ss|ss:Av/133
+23|Bryan De La Cruz|26|lf|lf:Av/143 cf:Fr/143 rf:Av/143 OF:Av
+23|Jonny Deluca|24|lf|lf:Av/127 cf:Av/127 rf:Av/127 OF:Av
+23|Wilmer Flores|31|1b|1b:Av/87 2b:Fr/98 3b:Fr/180
+23|Adam Frazier|31|2b|2b:Fr/89 lf:Av/87 rf:Av/87 OF:Av
+23|Adolis Garcia|30|rf|cf:Av/157 rf:Vg/157 OF:Ex
+23|Yan Gomes|35|c|c:Av/86 Cthr:Av PB:2
+23|Randal Grichuk|31|lf|lf:Av/152 cf:Fr/152 rf:Av/152 OF:Av
+23|Michael Harris II|22|cf|cf:Av/52 OF:Ex
+23|Jordan Lawlar|20|ss|ss:Ex/98
+23|Nathaniel Lowe|27|1b|1b:Vg/42
+23|Martin Maldonado|36|c|c:Av/78 Cthr:Vg PB:5
+23|Parker Meadows|23|cf|cf:Vg/37 OF:Vg
+23|Jonathan Ornelas|23|3b|3b:Av/97 ss:Av/99
+23|Joshua Palacios|27|rf|lf:Av/207 cf:Fr/207 rf:Av/207 OF:Fr
+23|Zach Remillard|29|2b|2b:Vg/102 3b:Vg/93 ss:Av/96 lf:Pr/207 rf:Pr/207 OF:Av
+23|Livan Soto|23|ss|2b:Fr/97 ss:Pr/108
+23|Joey Wendle|33|ss|ss:Av/112
+23|Luke Williams|26|ss|1b:Ex/99 3b:Av/98 ss:Fr/95 lf:Av/100 OF:Fr
+23|Jose Abreu|36|1b|1b:Av/85
+23|Yordan Alvarez|26|dh|lf:Pr/31 OF:Vg
+23|Matt Carpenter|37|dh|1b:Av/84
+23|Corbin Carroll|22|rf|lf:Vg/28 cf:Av/28 rf:Vg/28 OF:Fr
+23|Ernie Clement|27|ss|2b:Vg/97 3b:Vg/107 ss:Vg/111
+23|Pete Crow-Armstrong|21|cf|cf:Vg/90 OF:Av
+23|TJ Friedl|27|cf|lf:Av/26 cf:Av/26 rf:Av/26 OF:Av
+23|Kyle Higashioka|33|c|c:Av/160 Cthr:Av PB:3
+23|Tony Kemp|31|lf|2b:Av/130 lf:Av/216 OF:Av
+23|Ketel Marte|29|2b|2b:Av/94 cf:Pr/100 OF:Fr
+23|Dylan Moore|30|lf|1b:Ex/132 2b:Av/111 ss:Av/124 lf:Ex/132 cf:Vg/132 rf:Ex/132 OF:Av
+23|Tom Murphy|32|c|c:Fr/102 Cthr:Av PB:1
+23|Isaac Paredes|24|3b|1b:Vg/77 2b:Av/81 3b:Av/111 ss:Fr/98
+23|Jose E. Ramirez|30|3b|3b:Vg/118
+23|Adley Rutschman|25|c|c:Vg/74 Cthr:Vg PB:0
+23|Corey Seager|29|ss|ss:Av/71
+23|Chris Taylor|32|lf|2b:Av/144 3b:Av/87 ss:Fr/89 lf:Av/91 cf:Av/91 OF:Vg
+23|Brett Wisely|24|2b|2b:Ex/159 lf:Av/81 cf:Av/81 OF:Fr
+23|Christian Yelich|31|lf|lf:Vg/74 OF:Fr
+23|Jo Adell|24|rf|lf:Av/74 cf:Av/74 rf:Av/74 OF:Av
+23|Austin Barnes|33|c|c:Av/80 Cthr:Fr PB:3
+23|Tucker Barnhart|32|c|c:Fr/87 Cthr:Av PB:0
+23|Bo Bichette|25|ss|ss:Fr/76
+23|Ezequiel Duran|24|ss|1b:Vg/98 2b:Av/96 3b:Av/170 ss:Fr/90 lf:Fr/154 rf:Fr/154 OF:Pr
+23|David Fletcher|29|ss|2b:Vg/113 3b:Vg/96 ss:Av/76
+23|Nick Gonzales|24|2b|2b:Av/108 ss:Av/113
+23|Vladimir Guerrero|24|1b|1b:Av/158
+23|Austin Hedges|30|c|c:Fr/140 Cthr:Av PB:1
+23|Jonathan India|26|2b|2b:Fr/160
+23|Josh Jung|25|3b|3b:Vg/32
+23|Josh Lowe|25|rf|lf:Av/86 cf:Fr/86 rf:Av/86 OF:Vg
+23|Starling Marte|34|rf|cf:Fr/51 rf:Av/51 OF:Av
+23|Tyler Nevin|26|3b|1b:Fr/131 3b:Pr/120 lf:Av/92 rf:Av/92 OF:Fr
+23|Edward Olivares|27|lf|lf:Pr/237 cf:Pr/237 rf:Pr/237 OF:Av
+23|Brendan Rodgers|26|2b|2b:Vg/25
+23|Blake Rutherford|26|lf|lf:Av/82 OF:Av
+23|Nolan Schanuel|21|1b|1b:Fr/145
+23|Braden Shewmake|25|ss|ss:Fr/98
+23|Alex Verdugo|27|rf|rf:Vg/80 OF:Av
+23|Mike Yastrzemski|32|cf|lf:Vg/45 cf:Av/45 rf:Vg/45 OF:Fr
+22|Sean Bouchard|26|lf|lf:Vg/56 OF:Fr
+22|Alex Call|27|lf|lf:Av/44 cf:Av/44 rf:Av/44 OF:Vg
+22|Mark Canha|33|lf|3b:Pr/98 lf:Av/0 cf:Fr/0 rf:Av/0 OF:Fr
+22|C.J. Cron|32|1b|1b:Av/110
+22|Yonathan Daza|28|cf|lf:Av/193 cf:Av/193 rf:Av/193 OF:Av
+22|Rafael Devers|25|3b|3b:Fr/99
+22|Nick Fortes|25|c|c:Fr/12 Cthr:Av PB:1
+22|Danny Jansen|27|c|c:Av/193 Cthr:Av PB:1
+22|Bryce Johnson|26|cf|lf:Fr/89 cf:Pr/89 rf:Fr/89 OF:Av
+22|Kyle Lewis|26|dh|lf:Av/94 rf:Av/94 OF:Fr
+22|Mark Mathias|27|dh|1b:Vg/95 2b:Vg/92 3b:Vg/98 lf:Vg/96 rf:Vg/96 OF:Fr
+22|Nick Maton|25|rf|2b:Fr/88 3b:Fr/98 ss:Pr/97 lf:Fr/77 rf:Fr/77 OF:Av
+22|Ryan McMahon|27|3b|2b:Vg/84 3b:Vg/131
+22|Owen Miller|25|1b|1b:Vg/188 2b:Fr/177 3b:Fr/99
+22|Omar Narvaez|30|c|c:Av/98 Cthr:Fr PB:3
+22|Brandon Nimmo|29|cf|cf:Av/0 OF:Fr
+22|Edwin Rios|28|dh|1b:Av/98 3b:Fr/98
+22|Carlos Santana|36|1b|1b:Av/55
+22|Travis Swaggerty|24|lf|lf:Pr/297 cf:Pr/297 OF:Av
+22|Dansby Swanson|28|ss|ss:Vg/49
+22|Gleyber Torres|25|2b|2b:Av/87 ss:Fr/109
+22|Andrew Vaughn|24|lf|1b:Pr/62 2b:Pr/99 lf:Pr/251 rf:Pr/251 OF:Fr
+22|Miguel Andujar|27|lf|lf:Av/62 OF:Fr
+22|Brandon Belt|34|1b|1b:Av/200
+22|Joey Gallo|28|lf|lf:Vg/99 cf:Av/99 rf:Vg/99 OF:Ex
+22|Maikel Garcia|22|ss|ss:Pr/122
+22|Yasmani Grandal|33|c|c:Av/102 1b:Pr/126 Cthr:Fr PB:6
+22|Gunnar Henderson|21|3b|2b:Av/95 3b:Av/65 ss:Fr/101
+22|Jarred Kelenic|22|cf|lf:Av/84 cf:Fr/84 rf:Av/84 OF:Av
+22|Evan Longoria|36|3b|3b:Av/96
+22|Nicky Lopez|27|2b|2b:Vg/63 3b:Vg/65 ss:Vg/73
+22|Otto Lopez|23|ss|2b:Pr/99 ss:Pr/97
+22|Bo Naylor|22|dh|c:Fr/97 Cthr:Pr PB:4
+22|Esteury Ruiz|23|lf|lf:Vg/83 cf:Av/83 rf:Vg/83 OF:Pr
+22|Jesus Sanchez|24|cf|lf:Av/48 cf:Fr/48 rf:Av/48 OF:Vg
+22|Raimel Tapia|28|lf|lf:Av/113 cf:Fr/113 rf:Av/113 OF:Fr
+22|Matt Thaiss|27|c|c:Av/80 1b:Pr/86 3b:Pr/99 Cthr:Av PB:3
+22|Joey Votto|38|1b|1b:Fr/32
+22|Bobby Witt Jr|22|ss|3b:Fr/71 ss:Pr/151
+22|Willy Adames|26|ss|ss:Av/97
+22|David Bote|29|3b|1b:Vg/93 2b:Fr/76 3b:Fr/92
+22|Oneil Cruz|23|ss|ss:Fr/208
+22|Josh Donaldson|36|3b|3b:Vg/108
+22|Marwin Gonzalez|33|ss|1b:Ex/163 2b:Vg/99 3b:Vg/85 ss:Av/73 lf:Ex/62 rf:Ex/62 OF:Av
+22|Ivan Herrera|22|c|c:Vg/88 Cthr:Vg PB:5
+22|Luke Maile|31|c|c:Fr/0 Cthr:Av PB:1
+22|Andrew McCutchen|35|dh|lf:Fr/13 cf:Fr/13 rf:Fr/13 OF:Av
+22|Vinnie Pasquantino|24|1b|1b:Av/111
+22|David Peralta|34|lf|lf:Vg/77 OF:Av
+22|Oswald Peraza|22|ss|2b:Av/93 ss:Fr/82
+22|Keibert Ruiz|23|c|c:Fr/121 Cthr:Av PB:2
+22|Trevor Story|29|2b|2b:Vg/93
+22|Seiya Suzuki|27|rf|rf:Av/162 OF:Ex
+22|Spencer Torkelson|22|1b|1b:Av/40
+22|Luke Voit|31|dh|1b:Fr/225
+22|Christian Yelich|30|lf|lf:Av/44 OF:Av
+22|Ozzie Albies|25|2b|2b:Vg/75
+22|Albert Almora|28|rf|lf:Ex/118 cf:Vg/118 rf:Ex/118 OF:Ex
+22|Jose Barrero|24|ss|ss:Fr/122
+22|Mike Brosseau|28|3b|1b:Av/97 3b:Av/154 ss:Fr/108
+22|Vidal Brujan|24|2b|2b:Av/150 3b:Av/99 ss:Av/93 lf:Av/159 cf:Fr/159 rf:Av/159 OF:Av
+22|Kerry Carpenter|24|dh|lf:Av/70 rf:Av/70 OF:Vg
+22|Yainer Diaz|23|dh|c:Av/100 Cthr:Fr PB:4
+22|Santiago Espinal|27|2b|2b:Vg/57 3b:Ex/120 ss:Vg/90
+22|Darick Hall|26|dh|1b:Av/92
+22|Ian Happ|27|lf|lf:Av/88 cf:Fr/88 OF:Av
+22|Austin Hays|26|lf|lf:Av/29 cf:Fr/29 rf:Av/29 OF:Av
+22|Tyler Heineman|31|c|c:Av/162 Cthr:Av PB:4
+22|Kevin Kiermaier|32|cf|cf:Vg/61 OF:Ex
+22|Shea Langeliers|24|dh|c:Vg/102 Cthr:Pr PB:2
+22|Tucupita Marcano|22|lf|2b:Ex/89 lf:Fr/141 OF:Av
+22|Ryan McKenna|25|lf|lf:Vg/148 cf:Av/148 rf:Vg/148 OF:Vg
+22|Wil Myers|31|rf|1b:Vg/61 lf:Av/94 cf:Fr/94 rf:Av/94 OF:Av
+22|Kevin Newman|28|2b|2b:Av/55 ss:Av/135
+22|Richie Palacios|25|lf|2b:Pr/99 lf:Av/69 OF:Fr
+22|Gary Sanchez|29|c|c:Av/81 Cthr:Av PB:2
+22|Kevin Smith|25|3b|3b:Vg/54 ss:Av/104
+22|Donovan Solano|34|1b|1b:Vg/57 2b:Fr/118 3b:Av/90
+22|Ezequiel Tovar|20|ss|ss:Pr/101
+22|Daniel Vogelbach|29|dh|1b:Fr/124
+22|Hanser Alberto|29|2b|1b:Av/98 2b:Av/136 3b:Av/75 ss:Fr/94 rf:Pr/100 OF:Fr
+22|Alec Bohm|25|3b|1b:Av/89 3b:Fr/105
+22|Nick Castellanos|30|rf|lf:Fr/0 rf:Fr/0 OF:Av
+22|Robinson Chirinos|38|c|c:Av/90 Cthr:Vg PB:2
+22|Leury Garcia|31|2b|2b:Av/98 3b:Av/108 ss:Fr/139 lf:Vg/177 cf:Av/177 rf:Vg/177 OF:Vg
+22|Luis Gonzalez|26|rf|lf:Fr/190 cf:Fr/190 rf:Fr/190 OF:Ex
+22|Connor Joe|29|lf|1b:Ex/133 lf:Av/0 rf:Av/0 OF:Fr
+22|Max Kepler|29|rf|cf:Av/72 rf:Vg/72 OF:Av
+22|Tommy La Stella|33|dh|1b:Av/96 2b:Pr/119 3b:Pr/93
+22|Brandon Lowe|27|2b|2b:Fr/173 rf:Pr/100 OF:Fr
+22|Austin Meadows|27|rf|lf:Av/47 rf:Av/47 OF:Pr
+22|Brad Miller|32|lf|3b:Fr/114 lf:Pr/58 rf:Pr/58 OF:Pr
+22|Marcell Ozuna|31|dh|lf:Fr/104 OF:Fr
+22|Franmil Reyes|26|dh|lf:Pr/81 rf:Pr/81 OF:Av
+22|Victor Reyes|27|rf|lf:Av/102 cf:Fr/102 rf:Av/102 OF:Av
+22|Marcus Semien|31|2b|2b:Vg/62 ss:Av/101
+22|Lane Thomas|26|lf|lf:Av/55 cf:Fr/55 rf:Av/55 OF:Av
+22|Christian Vazquez|31|c|c:Vg/127 1b:Pr/91 Cthr:Av PB:1
+22|Jonathan Villar|31|2b|2b:Pr/166 3b:Pr/159 ss:Pr/117
+22|Riley Adams|26|c|c:Vg/90 1b:Fr/98 Cthr:Av PB:1
+22|Jorge Alfaro|29|c|c:Av/51 Cthr:Av PB:5
+22|Alec Burleson|23|rf|1b:Pr/94 lf:Av/86 rf:Av/86 OF:Av
+22|Ezequiel Duran|23|3b|2b:Fr/118 3b:Av/173
+22|Luis Guillorme|27|2b|2b:Vg/24 3b:Vg/87 ss:Av/107
+22|David Hensley|26|dh|2b:Pr/98 3b:Pr/98 ss:Pr/96 lf:Av/99 OF:Av
+22|Cooper Hummel|27|lf|c:Av/76 lf:Fr/148 rf:Fr/148 OF:Pr Cthr:Av PB:8
+22|Ha-Seong Kim|26|ss|3b:Vg/66 ss:Vg/64
+22|Andrew Knizner|27|c|c:Av/144 1b:Pr/99 Cthr:Ex PB:2
+22|Whit Merrifield|33|2b|1b:Ex/98 2b:Vg/76 lf:Av/13 cf:Av/13 rf:Av/13 OF:Pr
+22|Yoan Moncada|27|3b|3b:Av/56
+22|Mickey Moniak|24|cf|lf:Av/47 cf:Fr/47 rf:Av/47 OF:Pr
+22|Lars Nootbaar|24|rf|lf:Av/94 cf:Av/94 rf:Av/94 OF:Vg
+22|Edward Olivares|26|rf|lf:Fr/104 rf:Fr/104 OF:Fr
+22|Matt Olson|28|1b|1b:Av/105
+22|Luke Raley|27|rf|1b:Pr/97 lf:Av/145 rf:Av/145 OF:Fr
+22|Jean Segura|32|2b|2b:Vg/60
+22|Jose Siri|26|cf|lf:Ex/69 cf:Ex/69 rf:Ex/69 OF:Ex
+22|Matt Vierling|25|cf|1b:Av/100 2b:Fr/96 3b:Fr/110 lf:Av/0 cf:Fr/0 rf:Av/0 OF:Av
+22|Jared Walsh|28|1b|1b:Av/97 lf:Av/99 OF:Fr
+22|Jose Abreu|35|1b|1b:Av/187
+22|Ronald Acuna|24|rf|rf:Av/213 OF:Av
+22|Gabriel Arias|22|3b|1b:Fr/98 2b:Fr/115 3b:Pr/133 ss:Pr/132
+22|Jon Berti|32|2b|2b:Av/56 3b:Av/83 ss:Fr/89 lf:Av/75 cf:Fr/75 OF:Av
+22|Triston Casas|22|1b|1b:Av/97
+22|Brandon Crawford|35|ss|ss:Av/125
+22|Eduardo Escobar|33|3b|2b:Fr/100 3b:Pr/116
+22|Ty France|27|1b|1b:Av/58 3b:Fr/91
+22|Stone Garrett|26|lf|lf:Vg/80 OF:Av
+22|Nolan Gorman|22|2b|2b:Pr/148
+22|Alex Kirilloff|24|lf|1b:Av/74 lf:Fr/133 rf:Fr/133 OF:Pr
+22|Trevor Larnach|25|lf|lf:Vg/34 rf:Vg/34 OF:Vg
+22|Charles Leblanc|26|2b|1b:Av/92 2b:Fr/56 3b:Fr/100
+22|Jorge Mateo|27|ss|ss:Vg/101
+22|Gabriel Moreno|22|c|c:Av/128 3b:Pr/99 lf:Pr/100 OF:Fr Cthr:Av PB:2
+22|Cal Raleigh|25|c|c:Av/92 Cthr:Av PB:1
+22|Anthony Rendon|32|3b|3b:Fr/136
+22|Matt Reynolds|31|2b|1b:Ex/87 2b:Av/181 3b:Av/86 ss:Av/82 lf:Av/87 rf:Av/87 OF:Vg
+22|Jorge Soler|30|lf|lf:Fr/6 OF:Av
+22|Alek Thomas|22|cf|cf:Vg/79 OF:Vg
+22|Alan Trejo|26|ss|2b:Av/79 3b:Vg/97 ss:Av/127
+22|Taylor Walls|25|ss|2b:Vg/99 3b:Vg/98 ss:Av/103
+22|Greg Allen|29|lf|lf:Vg/41 cf:Av/41 rf:Vg/41 OF:Vg
+22|Nick Allen|23|ss|2b:Ex/128 ss:Ex/81
+22|Elvis Andrus|33|ss|ss:Av/67
+22|Christian Bethancourt|30|c|c:Fr/110 1b:Pr/89 3b:Pr/99 Cthr:Vg PB:2
+22|Jake Burger|26|3b|2b:Pr/99 3b:Pr/155
+22|Riley Greene|21|cf|cf:Av/69 OF:Pr
+22|Sam Huff|24|c|c:Vg/144 1b:Fr/94 Cthr:Fr PB:8
+22|Ryan Jeffers|25|c|c:Av/88 Cthr:Av PB:4
+22|Manuel Margot|27|rf|lf:Ex/121 cf:Vg/121 rf:Ex/121 OF:Av
+22|Zach McKinstry|27|2b|2b:Av/68 3b:Av/122 ss:Fr/87 lf:Fr/96 rf:Fr/96 OF:Av
+22|MJ Melendez|23|c|c:Vg/145 lf:Pr/185 rf:Pr/185 OF:Fr Cthr:Vg PB:4
+22|Kevin Pillar|33|lf|lf:Av/94 cf:Fr/94 OF:Av
+22|Chad Pinder|30|lf|1b:Pr/96 3b:Pr/94 lf:Av/55 rf:Av/55 OF:Vg
+22|Jurickson Profar|29|lf|lf:Pr/138 OF:Av
+22|Bryan Reynolds|27|cf|lf:Av/59 cf:Fr/59 OF:Av
+22|Josh Rojas|28|3b|2b:Fr/129 3b:Fr/151
+22|Miguel Vargas|22|lf|1b:Vg/92 lf:Pr/168 OF:Fr
+22|Connor Wong|26|c|c:Av/130 2b:Pr/100 Cthr:Fr PB:4
+22|Seby Zavala|28|c|c:Av/62 1b:Pr/99 Cthr:Fr PB:4
+22|Brett Baty|22|3b|3b:Fr/116
+22|Victor Caratini|28|c|c:Av/74 1b:Pr/98 Cthr:Av PB:3
+22|Harold Castro|28|1b|1b:Fr/165 2b:Pr/141 3b:Pr/134 ss:Pr/114 lf:Pr/96 OF:Fr
+22|Ji-Man Choi|31|1b|1b:Av/70
+22|Willson Contreras|30|c|c:Vg/89 Cthr:Vg PB:5
+22|Franchy Cordero|27|1b|1b:Pr/300 lf:Av/195 cf:Fr/195 rf:Av/195 OF:Vg
+22|Jason Delay|27|c|c:Av/286 Cthr:Fr PB:0
+22|Aaron Hicks|32|cf|lf:Av/37 cf:Fr/37 OF:Ex
+22|Ryan Kreidler|24|3b|2b:Ex/96 3b:Ex/96 ss:Ex/83
+22|Jeremy Pena|24|ss|ss:Ex/135
+22|Jace Peterson|32|3b|1b:Ex/94 2b:Vg/98 3b:Vg/55 lf:Av/81 rf:Av/81 OF:Av
+22|AJ Pollock|34|lf|lf:Av/162 cf:Fr/162 rf:Av/162 OF:Av
+22|Anthony Santander|27|rf|lf:Av/113 rf:Av/113 OF:Av
+22|Mike Siani|22|cf|cf:Fr/87 OF:Av
+22|Dominic Smith|27|1b|1b:Av/61
+22|Nick Solak|27|lf|lf:Fr/73 OF:Fr
+22|Michael A. Taylor|31|cf|cf:Vg/84 OF:Vg
+22|Rowdy Tellez|27|1b|1b:Fr/34
+22|Abraham Toro|25|2b|1b:Vg/98 2b:Av/76 3b:Av/130
+22|Luis Urias|25|3b|2b:Av/69 3b:Av/166 ss:Fr/109
+22|Gio Urshela|30|3b|3b:Av/49 ss:Fr/99
+22|Nick Ahmed|32|ss|ss:Ex/90
+22|Jonathan Aranda|24|2b|1b:Av/91 2b:Pr/161 3b:Pr/93 lf:Fr/100 OF:Fr
+22|Randy Arozarena|27|lf|lf:Av/203 rf:Av/203 OF:Av
+22|Harrison Bader|28|cf|cf:Vg/0 OF:Av
+22|Will Brennan|24|lf|lf:Av/83 cf:Av/83 rf:Av/83 OF:Fr
+22|Jazz Chisholm|24|2b|2b:Av/106
+22|Adam Duvall|33|cf|lf:Vg/94 cf:Av/94 rf:Vg/94 OF:Av
+22|Nick Gordon|26|lf|2b:Fr/152 3b:Av/99 ss:Fr/122 lf:Av/151 cf:Fr/151 OF:Pr
+22|Cesar Hernandez|32|2b|2b:Av/49 3b:Av/103 lf:Ex/138 OF:Av
+22|Isiah Kiner-Falefa|27|ss|3b:Vg/113 ss:Av/111
+22|DJ LeMahieu|33|3b|1b:Ex/84 2b:Av/88 3b:Av/39
+22|Jake Meyers|26|cf|cf:Vg/131 OF:Fr
+22|Garrett Mitchell|23|cf|cf:Av/135 OF:Fr
+22|Tom Murphy|31|c|c:Fr/82 Cthr:Av PB:4
+22|James Outman|25|lf|lf:Av/95 rf:Av/95 OF:Av
+22|Nick Pratto|23|1b|1b:Av/32 lf:Vg/88 rf:Vg/88 OF:Av
+22|Eddie Rosario|30|lf|lf:Av/300 rf:Av/300 OF:Av
+22|Darin Ruf|35|1b|1b:Vg/109 lf:Pr/58 rf:Pr/58 OF:Fr
+22|Nick Senzel|27|cf|3b:Av/97 cf:Fr/138 OF:Fr
+22|Brian Serven|27|c|c:Fr/160 Cthr:Fr PB:2
+22|Canaan Smith-Njigba|23|lf|lf:Pr/97 OF:Fr
+22|Tyler Stephenson|25|c|c:Av/30 Cthr:Av PB:2
+22|Leody Taveras|23|cf|cf:Av/78 OF:Ex
+22|Jesse Winker|28|lf|lf:Fr/182 OF:Av
+22|Kolten Wong|31|2b|2b:Av/219
+22|Nolan Arenado|31|3b|3b:Ex/88
+22|Christian Arroyo|27|2b|1b:Ex/90 2b:Av/62 3b:Av/86 ss:Fr/119 rf:Pr/78 OF:Fr
+22|Jonah Bride|26|2b|1b:Av/96 2b:Av/80 3b:Av/125
+22|Byron Buxton|28|cf|cf:Ex/11 OF:Ex
+22|Brendan Donovan|25|2b|1b:Av/147 2b:Vg/47 3b:Vg/105 ss:Av/102 lf:Fr/43 rf:Fr/43 OF:Av
+22|Brandon Drury|29|3b|1b:Av/56 2b:Fr/62 3b:Fr/115 ss:Pr/99
+22|Kyle Farmer|31|ss|1b:Av/100 3b:Vg/75 ss:Av/78
+22|Austin Hedges|29|c|c:Av/84 Cthr:Av PB:0
+22|P.J. Higgins|29|1b|c:Pr/117 1b:Pr/51 3b:Pr/133 Cthr:Fr PB:5
+22|Keston Hiura|25|1b|1b:Av/168 2b:Pr/160 lf:Av/155 OF:Av
+22|Francisco Lindor|28|ss|ss:Vg/55
+22|Jake McCarthy|24|rf|lf:Av/56 cf:Fr/56 rf:Av/56 OF:Av
+22|Ryan Mountcastle|25|1b|1b:Av/83
+22|Sean Murphy|27|c|c:Av/125 Cthr:Vg PB:1
+22|Harold Ramirez|27|dh|1b:Fr/203 lf:Av/69 rf:Av/69 OF:Av
+22|Miguel Rojas|33|ss|1b:Ex/94 ss:Av/48
+22|Mike Trout|30|cf|cf:Av/33 OF:Av
+22|Luis Arraez|25|1b|1b:Vg/0 2b:Fr/72 3b:Av/105
+22|Xander Bogaerts|29|ss|ss:Av/63
+22|Gilberto Celestino|23|cf|lf:Av/137 cf:Av/137 rf:Av/137 OF:Av
+22|William Contreras|24|c|c:Vg/201 lf:Pr/100 OF:Av Cthr:Fr PB:2
+22|Freddie Freeman|32|1b|1b:Av/69
+22|Derek Hill|26|cf|cf:Av/53 OF:Vg
+22|Sam Hilliard|28|lf|lf:Av/6 cf:Fr/6 rf:Av/6 OF:Vg
+22|James McCann|32|c|c:Av/106 1b:Pr/97 Cthr:Vg PB:1
+22|Cedric Mullins|27|cf|cf:Av/0 OF:Fr
+22|Hunter Renfroe|30|rf|rf:Av/149 OF:Fr
+22|Julio Y. Rodriguez|21|cf|cf:Vg/138 OF:Vg
+22|Jonathan Schoop|30|2b|1b:Vg/98 2b:Vg/34
+22|Juan Soto|23|rf|rf:Av/81 OF:Av
+22|Max Stassi|31|c|c:Av/118 Cthr:Vg PB:4
+22|Kyle Tucker|25|rf|rf:Vg/85 OF:Av
+22|Justin Turner|37|3b|3b:Av/110
+22|David Villar|25|3b|1b:Vg/121 2b:Av/118 3b:Av/140
+22|Drew Waters|23|rf|lf:Fr/49 cf:Pr/49 rf:Fr/49 OF:Pr
+22|Pete Alonso|27|1b|1b:Av/136
+22|Jose Altuve|32|2b|2b:Av/120
+22|Kole Calhoun|34|rf|lf:Av/0 rf:Av/0 OF:Fr
+22|Elias Diaz|31|c|c:Av/217 Cthr:Av PB:1
+22|Ben Gamel|30|lf|1b:Pr/124 lf:Fr/59 rf:Fr/59 OF:Pr
+22|Martin Maldonado|35|c|c:Av/27 Cthr:Vg PB:4
+22|Max Muncy|31|3b|1b:Vg/99 2b:Av/105 3b:Av/125
+22|Josh Naylor|25|1b|1b:Vg/147 rf:Fr/93 OF:Av
+22|Cristian Pache|23|cf|cf:Vg/42 OF:Av
+22|Joc Pederson|30|lf|lf:Fr/119 rf:Fr/119 OF:Fr
+22|Heliot Ramos|22|rf|lf:Pr/88 rf:Pr/88 OF:Fr
+22|Emmanuel Rivera|26|3b|1b:Vg/95 3b:Av/48
+22|Jacob Stallings|32|c|c:Vg/31 Cthr:Vg PB:0
+22|Jack Suwinski|23|lf|lf:Av/98 cf:Fr/98 rf:Av/98 OF:Vg
+22|Trea Turner|29|ss|ss:Av/111
+22|Andrew Velazquez|27|ss|ss:Ex/76
+22|Tyler Wade|27|2b|2b:Av/110 3b:Vg/113 ss:Av/97 lf:Av/86 cf:Fr/86 rf:Av/86 OF:Av
+22|Jared Young|26|dh|1b:Fr/97 rf:Pr/100 OF:Fr
+22|C.J. Abrams|21|ss|2b:Av/129 ss:Fr/166 rf:Fr/98 OF:Av
+22|Joey Bart|25|c|c:Vg/166 Cthr:Av PB:2
+22|Oswaldo Cabrera|23|rf|1b:Vg/97 2b:Ex/112 3b:Ex/94 ss:Ex/94 lf:Vg/44 rf:Vg/44 OF:Ex
+22|Yandy Diaz|30|3b|1b:Av/109 3b:Pr/60
+22|Tommy Edman|27|ss|2b:Ex/52 3b:Vg/104 ss:Vg/24 cf:Av/98 rf:Av/98 OF:Fr
+22|?||ss|2b:Pr/119 ss:Pr/226
+22|Trent Grisham|25|cf|cf:Ex/49 OF:Fr
+22|Jordan Groshans|22|3b|3b:Fr/85
+22|Nico Hoerner|25|ss|ss:Ex/95
+22|Alejandro Kirk|23|c|c:Av/63 Cthr:Av PB:1
+22|Steven Kwan|24|lf|lf:Ex/121 cf:Vg/121 rf:Ex/121 OF:Fr
+22|Jordan Luplow|28|rf|1b:Vg/99 lf:Av/141 cf:Fr/141 rf:Av/141 OF:Ex
+22|Manny Machado|29|3b|3b:Av/95
+22|Nick Madrigal|25|2b|2b:Av/25
+22|Brett Phillips|28|cf|lf:Ex/107 cf:Vg/107 rf:Ex/107 OF:Vg
+22|Manny Pina|35|c|c:Ex/91 Cthr:Av PB:5
+22|Amed Rosario|26|ss|ss:Av/84 lf:Pr/229 OF:Av
+22|Austin Slater|29|cf|lf:Vg/157 cf:Av/157 rf:Vg/157 OF:Av
+22|Pavin Smith|26|rf|1b:Vg/85 rf:Av/167 OF:Fr
+22|?||c|c:Av/43 Cthr:Av PB:2
+22|Nelson Velazquez|23|cf|lf:Pr/300 cf:Pr/300 rf:Pr/300 OF:Ex
+22|Mike Zunino|31|c|c:Fr/70 Cthr:Av PB:3
+22|Jesus Aguilar|32|1b|1b:Av/132 3b:Fr/99
+22|Austin Allen|28|c|c:Ex/93 Cthr:Av PB:4
+22|Orlando Arcia|27|2b|2b:Av/118 3b:Vg/116 ss:Av/99 lf:Pr/91 OF:Av
+22|Akil Baddoo|23|lf|lf:Vg/100 cf:Av/100 OF:Av
+22|Javier Baez|29|ss|ss:Vg/167
+22|Cody Bellinger|26|cf|cf:Vg/77 OF:Ex
+22|Michael Brantley|35|dh|lf:Av/50 OF:Av
+22|Johan Camargo|28|ss|1b:Ex/95 2b:Vg/89 3b:Vg/95 ss:Av/63
+22|J.P. Crawford|27|ss|ss:Av/102
+22|Aledmys Diaz|31|lf|1b:Ex/91 2b:Vg/67 3b:Ex/86 ss:Vg/107 lf:Av/146 rf:Av/146 OF:Av
+22|Avisail Garcia|31|rf|rf:Av/125 OF:Av
+22|Yuli Gurriel|38|1b|1b:Av/62
+22|Bryce Harper|29|dh|rf:Fr/86 OF:Av
+22|Ramon Laureano|27|rf|cf:Fr/85 rf:Av/85 OF:Ex
+22|Reese McGuire|27|c|c:Av/66 Cthr:Av PB:2
+22|Francisco Mejia|26|c|c:Av/45 1b:Pr/99 Cthr:Av PB:3
+22|Austin Nola|32|c|c:Av/100 2b:Pr/99 Cthr:Av PB:2
+22|Tommy Pham|34|lf|lf:Av/236 OF:Fr
+22|Anthony Rizzo|32|1b|1b:Av/87
+22|Brent Rooker|27|lf|lf:Pr/91 rf:Pr/91 OF:Av
+22|Giancarlo Stanton|32|dh|lf:Fr/127 rf:Fr/127 OF:Vg
+22|Kyle Stowers|24|rf|lf:Fr/66 rf:Fr/66 OF:Ex
+22|Garrett Stubbs|29|c|c:Av/127 Cthr:Av PB:4
+22|Ramon Urias|28|3b|2b:Av/71 3b:Vg/86 ss:Av/111
+22|Ildemaro Vargas|30|3b|2b:Av/95 3b:Vg/87 ss:Av/91
+22|Tim Anderson|29|ss|ss:Av/139
+22|Seth Brown|29|1b|1b:Av/118 lf:Av/128 cf:Av/128 rf:Av/128 OF:Av
+22|Matt Chapman|29|3b|3b:Vg/32
+22|Corey Dickerson|33|lf|lf:Av/94 rf:Av/94 OF:Fr
+22|Mauricio Dubon|27|cf|2b:Ex/99 3b:Ex/96 ss:Ex/95 cf:Vg/89 OF:Ex
+22|Paul Goldschmidt|34|1b|1b:Av/15
+22|Aaron Judge|30|cf|cf:Fr/0 rf:Av/0 OF:Ex
+22|Gavin Lux|24|2b|2b:Vg/156 ss:Av/94 lf:Pr/59 OF:Av
+22|Trey Mancini|30|dh|1b:Av/35 lf:Fr/125 rf:Fr/125 OF:Av
+22|Jeff McNeil|30|2b|2b:Vg/45 lf:Av/96 rf:Av/96 OF:Av
+22|Jose Miranda|24|1b|1b:Av/97 3b:Pr/117
+22|Yadier Molina|39|c|c:Av/81 Cthr:Ex PB:1
+22|Salvador Perez|32|c|c:Fr/75 Cthr:Ex PB:1
+22|Myles Straw|27|cf|cf:Vg/44 OF:Av
+22|Stephen Vogt|37|dh|c:Fr/105 1b:Pr/81 Cthr:Pr PB:2
+22|Taylor Ward|28|rf|3b:Pr/100 lf:Av/146 cf:Fr/146 rf:Av/146 OF:Fr
+22|Brian Anderson|29|3b|3b:Vg/156 lf:Fr/167 rf:Fr/167 OF:Ex
+22|Tres Barrera|27|c|c:Vg/71 Cthr:Fr PB:2
+22|Jake Cave|29|lf|lf:Av/93 cf:Fr/93 rf:Av/93 OF:Av
+22|Yu Chang|26|2b|1b:Ex/89 2b:Av/96 3b:Vg/95 ss:Av/80
+22|Carlos Correa|27|ss|ss:Vg/62
+22|Travis d'Arnaud|33|c|c:Av/30 Cthr:Av PB:1
+22|Lewin Diaz|25|1b|1b:Ex/18
+22|Jerar Encarnacion|24|lf|lf:Av/220 rf:Av/220 OF:Av
+22|David Fletcher|28|2b|2b:Vg/65 ss:Vg/59
+22|TJ Friedl|26|cf|lf:Av/68 cf:Fr/68 rf:Av/68 OF:Av
+22|Mitch Garver|31|dh|c:Av/104 Cthr:Fr PB:5
+22|Andres Gimenez|23|2b|2b:Ex/95 ss:Av/74
+22|Robbie Grossman|32|lf|lf:Av/102 rf:Av/102 OF:Fr
+22|Lourdes Gurriel|28|lf|1b:Ex/95 lf:Av/129 OF:Av
+22|Mitch Haniger|31|rf|rf:Av/149 OF:Pr
+22|Yadiel Hernandez|34|lf|lf:Fr/61 rf:Fr/61 OF:Av
+22|Christopher Morel|23|cf|2b:Fr/81 3b:Fr/136 ss:Pr/113 lf:Pr/204 cf:Pr/204 OF:Ex
+22|Tyler Naquin|31|rf|lf:Fr/127 cf:Pr/127 rf:Fr/127 OF:Fr
+22|Liover Peguero|21|ss|ss:Vg/98
+22|Lenyn Sosa|22|ss|2b:Pr/92 ss:Pr/92
+22|George Springer|32|cf|cf:Av/42 rf:Vg/42 OF:Fr
+22|Daulton Varsho|25|rf|c:Fr/164 cf:Vg/89 rf:Vg/89 OF:Av Cthr:Av PB:6
+22|Christian Walker|31|1b|1b:Ex/72
+22|Austin Wynns|31|c|c:Fr/174 Cthr:Av PB:2
+22|Seth Beer|25|dh|1b:Pr/124
+22|Andrew Benintendi|27|lf|lf:Vg/0 OF:Fr
+22|Mookie Betts|29|rf|2b:Fr/91 rf:Ex/55 OF:Ex
+22|Charlie Blackmon|35|dh|rf:Fr/300 OF:Av
+22|Alex Bregman|28|3b|3b:Av/47
+22|Kris Bryant|30|lf|lf:Fr/242 OF:Pr
+22|Conner Capel|25|rf|lf:Vg/73 rf:Vg/73 OF:Ex
+22|Diego Castillo|24|ss|1b:Vg/157 2b:Fr/65 3b:Fr/119 ss:Pr/142 rf:Fr/137 OF:Av
+22|Jake Cronenworth|28|2b|1b:Vg/85 2b:Av/45 ss:Fr/103
+22|Bobby Dalbec|27|1b|1b:Av/57 2b:Pr/99 3b:Pr/124 ss:Pr/98
+22|Jordan Diaz|21|2b|1b:Pr/98 2b:Pr/128
+22|Jarren Duran|25|cf|cf:Pr/66 rf:Fr/66 OF:Pr
+22|Stuart Fairchild|26|lf|lf:Ex/47 cf:Vg/47 rf:Ex/47 OF:Fr
+22|Jake Fraley|27|lf|lf:Av/173 cf:Av/173 rf:Av/173 OF:Fr
+22|Wander Franco|21|ss|ss:Av/74
+22|Garrett Hampson|27|ss|2b:Av/105 3b:Av/90 ss:Fr/107 cf:Av/60 OF:Pr
+22|Jonah Heim|27|c|c:Av/49 Cthr:Av PB:1
+22|Rhys Hoskins|29|1b|1b:Av/171
+22|Bryan Lavastida|23|c|c:Vg/93 Cthr:Fr PB:4
+22|Chas McCormick|27|cf|lf:Ex/44 cf:Vg/44 rf:Ex/44 OF:Av
+22|Cal Mitchell|23|rf|rf:Fr/176 OF:Fr
+22|Logan O'Hoppe|22|c|c:Ex/92 Cthr:Fr PB:4
+22|J.T. Realmuto|31|c|c:Av/96 1b:Pr/128 Cthr:Ex PB:1
+22|Luis Rengifo|25|2b|2b:Fr/131 3b:Av/132 ss:Fr/123 lf:Av/97 rf:Av/97 OF:Fr
+22|Eguy Rosario|22|3b|3b:Vg/100 ss:Vg/99
+22|Spencer Steer|24|3b|1b:Vg/86 2b:Fr/110 3b:Fr/102
+22|Michael Toglia|23|rf|1b:Ex/77 rf:Pr/71 OF:Fr
+22|Terrin Vavra|25|2b|2b:Pr/105 lf:Av/86 rf:Av/86 OF:Av
+22|Matt Wallner|24|rf|rf:Pr/223 OF:Fr
+22|Aristides Aquino|28|rf|lf:Vg/268 cf:Av/268 rf:Vg/268 OF:Ex
+22|Cavan Biggio|27|2b|1b:Vg/124 2b:Av/84 3b:Av/98 lf:Av/88 rf:Av/88 OF:Av
+22|Luis Campusano|23|c|c:Pr/111 Cthr:Fr PB:4
+22|Yan Gomes|34|c|c:Av/164 Cthr:Av PB:1
+22|Oscar Gonzalez|24|rf|rf:Fr/300 OF:Ex
+22|Teoscar Hernandez|29|rf|lf:Av/131 rf:Av/131 OF:Vg
+22|Odubel Herrera|30|cf|lf:Vg/66 cf:Av/66 rf:Vg/66 OF:Fr
+22|Jose Iglesias|32|ss|ss:Av/68
+22|Nolan Jones|24|rf|rf:Vg/66 OF:Ex
+22|Scott Kingery|28|2b|2b:Pr/100
+22|Royce Lewis|23|ss|ss:Vg/115 cf:Av/99 OF:Fr
+22|Brandon Marsh|24|lf|lf:Vg/98 cf:Av/98 rf:Vg/98 OF:Av
+22|Tomas Nido|28|c|c:Av/81 Cthr:Fr PB:2
+22|Kevin Plawecki|31|c|c:Fr/41 Cthr:Pr PB:1
+22|Jorge Polanco|28|2b|2b:Av/120 ss:Fr/94
+22|Albert Pujols|42|dh|1b:Av/67
+22|Victor Robles|25|cf|cf:Av/143 OF:Vg
+22|Kyle Schwarber|29|lf|lf:Fr/45 OF:Av
+22|Bryson Stott|24|ss|2b:Av/26 3b:Av/109 ss:Fr/90
+22|Jason Vosler|28|3b|1b:Pr/98 2b:Pr/99 3b:Pr/76 ss:Pr/99 lf:Pr/97 OF:Av
+22|Patrick Wisdom|30|3b|1b:Vg/77 3b:Av/146 lf:Pr/83 cf:Pr/83 rf:Pr/83 OF:Av
+22|Francisco Alvarez|20|c|c:Fr/97 Cthr:Av PB:4
+22|Willie Calhoun|27|dh|lf:Fr/95 OF:Av
+22|Rodolfo Castro|23|2b|2b:Av/147 3b:Av/115 ss:Fr/143
+22|Willi Castro|25|rf|2b:Fr/80 3b:Av/110 ss:Fr/116 lf:Av/102 cf:Fr/102 rf:Av/102 OF:Vg
+22|Michael Chavis|26|1b|1b:Av/72 2b:Fr/87 3b:Fr/131
+22|Garrett Cooper|31|1b|1b:Av/80
+22|?||dh|1b:Fr/113 3b:Pr/106 lf:Pr/100 OF:Fr
+22|Nate Eaton|25|rf|3b:Pr/99 lf:Ex/124 cf:Vg/124 rf:Ex/124 OF:Vg
+22|Estevan Florial|24|cf|lf:Fr/82 cf:Pr/82 OF:Av
+22|Vaughn Grissom|21|2b|2b:Pr/140 ss:Pr/98
+22|Sam Haggerty|28|rf|2b:Vg/98 lf:Vg/70 cf:Av/70 rf:Vg/70 OF:Vg
+22|Kyle Isbel|25|rf|lf:Ex/177 cf:Vg/177 rf:Ex/177 OF:Av
+22|Carson Kelly|27|c|c:Av/0 Cthr:Av PB:2
+22|Joey Meneses|30|1b|1b:Av/79 lf:Fr/239 rf:Fr/239 OF:Pr
+22|Yermin Mercedes|29|dh|1b:Pr/97 lf:Pr/191 OF:Av
+22|Adalberto Mondesi|26|ss|ss:Vg/74
+22|Elehuris Montero|23|3b|1b:Av/113 3b:Av/121
+22|Dylan Moore|29|rf|1b:Ex/93 2b:Vg/87 3b:Vg/100 ss:Av/86 lf:Vg/32 cf:Vg/32 rf:Vg/32 OF:Vg
+22|Geraldo Perdomo|22|ss|2b:Vg/96 3b:Vg/91 ss:Av/100
+22|Rob Refsnyder|31|rf|lf:Av/177 cf:Fr/177 rf:Av/177 OF:Av
+22|Luis Robert|24|cf|cf:Av/80 OF:Fr
+22|Eugenio Suarez|30|3b|3b:Av/80
+22|Bubba Thompson|24|lf|lf:Vg/88 cf:Av/88 rf:Vg/88 OF:Ex
+22|Luis Torrens|26|c|c:Fr/70 2b:Pr/98 Cthr:Av PB:0
+22|Taylor Trammell|24|rf|lf:Vg/44 cf:Av/44 rf:Vg/44 OF:Av
+22|Mark Vientos|22|dh|3b:Pr/97
+22|Joey Wendle|32|3b|2b:Vg/81 3b:Vg/116 ss:Vg/96
+22|Juan Yepez|24|lf|1b:Av/85 3b:Fr/93 lf:Pr/238 rf:Pr/238 OF:Av
+22|JJ Bleday|24|cf|lf:Fr/73 cf:Pr/73 rf:Fr/73 OF:Ex
+22|Jackie Bradley|32|rf|cf:Vg/69 rf:Ex/69 OF:Vg
+22|Dylan Carlson|23|cf|cf:Fr/72 rf:Fr/72 OF:Av
+22|Paul DeJong|28|ss|2b:Vg/109 ss:Av/79
+22|Thairo Estrada|26|2b|2b:Fr/79 3b:Fr/97 ss:Fr/124 lf:Fr/83 OF:Av
+22|Eric Haase|29|c|c:Fr/182 lf:Pr/90 OF:Av Cthr:Vg PB:4
+22|Korey Lee|23|c|c:Pr/113 Cthr:Fr PB:6
+22|Michael Massey|24|2b|2b:Fr/104 3b:Fr/98
+22|Danny Mendick|28|ss|2b:Av/92 3b:Av/96 ss:Fr/64
+22|Miguel Sano|29|1b|1b:Fr/144
+22|Gavin Sheets|26|rf|1b:Fr/83 lf:Fr/194 rf:Fr/194 OF:Pr
+22|Andrelton Simmons|32|2b|2b:Ex/79 ss:Vg/94
+22|Josh Smith|24|3b|2b:Vg/99 3b:Vg/59 ss:Av/91 lf:Av/63 OF:Av
+22|Edmundo Sosa|26|ss|3b:Vg/73 ss:Vg/104 lf:Av/99 OF:Fr
+22|LaMonte Wade|28|rf|1b:Vg/165 lf:Av/44 rf:Av/44 OF:Fr
+22|Ji Hwan Bae|22|cf|2b:Av/93 lf:Av/237 cf:Fr/237 OF:Av
+22|Josh Bell|29|1b|1b:Av/162
+22|Will Benson|24|cf|lf:Fr/145 cf:Pr/145 rf:Fr/145 OF:Pr
+22|Jeimer Candelario|28|3b|3b:Av/85
+22|Bryan De La Cruz|25|cf|lf:Av/236 cf:Fr/236 rf:Av/236 OF:Av
+22|Wilmer Flores|30|2b|1b:Vg/143 2b:Fr/12 3b:Fr/130
+22|Adam Frazier|30|2b|2b:Av/81 ss:Av/109 lf:Vg/61 cf:Av/61 rf:Vg/61 OF:Fr
+22|Adolis Garcia|29|rf|cf:Av/148 rf:Vg/148 OF:Ex
+22|Randal Grichuk|30|rf|cf:Fr/157 rf:Av/157 OF:Fr
+22|Michael Harris II|21|cf|cf:Vg/65 OF:Vg
+22|Josh Harrison|34|2b|2b:Vg/167 3b:Vg/140 ss:Av/100 lf:Pr/100 OF:Fr
+22|Eric Hosmer|32|1b|1b:Av/134
+22|Tony Kemp|30|2b|2b:Av/58 lf:Av/72 OF:Fr
+22|Nathaniel Lowe|26|1b|1b:Fr/117
+22|Rougned Odor|28|2b|2b:Av/180 3b:Av/98
+22|Rafael Ortega|31|cf|lf:Av/61 cf:Fr/61 rf:Av/61 OF:Vg
+22|Pedro Severino|28|c|c:Fr/93 1b:Pr/99 Cthr:Av PB:6
+22|Livan Soto|22|ss|3b:Fr/99 ss:Pr/109
+22|Kurt Suzuki|38|c|c:Fr/59 Cthr:Pr PB:2
+22|Jose Trevino|29|c|c:Vg/100 Cthr:Vg PB:1
+22|Yoshi Tsutsugo|30|1b|1b:Fr/114
+22|Luke Williams|25|lf|2b:Av/82 3b:Av/74 lf:Vg/69 OF:Vg
+22|Yordan Alvarez|25|dh|lf:Pr/185 OF:Vg
+22|Jose Azocar|26|cf|lf:Ex/209 cf:Ex/209 rf:Ex/209 OF:Vg
+22|Matt Carpenter|36|dh|1b:Vg/95 3b:Fr/97 lf:Av/79 rf:Av/79 OF:Av
+22|Corbin Carroll|21|lf|lf:Ex/139 cf:Ex/139 rf:Ex/139 OF:Pr
+22|Curt Casali|33|c|c:Vg/102 1b:Pr/99 Cthr:Av PB:1
+22|Enrique Hernandez|30|cf|2b:Av/83 ss:Av/91 cf:Vg/0 OF:Vg
+22|Kyle Higashioka|32|c|c:Av/104 Cthr:Vg PB:4
+22|Eloy Jimenez|25|dh|lf:Av/54 OF:Av
+22|Ketel Marte|28|2b|2b:Av/138
+22|Isaac Paredes|23|3b|1b:Ex/103 2b:Av/69 3b:Av/74
+22|Jose Ramirez|29|3b|3b:Av/83
+22|Austin Riley|25|3b|1b:Vg/142 3b:Av/99
+22|Adley Rutschman|24|c|c:Vg/163 Cthr:Vg PB:1
+22|Corey Seager|28|ss|ss:Av/103
+22|Chris Taylor|31|lf|2b:Vg/66 3b:Vg/99 lf:Av/99 cf:Av/99 rf:Av/99 OF:Vg
+22|Tyrone Taylor|28|cf|lf:Ex/0 cf:Av/0 rf:Ex/0 OF:Vg
+22|Trayce Thompson|31|lf|lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Av
+22|Jo Adell|23|lf|lf:Av/282 rf:Av/282 OF:Av
+22|Austin Barnes|32|c|c:Av/108 Cthr:Av PB:2
+22|Tucker Barnhart|31|c|c:Av/63 Cthr:Av PB:2
+22|Bo Bichette|24|ss|ss:Fr/134
+22|Vladimir Guerrero|23|1b|1b:Av/168
+22|Ke'Bryan Hayes|25|3b|3b:Ex/78 ss:Ex/99
+22|Jonathan India|25|2b|2b:Fr/201
+22|Josh Jung|24|3b|3b:Fr/88
+22|Josh Lowe|24|rf|lf:Av/27 cf:Fr/27 rf:Av/27 OF:Fr
+22|Starling Marte|33|rf|cf:Av/38 rf:Av/38 OF:Fr
+22|Tyler Nevin|25|3b|1b:Av/87 3b:Pr/108 lf:Pr/176 rf:Pr/176 OF:Av
+22|Tyler O'Neill|27|lf|lf:Vg/56 cf:Av/56 OF:Fr
+22|Brendan Rodgers|25|2b|2b:Vg/92
+22|Austin Romine|33|c|c:Av/56 Cthr:Av PB:1
+22|Alex Verdugo|26|lf|lf:Av/161 rf:Av/161 OF:Fr
+22|Mike Yastrzemski|31|cf|cf:Av/89 rf:Vg/89 OF:Av
+21|Christian Arroyo|26|2b|1b:Pr/100 2b:Av/23 ss:Fr/100
+21|Michael Chavis|25|2b|1b:Fr/121 2b:Av/85 3b:Fr/94 rf:Fr/99 OF:Av
+21|Garrett Cooper|30|rf|1b:Av/74 rf:Fr/115 OF:Fr
+21|C.J. Cron|31|1b|1b:Av/137
+21|Yonathan Daza|27|cf|lf:Av/48 cf:Av/48 rf:Av/48 OF:Vg
+21|Delino DeShields|28|cf|lf:Av/126 cf:Av/126 OF:Fr
+21|Estevan Florial|23|cf|cf:Fr/87 OF:Fr
+21|Nick Fortes|24|c|c:Av/118 Cthr:Pr PB:18
+21|Danny Jansen|26|c|c:Av/65 Cthr:Vg PB:0
+21|Aaron Judge|29|rf|cf:Fr/90 rf:Av/90 OF:Ex
+21|J.D. Martinez|33|dh|lf:Av/109 rf:Av/109 OF:Fr
+21|Ryan McMahon|26|3b|2b:Vg/65 3b:Vg/51
+21|Owen Miller|24|2b|1b:Fr/139 2b:Vg/99 3b:Av/110 ss:Fr/98
+21|Adalberto Mondesi|25|3b|3b:Av/96 ss:Av/84
+21|Brandon Nimmo|28|cf|lf:Av/38 cf:Av/38 OF:Fr
+21|Shohei Ohtani|26|dh|rf:Pr/100 OF:Fr
+21|DJ Peters|25|cf|lf:Av/0 cf:Av/0 rf:Av/0 OF:Pr
+21|Manny Pina|34|c|c:Ex/96 Cthr:Fr PB:3
+21|Stephen Piscotty|30|rf|rf:Fr/17 OF:Av
+21|Edwin Rios|27|1b|1b:Av/89 3b:Av/110 rf:Pr/100 OF:Fr
+21|Ben Rortvedt|23|c|c:Ex/150 Cthr:Vg PB:3
+21|Dansby Swanson|27|ss|ss:Av/62
+21|Luis Torrens|25|dh|c:Fr/77 1b:Pr/128 3b:Pr/100 Cthr:Fr PB:2
+21|Andrew Vaughn|23|lf|1b:Av/121 2b:Fr/98 3b:Fr/98 lf:Av/147 rf:Av/147 OF:Pr
+21|Joey Wendle|31|3b|2b:Av/77 3b:Vg/101 ss:Vg/60
+21|Tim Anderson|28|ss|ss:Fr/82
+21|Luis Arraez|24|3b|2b:Fr/81 3b:Av/104 lf:Av/67 OF:Av
+21|Willians Astudillo|29|3b|c:Fr/92 1b:Av/60 2b:Pr/126 3b:Fr/90 rf:Fr/99 OF:Av Cthr:Av PB:5
+21|Harrison Bader|27|cf|cf:Ex/79 OF:Ex
+21|David Bote|28|2b|2b:Av/50 3b:Av/110
+21|Byron Buxton|27|cf|cf:Ex/43 OF:Vg
+21|Ernie Clement|25|2b|2b:Av/113 3b:Ex/78 ss:Pr/100 lf:Fr/100 OF:Fr
+21|Rafael Devers|24|3b|2b:Pr/99 3b:Pr/124
+21|Tommy Edman|26|2b|2b:Vg/54 ss:Av/95 rf:Av/178 OF:Pr
+21|Freddie Freeman|31|1b|1b:Vg/35
+21|Otto Lopez|22|2b|2b:Pr/100
+21|Sean Murphy|26|c|c:Av/112 Cthr:Vg PB:0
+21|Roberto Perez|32|c|c:Av/156 Cthr:Ex PB:3
+21|Kevin Plawecki|30|c|c:Av/91 1b:Fr/100 Cthr:Fr PB:4
+21|Hunter Renfroe|29|rf|cf:Pr/262 rf:Av/262 OF:Vg
+21|Alfonso Rivas|24|rf|1b:Fr/94 lf:Fr/168 rf:Fr/168 OF:Av
+21|Raimel Tapia|27|lf|lf:Av/125 cf:Fr/125 rf:Av/125 OF:Av
+21|Fernando Tatis|22|ss|ss:Fr/212 cf:Av/121 rf:Av/121 OF:Vg
+21|Ozzie Albies|24|2b|2b:Vg/70
+21|Elvis Andrus|32|ss|ss:Fr/104
+21|Jose Barrero|23|ss|2b:Av/112 ss:Av/100 cf:Av/92 OF:Fr
+21|Charlie Blackmon|34|rf|rf:Fr/69 OF:Fr
+21|Lewis Brinson|27|lf|lf:Av/159 cf:Fr/159 rf:Av/159 OF:Av
+21|Mike Brosseau|27|2b|1b:Av/122 2b:Av/63 3b:Av/90 lf:Fr/98 rf:Fr/98 OF:Av
+21|Vidal Brujan|23|2b|2b:Av/113 cf:Fr/96 rf:Fr/96 OF:Av
+21|Cam Gallagher|28|c|c:Av/216 Cthr:Vg PB:1
+21|Didi Gregorius|31|ss|ss:Fr/166
+21|Austin Hays|25|lf|lf:Vg/31 cf:Av/31 rf:Vg/31 OF:Av
+21|Austin Hedges|28|c|c:Vg/45 Cthr:Vg PB:1
+21|Eric Hosmer|31|1b|1b:Av/109
+21|Travis Jankowski|30|cf|lf:Av/40 cf:Fr/40 rf:Av/40 OF:Fr
+21|Ryan McKenna|24|lf|lf:Fr/69 cf:Fr/69 rf:Fr/69 OF:Pr
+21|Wil Myers|30|rf|lf:Fr/0 rf:Fr/0 OF:Fr
+21|Jace Peterson|31|2b|1b:Av/191 2b:Av/74 3b:Av/108 lf:Av/63 rf:Av/63 OF:Av
+21|Gary Sanchez|28|c|c:Av/104 Cthr:Av PB:4
+21|Kevin Smith|24|3b|1b:Fr/99 3b:Av/104 lf:Fr/100 OF:Av
+21|Donovan Solano|33|2b|2b:Av/123 ss:Av/99
+21|Jorge Alfaro|28|c|c:Fr/72 1b:Fr/97 lf:Fr/264 OF:Fr Cthr:Vg PB:11
+21|Yordan Alvarez|24|dh|lf:Pr/130 OF:Av
+21|Jackie Bradley|31|cf|lf:Av/0 cf:Av/0 rf:Av/0 OF:Vg
+21|Seth Brown|28|rf|1b:Av/126 lf:Av/93 cf:Av/93 rf:Av/93 OF:Fr
+21|Yu Chang|25|1b|1b:Av/131 2b:Av/111 3b:Av/92 ss:Fr/89
+21|Michael Conforto|28|rf|rf:Av/191 OF:Vg
+21|Joshua Fuentes|28|3b|1b:Av/145 3b:Av/92 lf:Pr/99 OF:Fr
+21|Luis Guillorme|26|3b|2b:Av/77 3b:Av/125 ss:Av/131
+21|Carter Kieboom|23|3b|3b:Fr/104
+21|Ha-Seong Kim|25|ss|2b:Vg/70 3b:Vg/82 ss:Vg/104
+21|Gavin Lux|23|ss|2b:Vg/87 3b:Pr/114 ss:Av/121 lf:Fr/73 cf:Fr/73 rf:Fr/73 OF:Fr
+21|Rafael Marchan|22|c|c:Av/112 1b:Fr/100 Cthr:Vg PB:4
+21|Nomar Mazara|26|rf|rf:Av/259 OF:Vg
+21|Yoan Moncada|26|3b|3b:Av/116
+21|Dylan Moore|28|2b|2b:Av/71 3b:Av/90 ss:Fr/96 lf:Vg/88 rf:Vg/88 OF:Av
+21|Lars Nootbaar|23|rf|lf:Av/171 rf:Av/171 OF:Av
+21|Dom Nunez|26|c|c:Fr/85 Cthr:Fr PB:4
+21|Rougned Odor|27|2b|2b:Vg/207 3b:Av/123
+21|Edward Olivares|25|rf|lf:Fr/217 cf:Fr/217 rf:Fr/217 OF:Av
+21|Matt Olson|27|1b|1b:Av/76
+21|David Peralta|33|lf|lf:Vg/83 OF:Av
+21|Jose Siri|25|rf|lf:Fr/79 cf:Fr/79 rf:Fr/79 OF:Fr
+21|Matt Vierling|24|1b|1b:Av/89 lf:Fr/83 cf:Fr/83 rf:Fr/83 OF:Vg
+21|Tyler Wade|26|ss|2b:Av/122 3b:Av/111 ss:Fr/72 lf:Av/82 cf:Fr/82 rf:Av/82 OF:Av
+21|Ronald Acuna|23|rf|cf:Av/112 rf:Av/112 OF:Ex
+21|Tucker Barnhart|30|c|c:Vg/37 1b:Fr/99 Cthr:Av PB:1
+21|Robinson Chirinos|37|c|c:Av/95 2b:Pr/100 Cthr:Fr PB:7
+21|Adam Engel|29|cf|lf:Av/95 cf:Av/95 rf:Av/95 OF:Vg
+21|Ty France|26|1b|1b:Av/19 2b:Fr/116 3b:Fr/120
+21|Randal Grichuk|29|cf|cf:Fr/0 rf:Av/0 OF:Av
+21|Trevor Larnach|24|lf|lf:Vg/166 rf:Vg/166 OF:Av
+21|Martin Maldonado|34|c|c:Av/125 1b:Fr/98 Cthr:Ex PB:3
+21|Jorge Mateo|26|ss|2b:Av/99 3b:Fr/95 ss:Av/93 lf:Av/72 cf:Av/72 rf:Av/72 OF:Av
+21|Jeff McNeil|29|2b|2b:Av/131 3b:Fr/99 lf:Av/192 OF:Av
+21|Mike Moustakas|32|3b|1b:Av/89 2b:Pr/100 3b:Av/120
+21|Cal Raleigh|24|c|c:Fr/70 Cthr:Av PB:6
+21|Anthony Rendon|31|3b|3b:Av/17
+21|Jonathan Schoop|29|1b|1b:Av/123 2b:Vg/93
+21|Kyle Seager|33|3b|3b:Av/86
+21|Jorge Soler|29|rf|rf:Pr/159 OF:Fr
+21|Taylor Walls|24|ss|2b:Av/95 3b:Fr/100 ss:Vg/110
+21|Greg Allen|28|rf|lf:Av/79 cf:Av/79 rf:Av/79 OF:Av
+21|Jon Berti|31|3b|2b:Av/89 3b:Av/155 ss:Fr/98 lf:Av/91 cf:Av/91 rf:Av/91 OF:Av
+21|Jake Burger|25|3b|3b:Av/88
+21|Maikel Franco|28|3b|1b:Pr/98 3b:Fr/82
+21|Jason Heyward|31|rf|rf:Av/0 OF:Vg
+21|Ryan Jeffers|24|c|c:Vg/104 Cthr:Vg PB:4
+21|Kevin Kiermaier|31|cf|cf:Vg/34 OF:Ex
+21|Manny Machado|28|3b|3b:Av/87
+21|Manuel Margot|26|rf|lf:Ex/114 cf:Vg/114 rf:Ex/114 OF:Av
+21|Jack Mayfield|30|3b|2b:Av/87 3b:Av/106 ss:Fr/101
+21|Zach McKinstry|26|rf|2b:Vg/396 3b:Vg/87 lf:Fr/62 rf:Fr/62 OF:Vg
+21|Kevin Pillar|32|cf|lf:Av/0 cf:Fr/0 rf:Av/0 OF:Av
+21|Chad Pinder|29|rf|2b:Av/91 3b:Av/104 ss:Av/92 lf:Av/92 rf:Av/92 OF:Av
+21|Bryan Reynolds|26|cf|lf:Av/43 cf:Av/43 OF:Av
+21|Kevan Smith|33|c|c:Av/85 Cthr:Fr PB:6
+21|Andrew Stevenson|27|cf|lf:Av/146 cf:Av/146 rf:Av/146 OF:Fr
+21|Pat Valaika|28|2b|1b:Av/93 2b:Av/0 3b:Fr/98 ss:Fr/94 lf:Fr/98 OF:Av
+21|Connor Wong|25|c|c:Av/94 Cthr:Av PB:4
+21|Victor Caratini|27|c|c:Av/39 1b:Fr/99 3b:Pr/100 Cthr:Av PB:3
+21|Harold Castro|27|ss|1b:Fr/84 2b:Av/74 3b:Fr/110 ss:Av/42 lf:Fr/95 cf:Fr/95 OF:Av
+21|Adam Eaton|32|rf|lf:Av/231 rf:Av/231 OF:Fr
+21|Erik Gonzalez|29|3b|1b:Av/83 3b:Av/87 ss:Av/107
+21|Marwin Gonzalez|32|2b|1b:Av/140 2b:Av/173 3b:Fr/100 ss:Av/114 lf:Fr/82 rf:Fr/82 OF:Av
+21|Guillermo Heredia|30|cf|lf:Av/114 cf:Av/114 OF:Av
+21|Aaron Hicks|31|cf|cf:Fr/119 OF:Vg
+21|Andy Ibanez|28|2b|1b:Av/82 2b:Vg/96 3b:Av/99 lf:Fr/98 OF:Fr
+21|Jose Iglesias|31|ss|2b:Av/105 ss:Fr/143
+21|Eloy Jimenez|24|lf|lf:Av/117 OF:Av
+21|Jake Marisnick|30|cf|lf:Av/137 cf:Av/137 rf:Av/137 OF:Fr
+21|Tommy Pham|33|lf|lf:Av/72 cf:Av/72 rf:Av/72 OF:Av
+21|Rene Rivera|37|c|c:Av/151 Cthr:Av PB:7
+21|Eddie Rosario|29|lf|lf:Av/132 OF:Vg
+21|Dominic Smith|26|lf|1b:Av/128 lf:Av/48 OF:Fr
+21|Nick Solak|26|2b|2b:Pr/62
+21|Kurt Suzuki|37|c|c:Pr/269 Cthr:Av PB:5
+21|Michael A. Taylor|30|cf|cf:Vg/64 OF:Ex
+21|Rowdy Tellez|26|1b|1b:Av/200
+21|Abraham Toro|24|2b|1b:Av/97 2b:Av/134 3b:Av/95
+21|Gio Urshela|29|3b|3b:Av/102 ss:Av/102
+21|Nick Williams|27|lf|lf:Fr/94 OF:Av
+21|Ehire Adrianza|31|rf|2b:Fr/93 3b:Av/84 ss:Fr/96 lf:Fr/69 rf:Fr/69 OF:Av
+21|Alec Bohm|24|3b|1b:Fr/133 3b:Fr/157
+21|Drew Butera|37|c|c:Fr/80 Cthr:Vg PB:7
+21|Corey Dickerson|32|lf|lf:Av/92 OF:Fr
+21|Mauricio Dubon|26|ss|2b:Av/105 3b:Av/111 ss:Av/121 cf:Av/73 OF:Av
+21|Brett Gardner|37|cf|lf:Av/30 cf:Av/30 OF:Fr
+21|Connor Joe|28|lf|1b:Av/137 lf:Vg/171 OF:Av
+21|DJ LeMahieu|32|2b|1b:Vg/69 2b:Av/40 3b:Av/143
+21|Sandy Leon|32|c|c:Av/109 Cthr:Vg PB:4
+21|Austin Meadows|26|lf|lf:Av/145 rf:Av/145 OF:Fr
+21|Mitch Moreland|35|dh|1b:Av/88
+21|Jose Peraza|27|2b|2b:Av/49 3b:Av/110
+21|Victor Reyes|26|rf|lf:Av/66 cf:Av/66 rf:Av/66 OF:Vg
+21|Austin Romine|32|c|c:Fr/110 Cthr:Av PB:4
+21|Christian Yelich|29|lf|lf:Vg/44 rf:Vg/44 OF:Pr
+21|Hanser Alberto|28|3b|2b:Av/143 3b:Av/106 ss:Av/80
+21|Sergio Alcantara|24|ss|2b:Av/112 3b:Av/113 ss:Av/106
+21|Randy Arozarena|26|lf|lf:Av/37 cf:Pr/37 rf:Av/37 OF:Av
+21|Jazz Chisholm|23|2b|2b:Av/223 ss:Fr/276
+21|Eduardo Escobar|32|3b|1b:Fr/75 2b:Fr/68 3b:Fr/134
+21|Santiago Espinal|26|3b|3b:Av/50
+21|Ben Gamel|29|lf|1b:Fr/98 lf:Av/0 cf:Fr/0 rf:Av/0 OF:Fr
+21|Nick Gordon|25|cf|2b:Av/105 3b:Pr/103 ss:Av/85 lf:Av/42 cf:Fr/42 rf:Av/42 OF:Fr
+21|Yuli Gurriel|37|1b|1b:Vg/82
+21|Whit Merrifield|32|2b|2b:Vg/65 lf:Fr/77 rf:Fr/77 OF:Fr
+21|Colin Moran|28|1b|1b:Fr/128
+21|Ryan Mountcastle|24|1b|1b:Fr/24 lf:Fr/152 OF:Av
+21|Tom Murphy|30|c|c:Fr/174 Cthr:Fr PB:3
+21|Kevin Padlo|24|3b|1b:Fr/99 3b:Av/105
+21|Hoy Jun Park|25|2b|2b:Av/100 3b:Av/88 ss:Av/88 lf:Av/90 cf:Fr/90 rf:Av/90 OF:Av
+21|Max Schrock|26|lf|1b:Av/95 2b:Av/91 3b:Av/95 lf:Fr/208 rf:Fr/208 OF:Av
+21|Nick Senzel|26|cf|2b:Av/153 3b:Fr/96 cf:Av/128 OF:Fr
+21|Tyler Stephenson|24|c|c:Vg/0 1b:Av/104 Cthr:Av PB:5
+21|Kolten Wong|30|2b|2b:Ex/28
+21|Andrew Young|27|2b|2b:Fr/119 3b:Pr/113 lf:Pr/138 OF:Av
+21|Bradley Zimmer|28|cf|lf:Av/41 cf:Av/41 rf:Av/41 OF:Av
+21|Anthony Alford|26|lf|lf:Av/112 cf:Fr/112 rf:Av/112 OF:Av
+21|Miguel Cabrera|38|dh|1b:Fr/60
+21|Daz Cameron|24|rf|cf:Av/50 rf:Av/50 OF:Av
+21|Matt Chapman|28|3b|3b:Vg/33 ss:Pr/99
+21|Isan Diaz|25|3b|2b:Fr/99 3b:Av/135
+21|Brandon Drury|28|3b|1b:Fr/97 2b:Fr/97 3b:Av/104 lf:Fr/89 rf:Fr/89 OF:Fr
+21|Freddy Galvis|31|ss|2b:Fr/97 3b:Vg/103 ss:Av/75
+21|Yonny Hernandez|23|3b|2b:Av/104 3b:Vg/66 ss:Av/92
+21|Odubel Herrera|29|cf|lf:Av/106 cf:Av/106 rf:Av/106 OF:Av
+21|Keston Hiura|24|1b|1b:Av/131 2b:Av/93 lf:Fr/99 OF:Fr
+21|Francisco Lindor|27|ss|ss:Vg/80
+21|Jake McCarthy|23|cf|cf:Av/70 rf:Av/70 OF:Av
+21|Michael Perez|28|c|c:Fr/108 Cthr:Vg PB:2
+21|Harold Ramirez|26|lf|1b:Fr/99 lf:Av/84 cf:Fr/84 rf:Av/84 OF:Av
+21|Wilson Ramos|33|c|c:Fr/47 Cthr:Fr PB:6
+21|Miguel Sano|28|1b|1b:Fr/217 3b:Pr/138
+21|Mike Trout|29|cf|cf:Fr/41 OF:Fr
+21|Jesus Aguilar|31|1b|1b:Av/137 3b:Pr/100
+21|Xander Bogaerts|28|ss|ss:Fr/61
+21|Gilberto Celestino|22|cf|cf:Fr/174 rf:Av/174 OF:Av
+21|Ji-Man Choi|30|1b|1b:Av/60
+21|William Contreras|23|c|c:Av/83 Cthr:Av PB:7
+21|Kyle Farmer|30|ss|1b:Av/95 2b:Av/92 3b:Av/110 ss:Av/44 lf:Pr/100 OF:Fr
+21|Derek Hill|25|cf|cf:Fr/83 OF:Vg
+21|Alex Kirilloff|23|1b|1b:Av/57 lf:Fr/124 rf:Fr/124 OF:Pr
+21|Nicky Lopez|26|ss|2b:Av/95 ss:Av/46
+21|James McCann|31|c|c:Av/113 1b:Av/91 Cthr:Vg PB:4
+21|Cedric Mullins|26|cf|cf:Av/117 OF:Fr
+21|Buster Posey|34|c|c:Av/56 Cthr:Ex PB:1
+21|Marcus Semien|30|2b|2b:Vg/83 ss:Av/88
+21|Juan Soto|22|rf|rf:Vg/136 OF:Fr
+21|Giancarlo Stanton|31|dh|lf:Av/121 rf:Av/121 OF:Av
+21|Kyle Tucker|24|rf|cf:Av/89 rf:Ex/89 OF:Pr
+21|Pete Alonso|26|1b|1b:Av/115
+21|Jose Altuve|31|2b|2b:Av/79
+21|Matt Beaty|28|lf|1b:Fr/77 3b:Fr/109 lf:Fr/300 rf:Fr/300 OF:Av
+21|J.P. Crawford|26|ss|ss:Vg/68
+21|Leury Garcia|30|2b|2b:Av/130 3b:Av/103 ss:Fr/69 lf:Av/142 cf:Av/142 rf:Av/142 OF:Av
+21|Niko Goodrum|29|ss|2b:Av/86 ss:Av/109 lf:Av/152 cf:Fr/152 OF:Pr
+21|Monte Harrison|25|cf|cf:Av/95 rf:Av/95 OF:Av
+21|Sam Hilliard|27|cf|lf:Av/4 cf:Av/4 rf:Av/4 OF:Ex
+21|Andrew Knapp|29|c|c:Fr/66 1b:Fr/99 Cthr:Fr PB:5
+21|Billy McKinney|26|rf|1b:Fr/92 lf:Av/70 cf:Av/70 rf:Av/70 OF:Av
+21|Oscar Mercado|26|lf|lf:Av/61 cf:Av/61 rf:Av/61 OF:Av
+21|Yadier Molina|38|c|c:Av/56 1b:Fr/99 Cthr:Ex PB:2
+21|Josh Naylor|24|rf|1b:Av/147 rf:Fr/169 OF:Av
+21|Cristian Pache|22|cf|cf:Av/128 OF:Fr
+21|Joc Pederson|29|lf|lf:Fr/45 cf:Fr/45 rf:Fr/45 OF:Av
+21|AJ Pollock|33|lf|lf:Vg/0 cf:Av/0 OF:Fr
+21|Josh Reddick|34|rf|lf:Fr/105 cf:Fr/105 rf:Fr/105 OF:Av
+21|Jacob Stallings|31|c|c:Vg/93 Cthr:Ex PB:0
+21|Anderson Tejeda|23|3b|3b:Av/91
+21|Ryan Vilade|22|lf|lf:Fr/97 OF:Av
+21|Joey Votto|37|1b|1b:Vg/114
+21|Patrick Wisdom|29|3b|1b:Av/113 3b:Vg/95 lf:Av/77 rf:Av/77 OF:Av
+21|Joey Bart|24|c|c:Fr/98 Cthr:Av PB:4
+21|Michael Brantley|34|lf|lf:Av/60 rf:Av/60 OF:Vg
+21|Lorenzo Cain|35|cf|cf:Vg/50 OF:Fr
+21|Zack Collins|26|c|c:Fr/107 Cthr:Pr PB:2
+21|Yandy Diaz|29|1b|1b:Av/58 3b:Fr/48
+21|Matt Duffy|30|3b|1b:Fr/99 2b:Av/91 3b:Vg/73 ss:Fr/94 lf:Fr/96 OF:Av
+21|?||2b|2b:Fr/198 ss:Fr/125
+21|Trent Grisham|24|cf|cf:Vg/112 OF:Vg
+21|Nico Hoerner|24|2b|2b:Vg/72 ss:Av/95 lf:Fr/97 cf:Fr/97 OF:Av
+21|Alejandro Kirk|22|c|c:Av/95 Cthr:Pr PB:2
+21|Nick Madrigal|24|2b|2b:Av/142
+21|Max Muncy|30|1b|1b:Ex/38 2b:Av/74 3b:Fr/95
+21|Brett Phillips|27|cf|lf:Vg/142 cf:Vg/142 rf:Vg/142 OF:Ex
+21|Amed Rosario|25|ss|ss:Fr/86 cf:Fr/75 OF:Av
+21|Anthony Santander|26|rf|lf:Fr/46 rf:Fr/46 OF:Fr
+21|Austin Slater|28|cf|lf:Av/0 cf:Av/0 rf:Av/0 OF:Av
+21|Pavin Smith|25|1b|1b:Av/96 lf:Av/80 cf:Av/80 rf:Av/80 OF:Av
+21|?||c|c:Vg/90 Cthr:Fr PB:4
+21|Trea Turner|28|ss|2b:Av/142 ss:Av/114
+21|Luis Urias|24|ss|2b:Av/97 3b:Av/149 ss:Fr/232
+21|Evan White|25|1b|1b:Av/113
+21|Nick Ahmed|31|ss|ss:Vg/66
+21|Austin Allen|27|c|c:Av/122 Cthr:Fr PB:4
+21|Akil Baddoo|22|cf|lf:Av/90 cf:Av/90 rf:Av/90 OF:Fr
+21|Javier Baez|28|ss|2b:Av/142 ss:Av/163
+21|Cody Bellinger|25|cf|1b:Av/144 cf:Vg/89 rf:Vg/89 OF:Vg
+21|Aledmys Diaz|30|3b|1b:Av/81 2b:Fr/106 3b:Vg/65 ss:Fr/110 lf:Fr/80 rf:Fr/80 OF:Av
+21|Joey Gallo|27|rf|lf:Vg/182 rf:Vg/182 OF:Ex
+21|Bryce Harper|28|rf|rf:Fr/35 OF:Vg
+21|Daniel Johnson|25|rf|lf:Av/194 rf:Av/194 OF:Vg
+21|Tommy La Stella|32|2b|2b:Fr/44 3b:Fr/94
+21|Ramon Laureano|26|cf|cf:Av/75 rf:Av/75 OF:Ex
+21|Reese McGuire|26|c|c:Av/0 Cthr:Vg PB:3
+21|Francisco Mejia|25|c|c:Av/117 1b:Fr/98 Cthr:Av PB:3
+21|Brad Miller|31|1b|1b:Av/123 2b:Av/85 3b:Av/92 lf:Fr/264 rf:Fr/264 OF:Fr
+21|Omar Narvaez|29|c|c:Av/97 Cthr:Pr PB:2
+21|Kevin Newman|27|ss|2b:Av/82 ss:Av/23
+21|Austin Nola|31|c|c:Fr/51 1b:Fr/98 2b:Fr/99 Cthr:Fr PB:4
+21|Brent Rooker|26|lf|lf:Fr/103 rf:Fr/103 OF:Fr
+21|Carlos Santana|35|1b|1b:Fr/103
+21|Frank Schwindel|29|1b|1b:Av/45
+21|Garrett Stubbs|28|c|c:Av/84 lf:Fr/99 OF:Fr Cthr:Av PB:4
+21|Leody Taveras|22|cf|cf:Vg/162 OF:Ex
+21|Justin Turner|36|3b|3b:Av/97
+21|Ramon Urias|27|ss|2b:Av/164 3b:Av/85 ss:Av/147
+21|Ryan Zimmerman|36|1b|1b:Av/20
+21|Riley Adams|25|c|c:Av/86 Cthr:Pr PB:1
+21|Nolan Arenado|30|3b|3b:Ex/64
+21|Nick Castellanos|29|rf|rf:Fr/66 OF:Av
+21|Brandon Crawford|34|ss|ss:Vg/62
+21|Steven Duggar|27|cf|lf:Av/92 cf:Av/92 rf:Av/92 OF:Av
+21|Avisail Garcia|30|rf|cf:Av/219 rf:Vg/219 OF:Vg
+21|Paul Goldschmidt|33|1b|1b:Ex/25
+21|Jarred Kelenic|21|cf|lf:Av/132 cf:Fr/132 rf:Av/132 OF:Av
+21|Jed Lowrie|37|2b|2b:Fr/79 3b:Pr/99
+21|Trey Mancini|29|1b|1b:Pr/28
+21|Tucupita Marcano|21|2b|2b:Vg/92 lf:Fr/219 rf:Fr/219 OF:Fr
+21|Salvador Perez|31|c|c:Av/33 Cthr:Ex PB:0
+21|Jurickson Profar|28|lf|1b:Av/109 2b:Av/130 lf:Fr/185 cf:Fr/185 rf:Fr/185 OF:Fr
+21|Anthony Rizzo|31|1b|1b:Av/86
+21|Jesus Sanchez|23|rf|lf:Vg/300 rf:Vg/300 OF:Fr
+21|Jean Segura|31|2b|2b:Vg/105
+21|Myles Straw|26|cf|cf:Av/40 OF:Vg
+21|Christian Vazquez|30|c|c:Vg/100 2b:Pr/99 3b:Pr/100 Cthr:Av PB:4
+21|Daniel Vogelbach|28|1b|1b:Av/55
+21|Taylor Ward|27|rf|c:Pr/100 lf:Av/122 cf:Av/122 rf:Av/122 OF:Av Cthr:Fr PB:4
+21|Brian Anderson|28|3b|3b:Av/74 ss:Pr/99
+21|Braden Bishop|27|lf|lf:Fr/96 OF:Av
+21|Carlos Correa|26|ss|ss:Vg/67
+21|Charlie Culberson|32|3b|1b:Fr/95 2b:Fr/95 3b:Vg/83 ss:Fr/131 lf:Fr/91 rf:Fr/91 OF:Av
+21|Lewin Diaz|24|1b|1b:Vg/48
+21|Mitch Garver|30|c|c:Av/45 1b:Fr/138 Cthr:Vg PB:4
+21|Andres Gimenez|22|ss|2b:Av/80 ss:Vg/116
+21|Yan Gomes|33|c|c:Av/176 Cthr:Av PB:2
+21|Brian Goodwin|30|rf|lf:Fr/120 cf:Fr/120 rf:Fr/120 OF:Fr
+21|Phil Gosselin|32|lf|1b:Fr/66 2b:Av/117 3b:Fr/105 lf:Fr/39 OF:Fr
+21|Lourdes Gurriel|27|lf|1b:Av/86 lf:Fr/169 OF:Ex
+21|Yadiel Hernandez|33|lf|lf:Av/68 rf:Av/68 OF:Fr
+21|Isiah Kiner-Falefa|26|ss|ss:Vg/101
+21|Khalil Lee|23|rf|rf:Fr/91 OF:Av
+21|Tyler Naquin|30|cf|lf:Av/136 cf:Fr/136 rf:Av/136 OF:Av
+21|Albert Pujols|41|1b|1b:Av/108
+21|Jake Rogers|26|c|c:Fr/73 Cthr:Ex PB:4
+21|George Springer|31|cf|cf:Av/148 rf:Av/148 OF:Fr
+21|Chris Taylor|30|cf|2b:Av/158 3b:Fr/147 ss:Av/99 lf:Av/106 cf:Av/106 rf:Av/106 OF:Av
+21|Daulton Varsho|24|c|c:Fr/146 lf:Av/84 cf:Fr/84 rf:Av/84 OF:Vg Cthr:Av PB:5
+21|Christian Walker|30|1b|1b:Vg/115
+21|Colton Welker|23|3b|1b:Fr/96 3b:Fr/91
+21|Seth Beer|24|dh|1b:Pr/100
+21|Andrew Benintendi|26|lf|lf:Vg/100 OF:Av
+21|Mookie Betts|28|rf|2b:Fr/91 cf:Av/114 rf:Vg/114 OF:Vg
+21|Bobby Bradley|25|1b|1b:Av/153
+21|Alex Bregman|27|3b|3b:Av/88
+21|Kris Bryant|29|3b|1b:Av/113 3b:Av/126 lf:Fr/112 cf:Fr/112 rf:Fr/112 OF:Pr
+21|Jake Cronenworth|27|2b|1b:Av/99 2b:Av/76 ss:Fr/88
+21|Bobby Dalbec|26|1b|1b:Fr/193 3b:Fr/104 ss:Pr/99
+21|Jarren Duran|24|cf|lf:Fr/55 cf:Fr/55 OF:Pr
+21|Alcides Escobar|34|ss|2b:Av/73 ss:Fr/110
+21|Stuart Fairchild|25|cf|lf:Fr/93 cf:Fr/93 rf:Fr/93 OF:Av
+21|Jake Fraley|26|lf|lf:Av/127 cf:Fr/127 rf:Av/127 OF:Fr
+21|Wander Franco|20|ss|2b:Fr/98 3b:Av/292 ss:Av/82
+21|Garrett Hampson|26|cf|2b:Av/42 3b:Fr/98 ss:Fr/111 cf:Av/0 OF:Fr
+21|Jonah Heim|26|c|c:Av/88 Cthr:Vg PB:2
+21|Rhys Hoskins|28|1b|1b:Fr/76
+21|Evan Longoria|35|3b|3b:Vg/65
+21|Chas McCormick|26|cf|lf:Vg/46 cf:Av/46 rf:Vg/46 OF:Av
+21|J.T. Realmuto|30|c|c:Av/16 1b:Av/120 Cthr:Ex PB:3
+21|Luis Rengifo|24|ss|2b:Av/112 3b:Av/231 ss:Av/85 rf:Av/137 OF:Av
+21|Josh Rojas|27|2b|2b:Fr/121 3b:Fr/118 ss:Pr/166 lf:Av/170 rf:Av/170 OF:Fr
+21|Edmundo Sosa|25|ss|2b:Av/92 3b:Av/94 ss:Av/137
+21|Stephen Vogt|36|c|c:Fr/73 1b:Fr/99 Cthr:Fr PB:4
+21|Jose Abreu|34|1b|1b:Av/77
+21|Aristides Aquino|27|lf|lf:Av/234 cf:Av/234 rf:Av/234 OF:Vg
+21|Tres Barrera|26|c|c:Av/121 Cthr:Pr PB:4
+21|Cavan Biggio|26|3b|1b:Fr/93 2b:Fr/92 3b:Vg/150 lf:Fr/75 rf:Fr/75 OF:Av
+21|Luis Campusano|22|c|c:Vg/85 Cthr:Av PB:4
+21|Starlin Castro|31|3b|3b:Av/134 ss:Fr/99
+21|Nelson Cruz|40|dh|1b:Pr/200
+21|Elias Diaz|30|c|c:Av/92 Cthr:Av PB:4
+21|Teoscar Hernandez|28|rf|lf:Av/144 cf:Pr/144 rf:Av/144 OF:Ex
+21|Brandon Marsh|23|cf|cf:Av/50 OF:Pr
+21|Richie Martin|26|ss|ss:Fr/132
+21|Tomas Nido|27|c|c:Vg/169 Cthr:Fr PB:2
+21|Ryan O'Hearn|27|dh|1b:Fr/176 lf:Fr/66 rf:Fr/66 OF:Vg
+21|Chris Owings|29|2b|2b:Av/95 3b:Pr/100 ss:Fr/98 lf:Fr/91 cf:Fr/91 rf:Fr/91 OF:Av
+21|Jorge Polanco|27|2b|2b:Av/140 ss:Av/140
+21|Kyle Schwarber|28|lf|1b:Fr/120 lf:Fr/149 OF:Av
+21|Magneuris Sierra|25|cf|lf:Av/132 cf:Av/132 rf:Av/132 OF:Av
+21|DJ Stewart|27|lf|lf:Fr/267 rf:Fr/267 OF:Av
+21|Ronald Torreyes|28|3b|2b:Av/113 3b:Av/29 ss:Av/85
+21|Justin Upton|33|lf|lf:Fr/124 OF:Fr
+21|Jonathan Villar|30|3b|2b:Av/112 3b:Fr/166 ss:Av/60
+21|Miguel Andujar|26|lf|1b:Fr/97 3b:Fr/95 lf:Av/111 OF:Fr
+21|Kole Calhoun|33|rf|rf:Fr/174 OF:Av
+21|Willie Calhoun|26|lf|lf:Fr/36 OF:Av
+21|Mark Canha|32|lf|1b:Fr/100 lf:Av/94 cf:Av/94 rf:Av/94 OF:Fr
+21|Curt Casali|32|c|c:Vg/132 1b:Fr/99 Cthr:Vg PB:3
+21|Willi Castro|24|2b|2b:Fr/121 ss:Fr/105 lf:Av/83 OF:Av
+21|David Dahl|27|lf|lf:Av/32 cf:Av/32 rf:Av/32 OF:Av
+21|J.D. Davis|28|3b|3b:Av/99
+21|Robbie Grossman|31|lf|lf:Av/0 rf:Av/0 OF:Fr
+21|Kyle Isbel|24|rf|lf:Av/63 cf:Av/63 rf:Av/63 OF:Fr
+21|Kyle Lewis|25|cf|cf:Fr/94 OF:Fr
+21|Brandon Lowe|26|2b|2b:Fr/128 lf:Fr/159 rf:Fr/159 OF:Fr
+21|Yermin Mercedes|28|dh|c:Pr/100 1b:Pr/224 Cthr:Pr PB:4
+21|Geraldo Perdomo|21|ss|ss:Av/98
+21|Luis Robert|23|cf|cf:Vg/188 OF:Vg
+21|Eugenio Suarez|29|3b|3b:Av/82 ss:Pr/172
+21|Gleyber Torres|24|ss|2b:Av/91 ss:Fr/170
+21|Taylor Trammell|23|cf|lf:Av/17 cf:Av/17 OF:Av
+21|Jared Walsh|27|1b|1b:Fr/80 rf:Fr/171 OF:Av
+21|Brandon Belt|33|1b|1b:Av/63
+21|Dylan Carlson|22|rf|lf:Av/101 cf:Fr/101 rf:Av/101 OF:Av
+21|Paul DeJong|27|ss|ss:Vg/72
+21|Adam Duvall|32|rf|lf:Vg/113 cf:Av/113 rf:Vg/113 OF:Av
+21|Thairo Estrada|25|ss|2b:Av/104 3b:Fr/96 ss:Av/109 lf:Fr/93 rf:Fr/93 OF:Av
+21|Clint Frazier|26|lf|lf:Fr/93 rf:Fr/93 OF:Av
+21|Yasmani Grandal|32|c|c:Av/192 1b:Fr/89 Cthr:Fr PB:5
+21|Eric Haase|28|c|c:Fr/167 lf:Av/151 OF:Av Cthr:Av PB:5
+21|Cesar Hernandez|31|2b|2b:Fr/134
+21|Brock Holt|33|3b|3b:Av/55
+21|Andrew Knizner|26|c|c:Fr/126 Cthr:Av PB:1
+21|Jose Marmolejos|28|1b|1b:Fr/149 lf:Fr/80 rf:Fr/80 OF:Av
+21|Danny Mendick|27|2b|2b:Av/87 3b:Fr/98 ss:Fr/61 lf:Fr/89 cf:Pr/89 rf:Fr/89 OF:Av
+21|Joe Panik|30|3b|1b:Av/120 2b:Av/63 3b:Fr/171
+21|Gregory Polanco|29|rf|rf:Av/159 OF:Pr
+21|Miguel Rojas|32|ss|ss:Av/80
+21|Darin Ruf|34|1b|1b:Vg/71 lf:Av/55 rf:Av/55 OF:Av
+21|Travis Shaw|31|3b|1b:Av/161 3b:Av/113
+21|Gavin Sheets|25|dh|1b:Fr/126 lf:Fr/176 rf:Fr/176 OF:Fr
+21|Andrelton Simmons|31|ss|ss:Ex/85
+21|LaMonte Wade|27|rf|1b:Av/198 lf:Av/70 cf:Fr/70 rf:Av/70 OF:Vg
+21|Matt Carpenter|35|2b|1b:Pr/115 2b:Fr/119 3b:Pr/92
+21|Willson Contreras|29|c|c:Vg/127 Cthr:Av PB:1
+21|Wilmer Difo|29|2b|2b:Av/116 3b:Av/111 ss:Fr/94 cf:Av/213 rf:Av/213 OF:Pr
+21|Mitch Haniger|30|rf|rf:Av/85 OF:Fr
+21|Enrique Hernandez|29|cf|2b:Av/122 ss:Fr/93 cf:Fr/173 OF:Ex
+21|Kyle Higashioka|31|c|c:Ex/82 Cthr:Av PB:5
+21|Carson Kelly|26|c|c:Av/132 Cthr:Av PB:5
+21|Shed Long|25|lf|2b:Av/86 lf:Fr/60 OF:Pr
+21|Jordan Luplow|27|cf|1b:Av/79 lf:Av/48 cf:Av/48 rf:Av/48 OF:Vg
+21|Ketel Marte|27|cf|2b:Av/134 cf:Fr/99 OF:Fr
+21|Tyler O'Neill|26|lf|lf:Ex/251 OF:Vg
+21|Rafael Ortega|30|cf|lf:Av/100 cf:Fr/100 rf:Av/100 OF:Av
+21|Isaac Paredes|22|2b|2b:Av/103 3b:Fr/86 ss:Av/109
+21|Jose Ramirez|28|3b|3b:Vg/111
+21|Austin Riley|24|3b|1b:Av/91 3b:Av/86
+21|Corey Seager|27|ss|ss:Av/90
+21|Lane Thomas|25|cf|lf:Av/198 cf:Fr/198 rf:Av/198 OF:Fr
+21|Jesse Winker|27|lf|lf:Fr/99 cf:Pr/99 rf:Fr/99 OF:Av
+21|Jo Adell|22|lf|lf:Av/39 rf:Av/39 OF:Av
+21|Alex Avila|34|c|c:Av/86 2b:Pr/99 Cthr:Av PB:1
+21|Austin Barnes|31|c|c:Vg/182 2b:Pr/130 Cthr:Fr PB:3
+21|Bo Bichette|23|ss|ss:Av/153
+21|Jason Castro|34|c|c:Av/94 Cthr:Av PB:3
+21|Vladimir Guerrero|22|1b|1b:Av/116
+21|Ke'Bryan Hayes|24|3b|3b:Vg/30
+21|Jonathan India|24|2b|2b:Av/132
+21|Alex Jackson|25|c|c:Av/138 Cthr:Av PB:4
+21|Domingo Leyba|25|2b|2b:Av/98 3b:Av/86
+21|Josh Lowe|23|rf|rf:Fr/98 OF:Av
+21|Starling Marte|32|cf|cf:Av/81 OF:Av
+21|Tyler Nevin|24|lf|1b:Fr/160 lf:Fr/95 OF:Av
+21|Brendan Rodgers|24|2b|2b:Av/65 ss:Av/86
+21|Max Stassi|30|c|c:Av/95 Cthr:Av PB:5
+21|Tyrone Taylor|27|lf|lf:Av/0 cf:Av/0 rf:Av/0 OF:Av
+21|Josh VanMeter|26|2b|1b:Fr/99 2b:Fr/124 3b:Fr/209 rf:Fr/99 OF:Fr
+21|Alex Verdugo|25|lf|lf:Av/117 cf:Pr/117 rf:Av/117 OF:Av
+21|Mike Yastrzemski|30|rf|cf:Fr/30 rf:Vg/30 OF:Av
+21|Asdrubal Cabrera|35|3b|1b:Fr/110 3b:Fr/147
+21|Oneil Cruz|22|ss|ss:Fr/96
+21|Travis d'Arnaud|32|c|c:Av/37 Cthr:Av PB:3
+21|Alex Dickerson|31|lf|lf:Av/141 OF:Fr
+21|Josh Donaldson|35|3b|3b:Av/118
+21|David Fletcher|27|2b|2b:Vg/53 ss:Av/101
+21|Wilmer Flores|29|3b|1b:Av/130 2b:Fr/93 3b:Av/139
+21|Ian Happ|26|lf|2b:Av/125 3b:Pr/100 lf:Av/0 cf:Fr/0 rf:Av/0 OF:Av
+21|Josh Harrison|33|2b|2b:Av/107 3b:Av/115 lf:Fr/247 cf:Pr/247 rf:Fr/247 OF:Av
+21|Tony Kemp|29|2b|2b:Fr/107 lf:Vg/33 OF:Av
+21|Max Kepler|28|rf|cf:Fr/0 rf:Vg/0 OF:Av
+21|Jake Meyers|25|cf|lf:Av/94 cf:Av/94 rf:Av/94 OF:Av
+21|Marcell Ozuna|30|lf|lf:Av/18 OF:Av
+21|Franmil Reyes|25|dh|rf:Pr/85 OF:Av
+21|Victor Robles|24|cf|cf:Av/0 OF:Ex
+21|Keibert Ruiz|22|c|c:Av/96 Cthr:Av PB:2
+21|Trevor Story|28|ss|ss:Vg/90
+21|Matt Thaiss|26|1b|1b:Av/97
+21|Luke Voit|30|1b|1b:Av/212
+21|Mike Zunino|30|c|c:Vg/91 Cthr:Av PB:5
+21|Willy Adames|25|ss|ss:Av/106
+21|Jake Bauers|25|1b|1b:Vg/29 lf:Fr/40 rf:Fr/40 OF:Ex
+21|Josh Bell|28|1b|1b:Av/87 lf:Pr/88 rf:Pr/88 OF:Av
+21|Jeimer Candelario|27|3b|3b:Fr/60
+21|Bryan De La Cruz|24|cf|lf:Av/192 cf:Fr/192 rf:Av/192 OF:Vg
+21|Jose Devers|21|2b|2b:Av/87 ss:Fr/115
+21|Adam Frazier|29|2b|2b:Av/52 lf:Fr/89 OF:Av
+21|Adolis Garcia|28|cf|lf:Av/91 cf:Av/91 rf:Av/91 OF:Ex
+21|Kelvin Gutierrez|26|3b|3b:Av/138
+21|Nate Lowe|25|1b|1b:Av/140
+21|Andrew McCutchen|34|lf|lf:Fr/119 OF:Av
+21|Pedro Severino|27|c|c:Pr/83 Cthr:Vg PB:5
+21|Jose Trevino|28|c|c:Av/153 Cthr:Vg PB:2
+21|Yoshi Tsutsugo|29|1b|1b:Av/62 lf:Fr/128 rf:Fr/128 OF:Vg
+21|Cole Tucker|24|ss|2b:Av/87 ss:Fr/124 cf:Fr/86 rf:Fr/86 OF:Fr
+21|Luke Williams|24|cf|1b:Fr/98 2b:Av/91 3b:Av/110 ss:Av/96 lf:Av/157 cf:Fr/157 rf:Av/157 OF:Av

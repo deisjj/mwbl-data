@@ -14,6 +14,9 @@ so the data lives here and each skill downloads what it needs at the start of a 
   defense.txt        DMB fielding ratings from the season disk (to add when the disk ships)
 score.py             surplus value calculator (python3 score.py trade.json)
 dmb/                 DMB defense study: defense_study.json (used by score.py) + README.md (all tables, methodology)
+  dmbproj.py         next-disk DMB rating projector (mwbl-dmb-projections skill)
+  ratings_history.txt  DMB ratings scraped from MWBL roster pages, Sim21+ (yy|name|age|pos|ratings)
+  bref_fielding.csv  Baseball-Reference fielding by year/pos (inn, Total Zone, DRS, good plays, OF arm), 2021+
 ```
 
 `ID` is the FanGraphs player ID (numeric for MLB players, `sa…` for minor leaguers) and is the
@@ -46,6 +49,9 @@ mkdir -p mwbl && for f in contracts.csv roster-stats.csv war.csv defense.txt; do
   curl -sfL "$B/$S/$f" -o "mwbl/$f" || echo "missing: $f"; done
 curl -sfL "$B/score.py" -o mwbl/score.py
 mkdir -p mwbl/dmb && curl -sfL "$B/dmb/defense_study.json" -o mwbl/dmb/defense_study.json
+# DMB rating projections
+for f in dmbproj.py ratings_history.txt bref_fielding.csv; do curl -sfL "$B/dmb/$f" -o "mwbl/dmb/$f"; done
+python3 mwbl/dmb/dmbproj.py --year 2026 --teams Havana --out havana.csv
 ```
 
 ## Season rollover checklist
@@ -54,3 +60,5 @@ mkdir -p mwbl/dmb && curl -sfL "$B/dmb/defense_study.json" -o mwbl/dmb/defense_s
 2. Download the Baseball-Reference WAR archive → run `tools/build_war.py` → `war.csv`
 3. Add the DMB disk fielding file → `defense.txt` (December release)
 4. Bump `S=` in each SKILL.md
+5. DMB projections: append the new sim's roster ratings to `dmb/ratings_history.txt` and the new season's
+   Baseball-Reference fielding to `dmb/bref_fielding.csv` (browser steps in the mwbl-dmb-projections skill)
