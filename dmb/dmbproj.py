@@ -15,7 +15,9 @@ Inputs (directory --data, default ./mwbl/dmb):
   bref_fielding.csv     Baseball-Reference fielding by year/pos/name: inn, tz, drs, good, ofarm_r
                         (drs = Rdrs, good = Rgood, ofarm_r = OF arm runs). Needs every training
                         year plus the target year.
-  ../contracts.csv, ../war.csv  (from mwbl-data/<year>/) for rosters and MLBAM ids
+Rosters: <year>/contracts.csv and <year>/war.csv are downloaded fresh from deisjj/mwbl-data
+  on every run (never a stale local copy), so team projections always use the current
+  rosters for --year. Pass --roster-dir DIR to use local copies instead (offline / testing).
 Downloaded and cached automatically (shell can reach these): MLB Stats API fielding,
 Baseball Savant OAA by position, OF arm strength, catcher fielding run value.
 """
@@ -31,6 +33,7 @@ GRP = {'lf': 'of', 'rf': 'of', 'cf': 'of', '2b': 'if', '3b': 'if', 'ss': 'if', '
 POSN = {'C': 'c', '1B': '1b', '2B': '2b', '3B': '3b', 'SS': 'ss', 'LF': 'lf', 'CF': 'cf', 'RF': 'rf'}
 PNUM = {'1b': 3, '2b': 4, '3b': 5, 'ss': 6, 'lf': 7, 'cf': 8, 'rf': 9}
 SAV = 'https://baseballsavant.mlb.com'
+REPO = 'https://raw.githubusercontent.com/deisjj/mwbl-data/main'
 
 def norm(s):
     s = unicodedata.normalize('NFD', str(s)).encode('ascii', 'ignore').decode().lower()
@@ -42,6 +45,24 @@ def get(url, path):
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         open(path, 'wb').write(urllib.request.urlopen(req, timeout=60).read())
     return path
+
+def fetch_roster(Y, cache, roster_dir=''):
+    """Return (contracts_path, war_path, source) for season Y, fetched fresh unless roster_dir given."""
+    if roster_dir:
+        c, w = f'{roster_dir}/contracts.csv', f'{roster_dir}/war.csv'
+        if not os.path.exists(c): sys.exit(f'no contracts.csv in {roster_dir}')
+        return c, w, os.path.abspath(roster_dir)
+    out = []
+    for f in ('contracts.csv', 'war.csv'):
+        path = f'{cache}/{Y}_{f}'; url = f'{REPO}/{Y}/{f}?nocache={int(__import__("time").time())}'
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'})
+            open(path, 'wb').write(urllib.request.urlopen(req, timeout=60).read())
+        except Exception as e:
+            if f == 'contracts.csv': sys.exit(f'could not download {Y}/contracts.csv ({e}); use --roster-dir')
+            path = ''
+        out.append(path)
+    return out[0], out[1], f'{REPO}/{Y}/'
 
 def inn(s):
     a, b = (str(s).split('.') + ['0'])[:2]; return int(a) + int(b) / 3
@@ -126,6 +147,7 @@ def main():
     ap.add_argument('--year', type=int, required=True, help='completed MLB season driving the new disk')
     ap.add_argument('--teams', default=''); ap.add_argument('--players', default='')
     ap.add_argument('--data', default='mwbl/dmb'); ap.add_argument('--out', default='dmb_projections.csv')
+    ap.add_argument('--roster-dir', default='', help='use contracts.csv/war.csv from this folder instead of downloading <year>/ from the repo')
     a = ap.parse_args(); Y = a.year; D = a.data
     fld, oaa, arm, frv = load_mlb(range(Y - 7, Y + 1), f'{D}/cache')
     rat = load_ratings(f'{D}/ratings_history.txt', fld)
@@ -159,12 +181,16 @@ def main():
         d['prev'] = d.prev.fillna(rat[col].mean()); return d.drop(columns='prevg')
 
     # ---- targets
-    root = os.path.dirname(os.path.abspath(D.rstrip('/')))
-    con = pd.read_csv(f'{root}/contracts.csv', dtype=str); con = con[con.ID != 'UNK']
+    cpath, wpath, src = fetch_roster(Y, f'{D}/cache', a.roster_dir)
+    con = pd.read_csv(cpath, dtype=str); con = con[con.ID != 'UNK']
     try:
-        war = pd.read_csv(f'{root}/war.csv', dtype=str)[['ID', 'mlbam']].dropna(); con = con.merge(war, on='ID', how='left')
+        war = pd.read_csv(wpath, dtype=str)[['ID', 'mlbam']].dropna(); con = con.merge(war, on='ID', how='left')
     except Exception: con['mlbam'] = np.nan
-    if a.teams: con = con[con.Team.isin([t.strip() for t in a.teams.split(',')])]
+    if a.teams:
+        want = [t.strip() for t in a.teams.split(',')]; bad = [t for t in want if t not in set(con.Team)]
+        if bad: sys.exit(f'unknown team(s) {bad}; teams in {Y}/contracts.csv: {sorted(con.Team.dropna().unique())}')
+        con = con[con.Team.isin(want)]
+        print(f'roster {src}contracts.csv: ' + ', '.join(f'{t} {n}' for t, n in con.Team.value_counts().sort_index().items()), file=sys.stderr)
     if a.players: con = con[con.Name.map(norm).isin([norm(x) for x in a.players.split(',')])]
     last = fld.assign(nn=fld.name.map(norm)).sort_values('year').drop_duplicates('nn', keep='last')[['nn', 'pid']]
     con = con.assign(nn=con.Name.map(norm)).merge(last, on='nn', how='left')
@@ -251,7 +277,7 @@ def main():
     o.to_csv(a.out, index=False)
     nofld = sorted(set(tg.name) - set(o.name))
     print(json.dumps({'rows': len(o), 'players': int(o.name.nunique()), 'calibration_cov80_exact': calib,
-                      'rostered_without_fielding': len(nofld)}, default=str))
+                      'rostered_without_fielding': len(nofld), 'roster_source': src}, default=str))
 
 if __name__ == '__main__':
     main()
