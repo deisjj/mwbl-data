@@ -1,0 +1,1743 @@
+## Arizona
+*Abner              [mr] p:Av/90
+ Arenado            [3b] 3b:Fr/64
+*Baker,L            [1b] 1b:Av/98
+ Barrosa            [cf] lf:Ex/18 cf:Vg/18 rf:Ex/18 OF:Av
+*Bratt              [sp] p:Av/71
+*Burgos,J           [mr] p:Av/97
+ Burnes             [sp] p:Av/93
+*Cabrera,J          [sp] p:Av/122
+*Carrillo           [mr] p:Av/88
+ Carroll            [rf] rf:Vg/101 OF:Av
+ Clarke,T           [mr] p:Av/99
+ Del Castillo       [dh] c:Av/100 1b:Pr/99 Cthr:Av PB:2
+*Diaz,Yi            [mr] p:Av/100
+*Drake              [sp] p:Av/86
+*Fernandez,Jo       [1b] 1b:Vg/105 3b:Av/131 ss:Fr/116
+ Gallen             [sp] p:Av/30
+*Garcia,Ar          [c] c:Av/127 Cthr:Pr PB:5
+*Garcia,B           [mr] p:Av/187
+ Ginkel             [mr] p:Fr/55
+*Groover            [1b] 1b:Av/85 3b:Fr/99
+ Gurriel Jr.        [lf] lf:Av/40 OF:Av
+ Hoffmann           [mr] p:Av/92
+*Jameson            [mr] p:Vg/87
+ Kelly,Me           [sp] p:Av/65
+*Kepler             [lf] lf:Av/40 OF:Fr
+*Law                [mr] p:Fr/100
+ Lawlar             [cf] lf:Vg/114 cf:Av/114 OF:Av
+*Littell            [mr] p:Av/92
+ Loaisiga           [mr] p:Ex/92
+ Locklear           [1b] 1b:Fr/123
+ Marte,K            [2b] 2b:Av/44
+ Martinez,J         [mr] p:Fr/264
+ McCann             [c] c:Av/88 1b:Pr/99 Cthr:Fr PB:1
+ Moreno             [c] c:Vg/54 Cthr:Ex PB:1
+ Morillo            [mr] p:Av/121
+ Nelson             [sp] p:Av/168
+*Nootbaar           [lf] lf:Av/139 rf:Av/139 OF:Fr
+ Perdomo,G          [ss] ss:Vg/48
+ Pfaadt             [sp] p:Fr/9
+*Rashi              [mr] p:Av/98
+ Rodriguez,Ed       [sp] p:Av/0
+ Ross,J             [mr] p:Fr/98
+*Sanchez,J          [dh] 
+ Santana,C          [1b] 1b:Vg/120
+*Santana,D          [mr] p:Av/187
+ Sewald             [cl] p:Vg/243
+ Smith,P            [1b] 1b:Fr/101
+ Soroka             [sp] p:Av/130
+*Strowd             [mr] p:Av/98
+ Tawa               [1b] 1b:Vg/55 2b:Fr/116 3b:Fr/93 lf:Av/232 cf:Fr/232 rf:Av/232 OF:Vg
+ Thomas,A           [cf] cf:Av/52 OF:Vg
+ Thompson,R         [mr] p:Av/106
+*Troy               [lf] lf:Av/38 cf:Av/38 OF:Av
+ Vargas,I           [1b] 1b:Vg/3 2b:Av/67 3b:Av/95 ss:Fr/115 lf:Av/100 OF:Fr
+*Waldschmidt        [cf] lf:Av/89 cf:Av/89 OF:Vg
+ Walston            [mr] p:Av/100
+
+## Atlanta
+ Acuna Jr.          [rf] rf:Fr/44 OF:Ex
+ Albies             [2b] 2b:Av/80
+*Azocar             [rf] lf:Av/90 rf:Av/90 OF:Av
+ Baldwin            [c] c:Vg/40 Cthr:Av PB:1
+*Bart               [c] c:Av/126 Cthr:Fr PB:0
+ Bido               [mr] p:Av/93
+ Bummer             [mr] p:Vg/90
+*Burkhalter         [mr] p:Av/100
+*Camargo            [c] c:Av/100 Cthr:Fr PB:4
+*Carrasco           [mr] p:Av/89
+*Dodd               [mr] p:Av/67
+ Dubon              [lf] 2b:Ex/93 3b:Ex/91 ss:Ex/86 lf:Vg/54 cf:Av/54 OF:Vg
+ Elder              [sp] p:Av/169
+*Falter             [mr] p:Av/98
+ Farmer             [dh] 2b:Fr/99 3b:Fr/99
+ Fuentes            [mr] p:Av/146
+*Hamilton,I         [mr] p:Av/100
+ Harris II          [cf] lf:Vg/0 cf:Vg/0 OF:Vg
+ Heim               [c] c:Vg/105 Cthr:Av PB:3
+*Hernandez,El       [mr] p:Av/92
+*Hicklen            [rf] lf:Av/79 rf:Av/79 OF:Fr
+ Holmes,G           [sp] p:Av/0
+ Iglesias           [cl] p:Vg/131
+*Jarvis             [ss] ss:Av/148
+*Karinchak          [mr] p:Av/94
+*Keirsey Jr.        [cf] cf:Fr/98 rf:Av/98 OF:Av
+*Kerr               [mr] p:Av/147
+ Kim,Ha             [ss] ss:Av/79
+ Kinley             [mr] p:Av/72
+ Lee,D              [mr] p:Av/55
+*Leon               [c] c:Fr/99 Cthr:Av PB:2
+ Lopez,R            [sp] p:Av/47
+*Mahle              [sp] p:Av/64
+ Mateo              [ss] 2b:Av/99 ss:Fr/57
+*Mederos            [mr] p:Av/77
+*Molina             [mr] p:Av/97
+*Munoz,Rol          [mr] p:Fr/100
+*Murphy,O           [mr] p:Av/92
+ Murphy,S           [c] c:Av/75 Cthr:Vg PB:3
+ Olson              [1b] 1b:Ex/103
+ Payamps            [mr] p:Av/95
+*Perez,M            [sp] p:Av/93
+ Riley              [3b] 3b:Av/76
+*Ritchie            [sp] p:Av/146
+ Sale               [sp] p:Ex/0
+ Smith,Do           [dh] 1b:Av/98 lf:Av/99 OF:Av
+ Smith-Shawver      [sp] p:Av/79
+*Stratton           [mr] p:Av/100
+ Strider            [sp] p:Av/74
+ Suarez,J           [mr] p:Fr/100
+ Suarez,Ro          [mr] p:Vg/77
+*Suter              [mr] p:Av/161
+*Tellez             [dh] 1b:Fr/100
+*Thomas,Con         [mr] p:Av/96
+*Thomas,L           [lf] lf:Fr/84 rf:Fr/84 OF:Av
+*Tromp              [c] c:Av/134 Cthr:Av PB:5
+ Waldrep            [sp] p:Fr/93
+ White,E            [rf] lf:Ex/34 cf:Vg/34 rf:Ex/34 OF:Vg
+*Williams,L         [lf] 2b:Fr/100 lf:Fr/100 OF:Fr
+*Wynns              [c] c:Vg/93 Cthr:Fr PB:1
+ Yastrzemski        [lf] lf:Av/132 rf:Av/132 OF:Av
+ Young,D            [mr] p:Fr/92
+
+## Baltimore
+ Akin               [mr] p:Av/165
+ Alexander,B        [3b] 2b:Av/124 3b:Av/131 ss:Fr/84 lf:Pr/76 cf:Pr/76 rf:Pr/76 OF:Av
+ Alonso             [1b] 1b:Av/58
+*Barrero            [2b] 2b:Fr/98 ss:Fr/98
+ Basallo            [c] c:Av/26 1b:Pr/90 Cthr:Vg PB:2
+ Bassitt            [sp] p:Fr/188
+ Bautista           [mr] p:Fr/100
+ Baz                [sp] p:Av/72
+ Beavers            [lf] lf:Av/0 cf:Fr/0 rf:Av/0 OF:Av
+ Bradish            [sp] p:Av/177
+ Cano               [mr] p:Vg/67
+ Cowser             [cf] lf:Vg/102 cf:Vg/102 rf:Vg/102 OF:Av
+*De Leon            [mr] p:Av/94
+ Eflin              [sp] p:Av/100
+*Encarnacn-Stran    [3b] 3b:Av/113
+ Enns               [mr] p:Fr/89
+*Espada             [mr] p:Av/100
+*Foster             [mr] p:Av/94
+*Franklin           [lf] lf:Av/74 cf:Av/74 OF:Av
+ Garcia,Ri          [mr] p:Vg/110
+*Gibson,T           [sp] p:Av/74
+*Handley            [c] c:Pr/100 Cthr:Pr PB:0
+ Helsley            [cl] p:Fr/90
+ Henderson,G        [ss] ss:Av/109
+*Hinds              [rf] lf:Av/151 cf:Av/151 rf:Av/151 OF:Av
+ Hiraldo            [mr] p:Fr/100
+ Holliday           [2b] 2b:Av/133 3b:Av/98 ss:Fr/93
+*Hoppe              [mr] p:Av/90
+*Huff               [c] c:Pr/84 Cthr:Av PB:3
+ Jackson,J          [2b] 2b:Av/276 lf:Av/92 rf:Av/92 OF:Fr
+ Kittredge          [mr] p:Av/68
+ Kjerstad           [rf] rf:Pr/94 OF:Av
+*Kremer             [sp] p:Av/76
+ Mayo               [3b] 1b:Av/78 3b:Fr/127
+ Mountcastle        [1b] 1b:Av/97
+*Narvaez            [c] c:Av/104 Cthr:Av PB:2
+ Nunez,A            [mr] p:Av/120
+ O'Neill            [rf] rf:Fr/254 OF:Av
+*Povich             [sp] p:Av/75
+*Pozo               [c] c:Av/110 Cthr:Fr PB:3
+*Raquet             [mr] p:Av/100
+*Robert Jr.         [cf] lf:Vg/94 cf:Av/94 OF:Av
+*Rodriguez,Joh      [rf] rf:Pr/96 OF:Av
+*Rogers,J           [c] c:Av/97 Cthr:Av PB:2
+ Rogers,Tr          [sp] p:Av/115
+ Rutschman          [c] c:Av/188 Cthr:Ex PB:2
+*Sanders            [mr] p:Av/87
+*Siani              [cf] cf:Vg/99 OF:Fr
+*Suarez,A           [mr] p:Vg/58
+ Taveras            [cf] 3b:Av/99 lf:Av/187 cf:Fr/187 rf:Av/187 OF:Av
+*Trivino III        [mr] p:Av/100
+*Tromp              [c] c:Av/87 Cthr:Av PB:5
+*Vazquez,L          [3b] 3b:Av/100
+*Walker,Jos         [mr] p:Fr/211
+ Ward,T             [lf] lf:Av/101 OF:Fr
+ Wells,T            [mr] p:Av/64
+*Weston             [mr] p:Av/100
+*Wilson,We          [3b] 3b:Pr/97 lf:Pr/190 OF:Av
+ Wolfram            [mr] p:Fr/65
+*Young,B            [sp] p:Av/78
+
+## Boston
+ Abreu,W            [rf] rf:Ex/262 OF:Ex
+*Anderson,J         [mr] p:Av/100
+ Anthony            [lf] lf:Vg/222 rf:Vg/222 OF:Vg
+ Bello              [mr] p:Av/22
+*Bennett            [sp] p:Av/24
+*Burgos,R           [mr] p:Av/178
+ Chapman,A          [cl] p:Fr/66
+*Cheng              [ss] ss:Av/77
+ Contreras,WE       [1b] 1b:Av/86
+ Coulombe           [mr] p:Av/85
+ Crochet            [sp] p:Av/80
+ Duran,Ja           [lf] lf:Vg/103 cf:Av/103 OF:Fr
+ Durbin             [3b] 3b:Vg/73
+ Early              [sp] p:Vg/39
+*Eaton              [cf] lf:Av/74 cf:Av/74 rf:Av/74 OF:Vg
+*Gamboa             [mr] p:Av/78
+*Gasper             [dh] c:Vg/77 1b:Fr/124 Cthr:Pr PB:5
+ Gonzalez,R         [dh] 1b:Av/93 2b:Fr/91
+ Gray,S             [sp] p:Av/0
+*Guerrero           [mr] p:Vg/132
+*Harris,B           [1b] 1b:Vg/98
+ Houck              [sp] p:Av/98
+*Jones,Jah          [dh] lf:Pr/96 OF:Av
+*Kahnle             [mr] p:Fr/94
+*Kelly,Z            [mr] p:Av/89
+ Kiner-Falefa       [2b] 1b:Vg/100 2b:Vg/108 3b:Vg/91 ss:Av/78
+*La Sorsa           [mr] p:Av/100
+*Martinez,S         [mr] p:Av/100
+ Mayer              [2b] 2b:Av/94 ss:Fr/107
+*Mead               [2b] 2b:Pr/99
+*Miller,E           [mr] p:Av/148
+ Monasterio         [ss] 1b:Av/86 2b:Fr/78 3b:Fr/110 ss:Pr/106
+ Moran              [mr] p:Pr/56
+ Narvaez            [c] c:Av/103 Cthr:Av PB:2
+*Olds               [mr] p:Av/90
+ Oviedo             [mr] p:Av/98
+*Paez               [sp] p:Av/94
+ Rafaela            [cf] cf:Ex/52 OF:Ex
+*Rivera             [sp] p:Av/100
+*Rogers,J           [c] c:Av/96 Cthr:Av PB:2
+*Rutschman          [c] c:Av/76 Cthr:Ex PB:2
+*Samaniego          [mr] p:Av/86
+ Sandoval           [sp] p:Av/236
+ Seigler            [2b] 2b:Fr/179 3b:Fr/114
+ Slaten             [mr] p:Fr/181
+*Sogard             [2b] 1b:Vg/166 2b:Fr/40 3b:Fr/104 ss:Fr/93
+ Story              [ss] ss:Pr/110
+ Suarez,Ra          [sp] p:Vg/1
+*Tolle              [sp] p:Av/298
+*Uberstine          [mr] p:Av/100
+ Watson,R           [mr] p:Av/63
+ Weissert           [mr] p:Av/60
+*White,E            [cf] lf:Ex/75 cf:Vg/75 rf:Ex/75 OF:Vg
+ Whitlock           [mr] p:Fr/65
+ Wong               [c] c:Vg/94 Cthr:Av PB:2
+ Yoshida            [dh] lf:Pr/91 OF:Vg
+
+## Chicago (A)
+ Acuna              [ss] ss:Av/39 lf:Av/216 cf:Av/216 OF:Fr
+*Antonacci          [lf] 2b:Av/69 lf:Fr/137 OF:Av
+*Bart               [c] c:Av/97 Cthr:Fr PB:0
+ Benintendi         [dh] lf:Fr/88 rf:Fr/88 OF:Av
+*Bido               [mr] p:Av/94
+*Brazoban           [mr] p:Av/90
+ Burke,S            [sp] p:Av/78
+*Cannon             [cl] p:Av/98
+*Castillo           [sp] p:Av/194
+*Davis,T            [mr] p:Fr/79
+*Davitt             [mr] p:Av/99
+ Dominguez,S        [cl] p:Av/74
+*Doyle              [cf] cf:Av/57 OF:Av
+*Eisert             [mr] p:Vg/82
+ Fedde              [mr] p:Av/82
+ Gilbert,T          [mr] p:Av/96
+*Gonzalez,J         [1b] 1b:Vg/58 3b:Av/100
+*Grichuk            [lf] lf:Av/189 rf:Av/189 OF:Av
+*Harris,D           [rf] lf:Vg/94 rf:Vg/94 OF:Vg
+ Hays               [lf] lf:Av/84 rf:Av/84 OF:Av
+ Hicks,J            [mr] p:Av/68
+ Hill,D             [rf] lf:Vg/59 cf:Av/59 rf:Vg/59 OF:Vg
+*Hudson             [mr] p:Fr/152
+ Kay                [sp] p:Av/78
+*Kelenic            [rf] rf:Av/72 OF:Vg
+ Leasure            [mr] p:Av/88
+ Martin,D           [sp] p:Av/134
+*McDougal           [mr] p:Av/100
+ McGuire            [c] c:Fr/84 Cthr:Fr PB:6
+ Meidroth           [2b] 2b:Av/99 3b:Av/99 ss:Fr/89
+*Montgomery,B       [rf] cf:Av/203 rf:Av/203 OF:Av
+ Montgomery,C       [ss] 3b:Vg/69 ss:Vg/98
+ Murakami           [1b] 1b:Av/55
+ Murphy,C           [mr] p:Av/187
+*Murray,T           [lf] 3b:Av/108 ss:Av/97 lf:Av/91 OF:Av
+ Newcomb            [mr] p:Av/109
+*Nikhazy            [mr] p:Av/99
+*Nishida            [rf] cf:Av/85 rf:Av/85 OF:Ex
+ Paez               [mr] p:Av/98
+ Pereira            [rf] lf:Av/71 cf:Fr/71 rf:Av/71 OF:Av
+*Perez,J            [lf] lf:Av/83 cf:Av/83 rf:Av/83 OF:Fr
+ Peters             [cf] lf:Vg/79 cf:Vg/79 rf:Vg/79 OF:Av
+*Pham               [dh] 
+ Quero,E            [c] c:Fr/204 Cthr:Av PB:3
+*Richards           [mr] p:Fr/48
+*Rock               [mr] p:Av/100
+*Rogers,J           [c] c:Av/77 Cthr:Av PB:2
+*Romo               [c] c:Fr/182 Cthr:Av PB:4
+*Sandlin,D          [sp] p:Av/73
+*Schultz,N          [sp] p:Vg/199
+*Schweitzer         [mr] p:Av/75
+*Sims               [mr] p:Av/93
+*Smith,H            [mr] p:Av/81
+ Smith,S            [sp] p:Av/122
+ Sosa,L             [dh] 1b:Av/98 2b:Fr/98
+ Taylor,G           [mr] p:Fr/44
+ Teel               [c] c:Fr/42 Cthr:Av PB:4
+*Urquidy            [mr] p:Av/85
+ Vargas,M           [3b] 1b:Av/62 3b:Fr/120
+
+## Chicago (N)
+*Alcantara,K        [dh] lf:Av/93 cf:Fr/93 rf:Av/93 OF:Vg
+ Amaya              [c] c:Fr/26 Cthr:Vg PB:1
+*Arias              [2b] 1b:Vg/99 2b:Vg/98 ss:Av/99
+*Assad              [mr] p:Av/105
+ Ballesteros        [dh] c:Vg/92 Cthr:Fr PB:6
+*Barnes             [mr] p:Av/100
+*Blach              [mr] p:Vg/98
+ Boyd               [sp] p:Av/16
+ Bregman            [3b] 3b:Vg/46
+ Brown,B            [mr] p:Fr/143
+ Busch              [1b] 1b:Av/49
+ Cabrera,E          [sp] p:Av/47
+ Carlson            [lf] lf:Fr/98 rf:Fr/98 OF:Av
+*Civale             [mr] p:Av/76
+ Conforto           [dh] lf:Fr/46 rf:Fr/46 OF:Fr
+ Crow-Armstrong     [cf] cf:Ex/135 OF:Ex
+*Dean               [rf] lf:Av/93 cf:Av/93 rf:Av/93 OF:Av
+*Ferguson,T         [mr] p:Fr/153
+*Garrett            [mr] p:Av/100
+*Gausman            [sp] p:Av/66
+ Happ               [lf] lf:Vg/31 OF:Vg
+ Harvey             [mr] p:Av/97
+ Hoerner            [2b] 2b:Vg/67 ss:Av/85
+*Hollowell          [mr] p:Vg/90
+*Holmes,C           [sp] p:Av/110
+ Horton             [sp] p:Fr/95
+ Imanaga            [sp] p:Av/0
+*Kelly,Anto         [mr] p:Av/100
+ Kelly,C            [c] c:Fr/119 1b:Pr/98 Cthr:Av PB:2
+ Kingery            [3b] 3b:Pr/120
+*Little,L           [mr] p:Av/100
+*Lopez,N            [2b] 2b:Av/100 3b:Av/100
+*Martin,Co          [mr] p:Fr/162
+*Martin,R           [mr] p:Av/100
+ Maton              [mr] p:Av/82
+*Miller,O           [2b] 2b:Av/100
+ Milner             [mr] p:Av/76
+*Murray,J           [mr] p:Av/100
+*Murray Jr.         [1b] 1b:Av/98
+ Palencia           [mr] p:Fr/80
+*Peterson,D         [sp] p:Av/112
+*Pomeranz           [mr] p:Vg/100
+*Ramirez,P          [2b] 1b:Av/97 2b:Av/89 3b:Av/126
+ Rea                [sp] p:Av/54
+*Rios               [mr] p:Av/100
+*Roberts            [mr] p:Av/83
+*Rolison            [mr] p:Av/58
+ Shaw               [rf] 1b:Vg/98 2b:Vg/108 3b:Vg/89 lf:Vg/53 cf:Vg/53 rf:Vg/53 OF:Fr
+ Suzuki             [rf] rf:Vg/75 OF:Av
+ Swanson            [ss] ss:Vg/61
+ Taillon            [sp] p:Av/49
+*Taylor,Ty          [lf] lf:Vg/66 cf:Av/66 rf:Vg/66 OF:Av
+ Thielbar           [mr] p:Av/175
+*Thornton,T         [mr] p:Av/68
+*Triantos           [2b] 2b:Av/98
+*Velasquez          [mr] p:Av/98
+*Wantz              [mr] p:Av/100
+ Webb,J             [mr] p:Av/113
+ Wicks              [sp] p:Fr/93
+*Wilson,B           [mr] p:Fr/95
+*Woodford           [mr] p:Av/100
+*Zeferjahn          [mr] p:Av/88
+
+## Cincinnati
+ Abbott             [sp] p:Av/122
+*Aguiar             [mr] p:Av/100
+*Antone             [mr] p:Av/135
+*Arroyo,E           [2b] 2b:Av/162 3b:Av/93 ss:Fr/112
+ Ashcraft,G         [mr] p:Av/76
+*Banfield           [c] c:Fr/88 Cthr:Av PB:3
+ Benson             [rf] lf:Vg/117 cf:Av/117 rf:Vg/117 OF:Fr
+*Bleday             [lf] lf:Fr/37 rf:Fr/37 OF:Vg
+*Brito,Ju           [2b] 2b:Av/84 3b:Av/95 rf:Av/96 OF:Av
+ Burke,B            [mr] p:Vg/244
+ Burns              [sp] p:Av/205
+*Cabrera,O          [lf] 3b:Av/100 ss:Fr/109 lf:Av/97 OF:Av
+ De La Cruz,E       [ss] ss:Av/134
+*Dunn,B             [cf] lf:Vg/101 cf:Vg/101 rf:Vg/101 OF:Fr
+*Emanuel            [sp] p:Av/100
+ Ferguson,C         [mr] p:Fr/84
+ Franco             [mr] p:Fr/219
+ Friedl             [cf] lf:Vg/45 cf:Av/45 OF:Fr
+*Garcia,Ju          [mr] p:Av/69
+ Greene,H           [sp] p:Av/82
+ Hayes              [3b] 3b:Ex/71
+*Higgins            [c] c:Av/212 Cthr:Pr PB:3
+*Hinds              [rf] rf:Av/84 OF:Av
+*Johnson,I          [lf] 2b:Av/97 3b:Av/100 lf:Av/171 OF:Av
+ Johnson,P          [mr] p:Av/173
+*Jorge              [cf] lf:Av/125 cf:Av/125 rf:Av/125 OF:Av
+*Leibrandt          [mr] p:Av/135
+ Lodolo             [sp] p:Av/116
+ Lowder             [sp] p:Av/11
+ Lowe,N             [dh] 1b:Av/184
+*Marinaccio         [mr] p:Av/96
+ Marte,N            [rf] cf:Pr/86 rf:Fr/86 OF:Ex
+*Marte,Y1           [mr] p:Fr/100
+*Maxwell            [mr] p:Fr/100
+*McCambley          [mr] p:Av/91
+ McLain             [2b] 2b:Av/0 ss:Fr/103 cf:Av/97 OF:Av
+*Mey                [mr] p:Av/77
+ Moll               [mr] p:Fr/123
+ Myers,D            [cf] cf:Av/82 OF:Fr
+*Nicolas            [mr] p:Vg/95
+*Paddack            [sp] p:Av/85
+ Pagan              [cl] p:Vg/72
+*Petty              [mr] p:Vg/79
+ Phillips,C         [mr] p:Av/177
+*Richardson         [mr] p:Av/100
+*Rodriguez,H        [rf] cf:Fr/123 rf:Av/123 OF:Av
+ Santillan          [mr] p:Av/73
+ Singer             [sp] p:Av/269
+*Spiers             [mr] p:Av/100
+ Steer              [1b] 1b:Vg/84 2b:Fr/111 3b:Fr/100 lf:Fr/173 cf:Pr/173 rf:Fr/173 OF:Fr
+ Stephenson         [c] c:Fr/61 Cthr:Av PB:1
+ Stewart,S          [1b] 1b:Av/41 2b:Fr/110 3b:Fr/60
+ Suarez,E           [dh] 3b:Pr/101
+*Toglia             [1b] 1b:Fr/147 lf:Fr/95 rf:Fr/95 OF:Av
+ Trevino            [c] c:Vg/182 Cthr:Av PB:1
+ Williamson,Br      [sp] p:Vg/65
+
+## Cleveland
+*Adell              [rf] lf:Fr/44 rf:Fr/44 OF:Av
+*Aleman             [mr] p:Fr/100
+*Allard             [mr] p:Av/94
+*Allen,L            [mr] p:Fr/100
+ Arias              [3b] 1b:Vg/100 2b:Vg/97 3b:Vg/124 ss:Av/83
+ Armstrong          [mr] p:Av/76
+*Bailey             [c] c:Ex/97 Cthr:Vg PB:2
+*Bazzana            [2b] 2b:Av/115
+ Bibee              [sp] p:Vg/183
+*Brito,Ju           [2b] 2b:Av/220
+ Brogdon            [mr] p:Av/89
+ Cantillo           [sp] p:Av/244
+ Cecconi            [sp] p:Fr/19
+ DeLauter           [rf] rf:Av/0 OF:Fr
+*Dion               [mr] p:Av/100
+*Espino             [mr] p:Av/90
+*Fairchild          [cf] lf:Vg/247 cf:Av/247 rf:Vg/247 OF:Av
+ Festa              [mr] p:Av/241
+ Fry                [lf] c:Av/91 1b:Fr/83 3b:Pr/99 lf:Fr/58 rf:Fr/58 OF:Fr Cthr:Pr PB:4
+ Gaddis             [mr] p:Av/60
+*Genao              [2b] 2b:Av/73 3b:Av/113 ss:Fr/112
+*Griffin,F          [sp] p:Av/165
+*Halpin             [cf] cf:Fr/5 rf:Av/5 OF:Ex
+ Hedges             [c] c:Fr/81 Cthr:Vg PB:2
+*Hernandez,C        [mr] p:Av/100
+ Herrin             [mr] p:Av/62
+*Heuer              [mr] p:Fr/94
+ Holderman          [mr] p:Av/65
+ Hoskins            [1b] 1b:Fr/98 lf:Fr/100 OF:Fr
+*Ingle              [lf] lf:Av/300 OF:Av
+ Kayfus             [lf] lf:Av/88 rf:Av/88 OF:Av
+ Kwan               [cf] lf:Vg/80 cf:Av/80 OF:Ex
+*Lowe,N             [1b] 1b:Av/79
+ Manzardo           [1b] 1b:Av/63
+ Martinez,A         [lf] lf:Av/191 cf:Fr/191 rf:Av/191 OF:Av
+ Messick            [sp] p:Av/234
+ Naylor,B           [c] c:Av/85 Cthr:Fr PB:2
+ Pallette           [mr] p:Av/100
+*Peterson,A         [mr] p:Av/186
+ Ramirez,J          [3b] 3b:Av/128
+ Rocchio            [ss] 2b:Av/111 ss:Av/84
+ Sabrowski          [mr] p:Av/68
+ Schneemann         [3b] 2b:Av/81 3b:Av/49 ss:Fr/91 lf:Av/121 cf:Av/121 rf:Av/121 OF:Fr
+ Smith,Cad          [cl] p:Av/51
+ Valera             [lf] lf:Fr/85 rf:Fr/85 OF:Vg
+*Watson,K           [rf] cf:Fr/134 rf:Av/134 OF:Vg
+ Williams,G         [sp] p:Av/78
+*Yoho               [mr] p:Av/88
+
+## Colorado
+*Adams,B            [mr] p:Av/100
+*Adams,M            [sp] p:Av/81
+ Agnos              [mr] p:Vg/39
+*Amador             [2b] 2b:Fr/106
+ Beck,J             [rf] lf:Av/97 rf:Av/97 OF:Fr
+*Bellozo            [mr] p:Av/93
+ Bernardino         [mr] p:Vg/106
+*Brebbia            [mr] p:Av/100
+*Carrigg            [cf] ss:Av/96 cf:Fr/189 rf:Fr/189 OF:Vg
+*Castano            [mr] p:Av/126
+*Castellano         [cl] p:Av/98
+ Castro,W           [2b] 1b:Vg/90 2b:Fr/108 3b:Fr/123 ss:Pr/138 lf:Fr/95 cf:Fr/95 OF:Av
+ Criswell,J         [mr] p:Av/100
+ Dollander          [mr] p:Av/71
+ Doyle              [cf] cf:Av/41 OF:Av
+ Feltner            [sp] p:Fr/118
+*Frasso             [mr] p:Av/86
+ Freeland,K         [sp] p:Av/205
+ Freeman,T          [rf] 2b:Pr/87 rf:Pr/83 OF:Fr
+*Fulford            [c] c:Vg/153 lf:Pr/100 OF:Fr Cthr:Av PB:3
+ Goodman            [c] c:Fr/160 Cthr:Av PB:3
+*Gordon,T           [sp] p:Av/143
+*Halvorsen          [mr] p:Av/170
+ Herget,J           [mr] p:Vg/64
+*Herrera,W          [mr] p:Av/100
+ Hill,J             [mr] p:Av/74
+*Hughes             [sp] p:Fr/57
+ Johnston           [rf] 1b:Av/183 lf:Av/68 rf:Av/68 OF:Av
+ Julien             [2b] 1b:Av/92 2b:Pr/158
+ Karros             [3b] 3b:Av/89
+ Lorenzen           [sp] p:Av/81
+*Machin             [3b] 3b:Av/97
+*Manfredi           [mr] p:Av/100
+ McCarthy           [lf] lf:Vg/102 cf:Av/102 rf:Vg/102 OF:Fr
+ Mejia              [mr] p:Av/154
+ Moniak             [lf] lf:Av/53 cf:Fr/53 rf:Av/53 OF:Fr
+*Mushinski          [mr] p:Fr/100
+*Norby              [2b] 1b:Av/95 2b:Fr/143 3b:Fr/110
+*Peralta,S          [mr] p:Av/100
+ Quintana           [sp] p:Av/193
+ Ritter             [2b] 2b:Av/93 ss:Av/96
+*Romano             [cl] p:Av/83
+ Rumfield           [1b] 1b:Av/104
+ Senzatela          [mr] p:Av/178
+*Shook              [mr] p:Av/100
+*Stevens            [2b] 2b:Av/87 3b:Av/98 ss:Av/100
+ Sugano             [sp] p:Av/0
+ Sullivan,B         [c] c:Av/154 1b:Pr/99 Cthr:Av PB:2
+*Sullivan,S         [sp] p:Av/85
+*Thompson,K         [mr] p:Av/92
+*Thompson,S         [dh] lf:Av/165 rf:Av/165 OF:Av
+ Tovar              [ss] ss:Av/74
+ Veen               [lf] lf:Fr/209 rf:Fr/209 OF:Av
+ Vodnik             [mr] p:Fr/76
+
+## Detroit
+ Anderson,D         [mr] p:Fr/28
+ Baez,Ja            [ss] 2b:Av/110 ss:Av/108 lf:Vg/130 cf:Av/130 rf:Vg/130 OF:Fr
+ Brieske            [mr] p:Av/83
+*Callahan           [lf] lf:Av/142 rf:Av/142 OF:Av
+ Carpenter          [rf] lf:Fr/32 rf:Fr/32 OF:Av
+*Clark              [cf] cf:Av/11 OF:Vg
+*Cruz,T             [lf] lf:Av/97 rf:Av/97 OF:Av
+ De Jesus           [mr] p:Av/300
+*Diaz,Yi            [mr] p:Av/96
+ Dingler            [c] c:Vg/69 Cthr:Vg PB:2
+ Finnegan           [mr] p:Av/116
+ Flaherty           [sp] p:Av/145
+ Greene,R           [lf] lf:Av/89 OF:Fr
+*Hanifee            [mr] p:Av/86
+ Holton             [mr] p:Av/52
+ Hurter             [mr] p:Fr/127
+ Jansen,K           [cl] p:Fr/70
+ Jobe               [sp] p:Av/69
+ Jones,Jah          [dh] lf:Pr/96 rf:Pr/96 OF:Av
+*Julks              [rf] rf:Av/97 OF:Av
+*Jung,Ja            [dh] 2b:Fr/99
+ Keith              [3b] 1b:Vg/147 3b:Fr/56
+*Kinley             [mr] p:Av/90
+*Lee,H              [2b] 2b:Av/121 3b:Av/93
+*Madden             [mr] p:Av/69
+*Malgeri            [rf] lf:Av/41 cf:Fr/41 rf:Av/41 OF:Vg
+ McGonigle          [ss] 3b:Av/110 ss:Av/112
+ McKinstry          [rf] 2b:Vg/75 3b:Vg/108 ss:Av/96 lf:Vg/7 cf:Av/7 rf:Vg/7 OF:Vg
+ Meadows            [cf] cf:Av/82 OF:Av
+ Melton             [sp] p:Av/24
+ Mize               [sp] p:Av/42
+*Montero            [sp] p:Av/85
+*Outman             [cf] lf:Vg/191 cf:Av/191 rf:Vg/191 OF:Vg
+*Peck               [ss] ss:Av/101
+*Perez,W            [rf] lf:Av/93 cf:Fr/93 rf:Av/93 OF:Av
+*Rainey             [mr] p:Av/100
+ Rogers,J           [c] c:Av/45 Cthr:Av PB:2
+*Ryan,R             [sp] p:Vg/97
+ Seabold            [mr] p:Vg/90
+*Sears,A            [sp] p:Av/87
+*Short              [ss] 2b:Av/100 ss:Av/93
+ Skubal             [sp] p:Av/36
+*Smith,B            [mr] p:Av/89
+*Sommers            [mr] p:Av/74
+ Torkelson          [1b] 1b:Fr/53
+ Torres,G           [2b] 2b:Fr/101
+ Valdez,F           [sp] p:Av/108
+*Valencia           [c] c:Vg/122 Cthr:Pr PB:2
+*Vanasco            [mr] p:Fr/137
+ Verlander          [sp] p:Av/100
+ Vest               [mr] p:Av/82
+ Vierling           [cf] lf:Av/112 cf:Av/112 rf:Av/112 OF:Fr
+*Waguespack         [mr] p:Av/69
+*Workman            [3b] 2b:Pr/127 3b:Pr/125
+
+## Houston
+ Abreu,B            [mr] p:Fr/194
+*Alexander,J        [sp] p:Av/88
+ Allen,N            [ss] 2b:Vg/101 3b:Ex/107 ss:Vg/109
+ Altuve             [2b] 2b:Pr/104
+ Alvarez,Y          [dh] lf:Pr/247 OF:Av
+*Arrighetti         [sp] p:Fr/300
+*Barrosa            [lf] lf:Ex/160 cf:Vg/160 rf:Ex/160 OF:Av
+ Blanco             [sp] p:Av/78
+ Blubaugh           [mr] p:Av/36
+*Bolton             [mr] p:Av/87
+ Brown,H            [sp] p:Av/28
+ Burrows            [sp] p:Fr/160
+*Cole,Z             [lf] lf:Av/134 cf:Av/134 rf:Av/134 OF:Vg
+ Correa             [ss] 3b:Vg/99 ss:Av/64
+ De Los Santos,E    [mr] p:Vg/119
+*Delgado            [3b] 2b:Av/124 3b:Av/104 ss:Av/97
+ Dezenzo            [lf] lf:Av/142 OF:Av
+ Diaz,Yai           [c] c:Fr/56 Cthr:Av PB:2
+*France,JP          [mr] p:Av/96
+*Gordon,C           [mr] p:Av/94
+ Hader              [cl] p:Vg/70
+*Harris,D           [lf] lf:Vg/84 rf:Vg/84 OF:Vg
+*Hendrickson        [mr] p:Av/100
+ Imai               [sp] p:Av/49
+ Javier             [sp] p:Fr/58
+*Johnson,D          [cf] lf:Vg/92 cf:Av/92 OF:Fr
+ King,B             [mr] p:Av/60
+*Lambert            [sp] p:Av/162
+ Loperfido          [lf] lf:Av/123 cf:Av/123 rf:Av/123 OF:Av
+ Matthews,B         [cf] 2b:Av/78 3b:Av/145 lf:Vg/17 cf:Av/17 OF:Ex
+ McCullers Jr.      [sp] p:Av/147
+ Meyers             [cf] lf:Ex/31 cf:Vg/31 OF:Av
+ Munoz,Rod          [mr] p:Av/100
+*Murray,J           [mr] p:Av/91
+ Okert              [mr] p:Vg/55
+ Paredes,I          [3b] 1b:Vg/88 2b:Fr/95 3b:Av/80
+ Pearson            [mr] p:Fr/173
+*Pecko              [sp] p:Av/77
+ Pena               [ss] ss:Av/125
+*Price              [c] c:Fr/120 Cthr:Pr PB:4
+ Roa                [mr] p:Av/94
+*Salazar            [c] c:Av/88 Cthr:Fr PB:3
+*Santa              [mr] p:Av/90
+*Shewmake           [ss] 2b:Fr/121 3b:Av/90 ss:Fr/102
+ Smith,Cam          [rf] rf:Av/177 OF:Ex
+ Sousa              [mr] p:Av/80
+*Spence,L           [cf] cf:Av/126 OF:Pr
+ Teng               [mr] p:Av/51
+*Trammell           [lf] lf:Av/104 cf:Fr/104 rf:Av/104 OF:Pr
+*Ullola             [mr] p:Av/89
+*VanWey             [mr] p:Fr/100
+*Varsho             [cf] lf:Vg/29 cf:Vg/29 OF:Av
+ Vazquez,C          [c] c:Fr/38 Cthr:Av PB:3
+*Velazquez,N        [lf] lf:Pr/160 rf:Pr/160 OF:Pr
+*Wade Jr.           [lf] 1b:Av/86 lf:Pr/56 rf:Pr/56 OF:Av
+ Walker,C           [1b] 1b:Vg/47
+ Weiss              [mr] p:Av/83
+ Wesneski           [sp] p:Av/59
+*Whitcomb           [3b] 1b:Vg/99 3b:Av/97 ss:Fr/98 lf:Av/99 OF:Av
+
+## Kansas City
+*Avila              [sp] p:Vg/53
+*Bivens             [mr] p:Vg/100
+*Black,M            [mr] p:Av/79
+ Bubic              [sp] p:Av/66
+*Bummer             [mr] p:Vg/100
+ Caglianone         [rf] 1b:Vg/143 rf:Av/90 OF:Av
+ Cameron,N          [sp] p:Av/108
+*Cerantola          [mr] p:Av/100
+ Collins            [lf] 2b:Fr/112 lf:Av/32 OF:Av
+*Cruz,S             [mr] p:Av/61
+*Cuas               [mr] p:Av/84
+*Diaz,El            [c] c:Ex/113 Cthr:Ex PB:2
+*Dobnak             [sp] p:Vg/138
+*Duran,C            [mr] p:Av/100
+ Erceg              [mr] p:Vg/120
+ Estevez            [mr] p:Av/100
+ Falter             [mr] p:Av/100
+ Garcia,M           [3b] 3b:Vg/75 ss:Av/96
+*Gonsolin           [mr] p:Av/100
+*Gose               [mr] p:Av/91
+*Hoffman,N          [mr] p:Av/93
+ India              [2b] 2b:Fr/75
+ Isbel              [cf] cf:Vg/143 OF:Fr
+ Jensen             [c] c:Fr/90 Cthr:Vg PB:4
+*Kimbrel            [mr] p:Av/92
+ Kolek              [sp] p:Av/114
+ Lange              [mr] p:Av/60
+ Loftin             [3b] 1b:Vg/99 2b:Av/163 3b:Av/69 ss:Av/99 lf:Pr/85 rf:Pr/85 OF:Av
+*Lugo,M             [lf] lf:Fr/92 rf:Fr/92 OF:Av
+ Lugo,S             [sp] p:Av/105
+ Lynch IV           [mr] p:Av/43
+*Maile              [c] c:Pr/111 Cthr:Av PB:4
+ Marte,S            [rf] lf:Fr/57 rf:Fr/57 OF:Fr
+ Massey             [2b] 2b:Vg/70 3b:Vg/100 lf:Av/96 OF:Fr
+*McGee              [mr] p:Av/94
+ Mears              [mr] p:Av/87
+*Misner             [cf] lf:Av/157 cf:Av/157 rf:Av/157 OF:Av
+*Morgan,E           [mr] p:Vg/100
+ Pasquantino        [1b] 1b:Av/96
+*Pearson            [mr] p:Fr/83
+ Perez,S            [dh] c:Fr/81 1b:Pr/130 Cthr:Av PB:1
+ Ragans             [sp] p:Av/76
+*Rave               [rf] lf:Vg/233 cf:Av/233 rf:Vg/233 OF:Fr
+*Rojas,J            [3b] 2b:Av/98 3b:Av/109 ss:Fr/97
+ Schreiber          [mr] p:Av/67
+*Seabold            [mr] p:Vg/97
+*Spence,M           [mr] p:Av/94
+ Strahm             [mr] p:Av/76
+*Thomas,Con         [mr] p:Av/87
+ Thomas,L           [cf] lf:Fr/100 cf:Pr/100 rf:Fr/100 OF:Av
+ Tolbert            [ss] 2b:Av/113 3b:Av/100 ss:Av/106 lf:Av/69 cf:Av/69 rf:Av/69 OF:Av
+*Velazquez,A        [ss] 2b:Av/99 ss:Av/92
+ Wacha              [sp] p:Av/156
+*Way                [mr] p:Av/84
+ Witt Jr.           [ss] ss:Ex/72
+
+## Los Angeles (A)
+ Adell              [rf] lf:Fr/154 cf:Pr/154 rf:Fr/154 OF:Av
+*Aldegheri          [sp] p:Vg/78
+*Anderson,S         [mr] p:Fr/87
+ Bachman            [mr] p:Av/131
+*Ballesteros        [dh] c:Vg/121 1b:Pr/90 Cthr:Fr PB:6
+*Campero            [lf] lf:Av/95 OF:Av
+ Candelario         [3b] 1b:Fr/97 3b:Pr/115
+ d'Arnaud           [c] c:Av/58 Cthr:Av PB:1
+ Detmers            [sp] p:Av/0
+*Farris             [mr] p:Av/60
+*Fermin,Jose M      [mr] p:Av/239
+ Frazier            [2b] 2b:Av/50 lf:Fr/93 OF:Av
+*Fulmer             [mr] p:Av/98
+ Grissom            [1b] 1b:Fr/161 2b:Pr/139 3b:Pr/125
+*Guzman             [3b] 3b:Av/115 ss:Fr/120
+*Heineman           [c] c:Vg/40 Cthr:Fr PB:3
+ Johnson,R          [sp] p:Av/33
+ Joyce              [cl] p:Av/90
+*Kerry              [mr] p:Av/180
+ Kikuchi            [sp] p:Av/55
+*Klassen            [sp] p:Av/121
+ Kochanowicz        [sp] p:Fr/106
+ Lowe,J             [lf] lf:Av/109 cf:Fr/109 rf:Av/109 OF:Av
+ Lucchesi           [mr] p:Av/98
+*Madrigal           [2b] 2b:Vg/87 3b:Vg/93
+*Mancini            [1b] 1b:Av/94
+ Manoah             [mr] p:Fr/143
+*Martin,T           [mr] p:Av/97
+*Martinez,O         [c] c:Av/98 Cthr:Av PB:4
+*Meckler            [lf] lf:Av/123 rf:Av/123 OF:Fr
+ Moncada            [3b] 3b:Pr/129
+*Moore,C            [2b] 2b:Fr/49 lf:Fr/182 OF:Av
+*Murphy,L           [mr] p:Av/87
+*Natera Jr.         [mr] p:Fr/79
+ Neto               [ss] ss:Av/121
+ O'Hoppe            [c] c:Fr/103 Cthr:Av PB:3
+*Paris              [lf] lf:Fr/93 cf:Pr/93 rf:Fr/93 OF:Av
+*Peralta,S          [mr] p:Av/86
+ Peraza             [2b] 1b:Av/98 2b:Av/32 3b:Av/101 ss:Fr/98
+ Pomeranz           [mr] p:Vg/84
+*Porter             [c] c:Av/97 Cthr:Av PB:4
+*Rivero             [c] c:Fr/147 Cthr:Pr PB:2
+ Rodriguez,G        [sp] p:Fr/34
+ Romano             [cl] p:Av/95
+*Sandlin,N          [mr] p:Vg/94
+*Saucedo            [mr] p:Av/86
+ Schanuel           [1b] 1b:Av/163
+ Silseth            [mr] p:Av/74
+*Siri               [lf] lf:Av/172 cf:Av/172 rf:Av/172 OF:Fr
+ Soler              [dh] rf:Pr/87 OF:Fr
+ Soriano,J          [sp] p:Vg/18
+ Suter              [mr] p:Av/58
+ Teodosio           [lf] lf:Vg/125 cf:Av/125 rf:Vg/125 OF:Fr
+ Trout              [cf] cf:Fr/67 OF:Fr
+ Urena              [sp] p:Av/144
+*Walton             [3b] 2b:Pr/88 3b:Pr/107
+*Watson,R           [mr] p:Av/89
+*Weiman             [mr] p:Vg/88
+ Yates              [mr] p:Av/100
+ Zeferjahn          [mr] p:Av/140
+
+## Los Angeles (N)
+*Alfonzo            [c] c:Fr/85 Cthr:Av PB:6
+*Barnes             [mr] p:Av/93
+ Betts              [ss] ss:Vg/85
+*Bubic              [mr] p:Av/97
+ Call               [lf] lf:Vg/93 cf:Av/93 rf:Vg/93 OF:Av
+ Casparius          [mr] p:Fr/100
+*De Paula           [dh] lf:Av/99 OF:Fr
+ Diaz,Ed            [cl] p:Av/88
+ Dreyer             [mr] p:Av/133
+*Eder               [mr] p:Av/100
+ Edman              [2b] 2b:Vg/86 3b:Ex/111 lf:Fr/53 cf:Fr/53 OF:Av
+ Espinal            [3b] 1b:Vg/99 2b:Av/90 3b:Av/97
+*Feduccia           [c] c:Av/56 Cthr:Pr PB:4
+ Freeland,A         [2b] 2b:Vg/101 3b:Vg/98 ss:Av/97
+ Freeman,F          [1b] 1b:Fr/15
+*Gervase            [mr] p:Av/95
+ Glasnow            [sp] p:Av/51
+*Halvorsen          [mr] p:Av/93
+ Henriquez          [mr] p:Av/157
+ Hernandez,En       [3b] 1b:Vg/84 2b:Av/98 3b:Av/103 lf:Vg/87 cf:Av/87 OF:Av
+*Hernandez,J        [mr] p:Av/83
+ Hernandez,T        [lf] lf:Fr/48 rf:Fr/48 OF:Vg
+*Hurt               [mr] p:Pr/70
+*Irvin,C            [mr] p:Vg/96
+*Kim,Hy             [ss] 2b:Vg/78 ss:Av/143 lf:Fr/99 OF:Fr
+ Klein,W            [mr] p:Av/140
+ Knack              [mr] p:Av/168
+*Lauer              [sp] p:Av/137
+*McDermott          [mr] p:Av/100
+ Miller,Bo          [mr] p:Av/95
+*Mills              [mr] p:Av/96
+ Muncy,MS           [3b] 3b:Av/119
+ Ohtani             [dh] p:Vg/99
+ Pages,A            [cf] cf:Av/74 OF:Ex
+ Phillips,E         [mr] p:Av/83
+*Robinson           [c] c:Av/88 Cthr:Fr PB:5
+ Rojas,M            [2b] 1b:Vg/97 2b:Vg/40 3b:Vg/92 ss:Av/85
+*Rortvedt           [c] c:Fr/83 Cthr:Pr PB:4
+ Rushing            [c] c:Fr/31 1b:Pr/94 Cthr:Av PB:6
+ Sasaki             [sp] p:Av/136
+ Scott,T            [cl] p:Av/58
+ Sheehan            [sp] p:Fr/25
+*Skubal             [sp] p:Av/59
+ Smith,W            [c] c:Av/68 Cthr:Av PB:2
+ Snell              [sp] p:Av/72
+ Stewart,B          [mr] p:Vg/82
+*Thomas,A           [cf] cf:Av/91 OF:Vg
+ Treinen            [mr] p:Fr/209
+ Tucker             [rf] rf:Av/130 OF:Fr
+ Vesia              [mr] p:Av/61
+*Ward,R             [lf] 1b:Av/97 lf:Av/79 OF:Vg
+ Wrobleski          [sp] p:Av/300
+ Yamamoto           [sp] p:Av/51
+
+## Miami
+ Alcantara,S        [sp] p:Av/85
+ Bachar             [mr] p:Av/61
+ Bender             [mr] p:Vg/189
+*Blalock            [mr] p:Fr/92
+*Brzykcy            [mr] p:Fr/98
+ Caissie            [rf] rf:Av/0 OF:Fr
+ Conine             [rf] 1b:Av/73 lf:Av/23 rf:Av/23 OF:Fr
+*de los Santos      [1b] 1b:Av/80
+ Edwards            [2b] 2b:Av/87
+*Ekness             [mr] p:Vg/212
+ Fairbanks          [cl] p:Fr/251
+ Faucher            [mr] p:Vg/123
+*Fulton             [mr] p:Av/81
+*Garrett            [sp] p:Av/97
+*Gibson,C           [mr] p:Av/66
+*Gusto              [sp] p:Fr/41
+ Hernandez,H        [lf] lf:Av/119 rf:Av/119 OF:Pr
+ Hicks,L            [dh] c:Av/96 1b:Pr/65 Cthr:Pr PB:3
+*Hinds              [dh] 
+*Jimenez,L          [3b] 1b:Vg/120 2b:Fr/94 3b:Av/131 ss:Fr/99
+ Junk               [sp] p:Av/164
+*Kempner            [mr] p:Av/92
+ King,J             [mr] p:Vg/67
+ Lopez,O            [ss] ss:Vg/135
+*Mack               [c] c:Av/203 Cthr:Vg PB:3
+ Marsee             [cf] cf:Av/0 OF:Fr
+ Meyer              [sp] p:Av/98
+*Monteverde         [mr] p:Av/100
+ Morel              [1b] 1b:Pr/115
+ Nardi              [mr] p:Ex/85
+*Navarreto          [c] c:Vg/125 Cthr:Av PB:3
+ Norby              [1b] 1b:Av/145 3b:Fr/88
+ Paddack            [sp] p:Av/80
+ Pauley             [3b] 1b:Vg/93 3b:Vg/106
+ Perez,E            [sp] p:Av/300
+ Petersen           [mr] p:Av/56
+ Phillips,T         [sp] p:Av/16
+*Ralston            [mr] p:Av/88
+ Ramirez,A          [dh] c:Fr/165 Cthr:Fr PB:6
+ Ruiz,E             [rf] lf:Av/249 cf:Fr/249 rf:Av/249 OF:Fr
+ Sanoja             [3b] 2b:Vg/157 3b:Vg/112 ss:Av/87 lf:Fr/141 cf:Pr/141 rf:Fr/141 OF:Av
+*Serna              [2b] 2b:Av/81
+ Slater             [rf] rf:Av/89 OF:Av
+*Snelling           [sp] p:Av/97
+ Stowers            [1b] 1b:Fr/188 lf:Av/190 rf:Av/190 OF:Av
+*Vodnik             [mr] p:Fr/85
+*White,J            [mr] p:Av/100
+*Zuber              [mr] p:Fr/300
+
+## Milwaukee
+ Anderson,G         [mr] p:Av/61
+ Ashby              [mr] p:Av/109
+*Bae                [2b] 2b:Av/167
+ Bauers             [1b] 1b:Av/216 lf:Fr/124 rf:Fr/124 OF:Av
+*Black,T            [dh] lf:Av/99 OF:Fr
+ Chourio            [lf] lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Av
+ Contreras,WJ       [c] c:Fr/0 Cthr:Ex PB:2
+*Crow               [sp] p:Fr/88
+*Drohan             [sp] p:Av/17
+*Fitzpatrick        [mr] p:Av/96
+ Frelick            [rf] lf:Vg/50 rf:Vg/50 OF:Fr
+*Gasser             [sp] p:Fr/285
+*Gordon,C           [mr] p:Av/97
+ Hall               [mr] p:Av/59
+ Hamilton,D         [3b] 2b:Av/83 3b:Av/70 ss:Fr/149
+ Harrison           [sp] p:Av/23
+*Henderson,L        [sp] p:Av/217
+*Jones,G            [lf] 2b:Av/115 lf:Av/159 rf:Av/159 OF:Av
+ Koenig             [mr] p:Fr/100
+*Kuhnel             [mr] p:Av/94
+*Lara               [rf] lf:Av/9 cf:Av/9 rf:Av/9 OF:Fr
+ Lockridge          [lf] lf:Av/208 cf:Av/208 rf:Av/208 OF:Av
+*Matos              [rf] lf:Fr/93 rf:Fr/93 OF:Av
+*May                [sp] p:Av/76
+*McCullers Jr.      [mr] p:Av/97
+*McGee              [mr] p:Av/100
+ Megill             [cl] p:Fr/148
+ Misiorowski        [sp] p:Pr/0
+ Mitchell           [cf] cf:Vg/88 OF:Fr
+*Naylor,B           [c] c:Av/116 Cthr:Fr PB:2
+*Ornelas            [2b] 2b:Fr/132
+ Ortiz,J            [ss] 3b:Vg/76 ss:Vg/104
+*Pannone            [sp] p:Av/98
+ Patrick            [mr] p:Av/144
+*Perkins,B          [cf] lf:Av/54 cf:Av/54 rf:Av/54 OF:Av
+*Pratt              [ss] ss:Av/83
+*Quero,J            [c] c:Av/99 Cthr:Fr PB:4
+ Rengifo            [3b] 1b:Av/97 2b:Fr/100 3b:Av/107
+*Richardson         [mr] p:Av/100
+*Rodriguez,C        [mr] p:Fr/94
+*Rom                [mr] p:Vg/100
+*Romero             [mr] p:Av/91
+ Sanchez,G          [c] c:Av/86 1b:Pr/127 Cthr:Av PB:2
+*Senzatela          [mr] p:Av/86
+*Shewmake           [3b] 2b:Fr/98 3b:Av/98
+ Sproat             [sp] p:Av/102
+*Stallings          [mr] p:Av/91
+ Turang             [2b] 2b:Vg/58 ss:Av/113
+ Uribe              [mr] p:Av/60
+ Vaughn             [1b] 1b:Fr/111 3b:Pr/101
+*Wilson,B           [mr] p:Fr/83
+ Woodford           [mr] p:Av/84
+ Woodruff           [sp] p:Av/70
+ Yelich             [dh] lf:Fr/98 OF:Fr
+ Yoho               [mr] p:Av/87
+ Zerpa              [mr] p:Av/92
+
+## Minnesota
+ Abel               [sp] p:Av/86
+*Acton              [mr] p:Av/93
+ Adams,T            [mr] p:Ex/61
+*Anderson,J         [mr] p:Av/100
+*Arcia              [ss] 1b:Av/95 2b:Av/94 3b:Av/98 ss:Av/92
+ Banda              [mr] p:Av/151
+ Bell               [dh] 1b:Fr/116
+ Bradley            [sp] p:Av/0
+ Buxton             [cf] cf:Av/0 OF:Ex
+ Caratini           [c] c:Fr/42 1b:Pr/102 Cthr:Pr PB:2
+ Clemens            [2b] 1b:Vg/27 2b:Av/52 lf:Vg/110 cf:Av/110 rf:Vg/110 OF:Fr
+*Culpepper          [ss] ss:Av/108
+*Fedko              [cf] lf:Av/90 cf:Av/90 rf:Av/90 OF:Av
+ Funderburk         [mr] p:Vg/66
+*Garcia,L           [mr] p:Av/94
+*Go                 [mr] p:Av/100
+*Gomez              [cl] p:Av/67
+*Gonzalez,G         [lf] lf:Av/96 OF:Av
+ Gray,T             [ss] 1b:Av/99 2b:Fr/94 3b:Fr/103 ss:Pr/158
+*Hoffman,J          [mr] p:Av/88
+*Jackson,A          [c] c:Av/145 1b:Pr/96 Cthr:Av PB:3
+ Jeffers            [c] c:Av/83 Cthr:Av PB:2
+*Jenkins            [cf] cf:Av/58 OF:Pr
+ Keaschall          [2b] 2b:Fr/199 cf:Pr/0 rf:Fr/0 OF:Fr
+ Kent,Z             [mr] p:Av/100
+*Klein,J            [mr] p:Av/100
+*Kreidler           [ss] 2b:Vg/89 3b:Vg/105 ss:Av/79 lf:Vg/69 cf:Av/69 OF:Vg
+*Kremer             [sp] p:Av/64
+ Larnach            [lf] lf:Pr/45 OF:Av
+ Laweryson          [mr] p:Fr/89
+*Lawrence           [mr] p:Av/100
+ Lee,B              [3b] 3b:Av/87 ss:Fr/56
+ Lewis              [1b] 1b:Av/120 2b:Fr/124 3b:Fr/131
+ Martin,A           [rf] lf:Av/48 cf:Fr/48 rf:Av/48 OF:Av
+*Matthews,Z         [sp] p:Av/13
+*Minter             [mr] p:Av/183
+*Morris,A           [mr] p:Av/210
+*Nance              [mr] p:Av/82
+ Ober               [sp] p:Av/13
+ Orze               [mr] p:Av/72
+ Outman             [cf] lf:Vg/123 cf:Av/123 rf:Vg/123 OF:Vg
+*Paredes,M          [sp] p:Av/77
+*Prielipp           [sp] p:Av/234
+*Raya               [mr] p:Av/100
+*Roden              [rf] lf:Av/147 rf:Av/147 OF:Fr
+*Rodriguez,Em       [lf] lf:Av/77 cf:Av/77 rf:Av/77 OF:Vg
+ Rogers,Ta          [mr] p:Av/109
+*Rojas,K            [mr] p:Av/177
+*Ross,B             [ss] 2b:Av/100 ss:Av/92
+ Ryan,J             [sp] p:Av/4
+*Sabato             [1b] 1b:Av/97
+ Sands              [mr] p:Av/92
+ Topa               [mr] p:Av/170
+*Voth               [mr] p:Av/100
+ Wallner            [rf] rf:Pr/112 OF:Fr
+ Woods Richardso    [sp] p:Av/146
+
+## New York (A)
+*Beck,B             [sp] p:Av/92
+ Bednar             [cl] p:Av/54
+ Bellinger          [lf] 1b:Av/97 lf:Ex/102 cf:Av/102 rf:Ex/102 OF:Ex
+ Bird               [mr] p:Av/80
+ Blackburn          [mr] p:Av/43
+ Caballero          [ss] 2b:Vg/131 3b:Vg/95 ss:Av/81 lf:Av/241 cf:Av/241 rf:Av/241 OF:Fr
+*Cabrera,O          [3b] 2b:Av/99 3b:Av/111
+*Castro,K           [mr] p:Av/96
+ Chisholm Jr.       [2b] 2b:Vg/123
+*Chivilli           [mr] p:Av/89
+ Cole,G             [sp] p:Av/15
+*Cornielle          [mr] p:Av/100
+ Cruz,F             [mr] p:Av/64
+*Cruz,Y             [mr] p:Av/100
+*De Los Santos,Y    [mr] p:Av/276
+*Dominguez,J        [rf] lf:Fr/289 rf:Fr/289 OF:Fr
+ Doval              [mr] p:Av/74
+ Escarra            [c] c:Av/109 Cthr:Av PB:3
+ Fried              [sp] p:Vg/86
+*Fulmer             [mr] p:Av/137
+*Garcia Jr.         [1b] 1b:Vg/72
+*Gil                [mr] p:Fr/141
+ Goldschmidt        [1b] 1b:Av/0
+ Grichuk            [lf] lf:Av/86 rf:Av/86 OF:Av
+ Grisham            [cf] cf:Pr/113 OF:Av
+*Hanner             [mr] p:Av/95
+ Headrick           [mr] p:Vg/233
+ Hill,Ti            [mr] p:Vg/61
+*Jones,S            [cf] lf:Av/108 cf:Fr/108 rf:Av/108 OF:Fr
+ Judge              [rf] rf:Av/0 OF:Ex
+*Lombard Jr.        [ss] ss:Av/174
+ McMahon            [3b] 3b:Vg/103 ss:Pr/98
+*Ramos,H            [lf] lf:Pr/186 rf:Pr/186 OF:Vg
+ Rice               [dh] 1b:Pr/145
+ Rodon              [sp] p:Av/153
+*Rodriguez,El       [sp] p:Av/82
+ Rosario            [3b] 2b:Pr/168 3b:Pr/182 lf:Pr/94 rf:Pr/94 OF:Av
+*Sanchez,A          [c] c:Av/146 Cthr:Av PB:3
+ Schlittler         [sp] p:Av/134
+ Schmidt            [mr] p:Vg/100
+*Schreiber          [mr] p:Av/93
+*Schuemann          [lf] 2b:Av/99 ss:Av/108 lf:Fr/66 cf:Pr/66 rf:Fr/66 OF:Av
+ Stanton            [dh] 
+*Topa               [mr] p:Av/100
+ Volpe              [ss] 2b:Vg/136 3b:Av/100 ss:Av/76
+ Warren,W           [sp] p:Av/0
+ Weathers           [sp] p:Av/8
+ Wells,A            [c] c:Av/163 Cthr:Vg PB:2
+ Yarbrough          [mr] p:Vg/58
+
+## New York (N)
+ Alvarez,F          [c] c:Av/104 Cthr:Av PB:6
+*Arias              [1b] 1b:Vg/98 ss:Av/109
+ Baty               [3b] 1b:Vg/185 2b:Av/63 3b:Av/103 ss:Av/130 lf:Av/142 rf:Av/142 OF:Vg
+ Benge              [rf] lf:Av/165 cf:Fr/165 rf:Av/165 OF:Ex
+ Bichette           [3b] 3b:Fr/58 ss:Pr/130
+ Brazoban           [mr] p:Av/118
+*Brujan             [ss] ss:Av/94
+*Curry              [mr] p:Av/86
+*Devenski           [mr] p:Ex/96
+*Duarte             [mr] p:Av/80
+*Edwards Jr.        [mr] p:Av/100
+*Ewing              [cf] 2b:Av/100 lf:Av/125 cf:Av/125 rf:Av/125 OF:Av
+ Garcia,L           [mr] p:Av/96
+*Gerber             [mr] p:Av/100
+ Hagenman           [mr] p:Av/100
+*Herget,K           [mr] p:Av/99
+ Holmes,C           [sp] p:Av/65
+*Ibanez             [lf] 3b:Vg/115 lf:Fr/98 OF:Av
+*Kimbrel            [mr] p:Av/90
+*Lavender           [mr] p:Av/86
+ Lindor             [ss] ss:Av/123
+ Lovelady           [mr] p:Av/95
+ Manaea             [sp] p:Av/205
+*Mauricio           [ss] 2b:Av/96 3b:Av/97 ss:Fr/133
+*McDermott          [mr] p:Av/96
+ McLean             [sp] p:Ex/136
+*Melendez           [dh] lf:Av/70 rf:Av/70 OF:Ex
+ Minter             [mr] p:Av/85
+*Morabito           [lf] lf:Av/78 cf:Av/78 rf:Av/78 OF:Fr
+*Morel              [1b] 1b:Pr/93 3b:Pr/100 lf:Fr/98 OF:Av
+ Myers,T            [mr] p:Av/64
+ Nunez,D            [mr] p:Fr/100
+*Pache              [lf] lf:Vg/139 rf:Vg/139 OF:Av
+ Peralta,F          [sp] p:Av/106
+*Perez,C            [mr] p:Vg/80
+ Peterson,D         [sp] p:Av/215
+*Pham               [lf] lf:Av/93 OF:Av
+*Pintaro            [mr] p:Fr/80
+ Polanco            [dh] 1b:Av/96
+ Raley,B            [mr] p:Av/72
+ Robert Jr.         [cf] lf:Vg/11 cf:Av/11 OF:Av
+*Ross,D             [mr] p:Av/100
+*Scott,C            [sp] p:Fr/27
+*Seelinger          [mr] p:Av/100
+ Semien             [2b] 2b:Av/77
+ Senga              [cl] p:Av/59
+*Senger             [c] c:Ex/115 Cthr:Av PB:3
+*Short              [2b] 2b:Av/95 ss:Av/116
+*Slater             [rf] lf:Av/94 rf:Av/94 OF:Av
+ Soto,J             [lf] lf:Fr/134 OF:Fr
+*Stock              [sp] p:Av/80
+ Taylor,Ty          [lf] lf:Vg/185 cf:Av/185 rf:Vg/185 OF:Av
+*Thornton,Z         [sp] p:Vg/112
+*Tong               [sp] p:Fr/159
+ Torrens            [c] c:Av/38 1b:Pr/99 Cthr:Ex PB:2
+ Vientos            [1b] 1b:Pr/300 3b:Pr/98
+*Wagaman            [1b] 1b:Av/133 3b:Fr/99 lf:Av/143 rf:Av/143 OF:Av
+*Warren,A           [mr] p:Vg/139
+ Weaver             [mr] p:Vg/71
+*Weisenburger       [mr] p:Av/92
+ Williams,D         [cl] p:Fr/73
+*Yan                [mr] p:Av/86
+ Young,Jar          [1b] 1b:Av/152 lf:Fr/95 OF:Av
+*Zuniga             [mr] p:Av/99
+
+## Philadelphia
+ Alvarado,J         [mr] p:Fr/300
+*Arraez             [2b] 2b:Fr/109
+ Backhus            [mr] p:Av/124
+ Banks              [mr] p:Vg/76
+*Berroa             [cf] lf:Vg/96 cf:Av/96 rf:Vg/96 OF:Av
+ Bohm               [3b] 1b:Av/237 3b:Fr/89
+ Bowlan             [mr] p:Av/184
+ Crawford,J         [cf] cf:Fr/36 OF:Av
+*De La Cruz,B       [rf] lf:Fr/63 rf:Fr/63 OF:Fr
+ Duran,Jh           [cl] p:Fr/60
+ Garcia,Ad          [rf] cf:Fr/300 rf:Av/300 OF:Vg
+ Harper             [1b] 1b:Av/84 rf:Pr/129 OF:Av
+*Hill,D             [cf] lf:Vg/167 cf:Av/167 rf:Vg/167 OF:Vg
+*Hoffman,N          [mr] p:Av/100
+*Holman             [mr] p:Fr/100
+*Johnson,S          [mr] p:Av/89
+ Keller,Bra         [mr] p:Av/79
+*Keller,Bri         [mr] p:Av/100
+ Kemp               [lf] lf:Fr/87 OF:Av
+ Kerkering          [mr] p:Av/169
+*Kilian             [mr] p:Av/100
+ Lazar              [mr] p:Av/93
+ Luzardo            [sp] p:Av/0
+ Marchan            [c] c:Vg/55 Cthr:Vg PB:1
+ Marsh              [lf] lf:Av/72 cf:Fr/72 rf:Av/72 OF:Av
+ Mayza              [mr] p:Av/135
+*McFarlane          [mr] p:Vg/87
+ Moore,D            [cf] 1b:Vg/99 2b:Av/98 lf:Fr/97 cf:Pr/97 OF:Fr
+ Nola               [sp] p:Av/72
+ Painter            [sp] p:Av/16
+ Pop                [mr] p:Av/95
+*Raley,B            [mr] p:Av/92
+*Rangel             [mr] p:Fr/83
+ Realmuto           [c] c:Fr/86 Cthr:Vg PB:2
+*Reyes              [lf] 1b:Av/94 lf:Av/88 rf:Av/88 OF:Vg
+*Richards           [mr] p:Fr/100
+*Rincones Jr.       [rf] rf:Av/60 OF:Ex
+ Sanchez,C          [sp] p:Av/59
+ Schwarber          [dh] 1b:Av/131 lf:Pr/97 OF:Pr
+*Shugart            [mr] p:Av/64
+ Sosa,E             [lf] 2b:Ex/151 3b:Ex/85 ss:Vg/99 lf:Vg/64 OF:Av
+ Stott              [2b] 2b:Av/17 3b:Av/89
+*Stubbs             [c] c:Av/96 1b:Pr/99 3b:Pr/100 lf:Pr/98 OF:Av Cthr:Av PB:3
+*Trivino III        [mr] p:Av/100
+ Turner             [ss] ss:Fr/139
+*Urquidy            [mr] p:Av/100
+ Walker,T           [sp] p:Av/122
+ Wheeler            [sp] p:Av/0
+*Wilson,B           [mr] p:Fr/100
+
+## Pittsburgh
+ Ashcraft,B         [sp] p:Av/225
+*Bachar             [mr] p:Av/81
+ Barco              [mr] p:Av/88
+ Bart               [c] c:Av/99 Cthr:Fr PB:0
+*Bidois             [mr] p:Av/90
+*Brannigan          [3b] 3b:Av/99
+*Callihan           [rf] 1b:Av/91 2b:Fr/95 3b:Fr/121 lf:Fr/77 rf:Fr/77 OF:Av
+ Chandler           [sp] p:Av/278
+ Cook,B             [cf] 1b:Av/99 lf:Vg/57 cf:Vg/57 rf:Vg/57 OF:Av
+ Cruz,O             [cf] cf:Fr/164 OF:Vg
+*Curtis             [mr] p:Av/86
+ Davis,H            [c] c:Av/62 Cthr:Ex PB:3
+*Devenski           [mr] p:Ex/100
+*Dotel              [mr] p:Av/72
+*Doval              [mr] p:Av/211
+*Eisert             [mr] p:Vg/89
+*Flores Jr.         [c] c:Av/97 1b:Pr/82 Cthr:Fr PB:3
+*Garcia,Jh          [cf] lf:Av/77 cf:Fr/77 rf:Av/77 OF:Fr
+ Gonzales,N         [3b] 2b:Fr/144 3b:Fr/137 ss:Pr/108
+*Gonzalez,J         [ss] 1b:Vg/98 3b:Av/85 ss:Fr/143
+*Griffin,K          [ss] ss:Av/116
+ Horwitz            [1b] 1b:Av/90
+ Jones,Jar          [sp] p:Av/32
+ Keller,M           [sp] p:Av/23
+*Kelly,Antw         [mr] p:Av/88
+ Lawrence           [mr] p:Av/143
+ Lowe,B             [2b] 2b:Vg/137
+ Mangum             [cf] lf:Av/107 cf:Av/107 rf:Av/107 OF:Av
+*Marinaccio         [mr] p:Av/96
+ Mattson            [mr] p:Av/74
+ Mlodzinski         [mr] p:Av/18
+ Montgomery,M       [cl] p:Av/54
+*Murdock            [mr] p:Av/100
+ O'Hearn            [rf] 1b:Av/33 rf:Fr/218 OF:Av
+ Ozuna              [dh] 
+ Ramirez,Y          [mr] p:Av/209
+ Reynolds           [lf] lf:Fr/79 rf:Fr/79 OF:Fr
+*Rodriguez,En       [c] c:Av/147 1b:Pr/95 Cthr:Fr PB:0
+*Ross,S             [c] c:Av/98 Cthr:Av PB:4
+*Sanders            [mr] p:Av/94
+ Santana,D          [mr] p:Av/72
+*Simon              [rf] lf:Av/163 rf:Av/163 OF:Fr
+*Sisk               [mr] p:Vg/70
+ Skenes             [sp] p:Av/65
+ Soto,G             [mr] p:Av/55
+*Stratton           [mr] p:Av/98
+ Triolo             [ss] 1b:Ex/95 3b:Ex/82 ss:Av/127 rf:Fr/209 OF:Av
+ Urquidy            [mr] p:Av/100
+*Valdez,E           [rf] lf:Fr/161 rf:Fr/161 OF:Pr
+*Weaver             [mr] p:Vg/89
+*Wendzel            [1b] 1b:Vg/98
+*Yates              [mr] p:Av/100
+ Yorke              [3b] 1b:Av/131 3b:Av/85 lf:Av/92 rf:Av/92 OF:Av
+
+## Sacramento
+ Alvarado,E         [mr] p:Av/183
+ Barlow             [mr] p:Av/78
+*Barnett            [mr] p:Vg/67
+*Basso              [mr] p:Av/151
+*Blewett            [mr] p:Av/142
+*Bolte              [cf] lf:Vg/187 cf:Av/187 rf:Vg/187 OF:Fr
+*Bowden             [mr] p:Av/100
+ Butler             [rf] cf:Pr/133 rf:Av/133 OF:Av
+ Civale             [sp] p:Av/50
+ Clarke,D           [cf] cf:Vg/54 OF:Av
+ Cortes             [rf] lf:Fr/0 rf:Fr/0 OF:Fr
+*Estes              [sp] p:Av/100
+*Ferguson,T         [mr] p:Fr/100
+*Gelof              [3b] 2b:Av/110 3b:Vg/113 lf:Vg/58 cf:Av/58 rf:Vg/58 OF:Av
+ Ginn               [sp] p:Av/77
+*Harris,B           [3b] 3b:Av/98
+ Harris,H           [mr] p:Av/53
+*Hartlieb           [mr] p:Fr/81
+*Heim               [c] c:Vg/112 1b:Pr/91 Cthr:Av PB:3
+ Hernaiz            [ss] 2b:Av/90 3b:Av/80 ss:Fr/146
+ Ibanez             [2b] 1b:Ex/99 2b:Vg/95 3b:Vg/110
+*Johnson,S          [mr] p:Av/88
+*Juenger            [mr] p:Av/136
+*Jump               [sp] p:Av/162
+ Kelly,Mi           [mr] p:Fr/100
+*Kriske             [mr] p:Vg/100
+*Krook              [mr] p:Av/100
+*Kuhnel             [mr] p:Av/83
+*Kuroda-Grauer      [3b] 2b:Av/92 3b:Av/82 ss:Av/94
+ Kurtz              [1b] 1b:Av/74
+ Langeliers         [c] c:Vg/60 Cthr:Av PB:5
+ Leiter Jr.         [mr] p:Fr/78
+ Lopez,J            [sp] p:Vg/285
+ McNeil             [2b] 1b:Av/40 2b:Av/101 rf:Pr/99 OF:Pr
+ Medina             [mr] p:Av/51
+*Meneses            [1b] 1b:Pr/134 lf:Pr/98 OF:Av
+ Morales,L          [mr] p:Av/100
+*Morris,K           [mr] p:Av/88
+ Muncy,M            [3b] 3b:Fr/82 lf:Fr/96 OF:Fr
+*Ornelas            [2b] 2b:Fr/131 lf:Av/99 OF:Fr
+*Perkins,J          [mr] p:Av/204
+*Rashi              [mr] p:Av/100
+*Rock               [mr] p:Av/0
+*Rom                [mr] p:Vg/92
+ Rooker             [dh] lf:Pr/94 rf:Pr/94 OF:Fr
+*Roycroft           [mr] p:Fr/91
+*Serven             [c] c:Vg/86 Cthr:Fr PB:2
+ Severino           [sp] p:Vg/58
+ Soderstrom         [lf] lf:Av/45 OF:Av
+ Springs            [sp] p:Av/5
+*Stefanic           [2b] 2b:Pr/92 3b:Pr/139
+ Sterner            [mr] p:Vg/151
+*Suarez,J           [mr] p:Fr/71
+*Thomas,Col         [rf] lf:Av/175 rf:Av/175 OF:Pr
+*Tur                [mr] p:Av/92
+*Walton             [2b] 2b:Pr/79 3b:Pr/99 ss:Pr/103
+*White,T            [1b] 1b:Vg/53 3b:Fr/118
+*Williams,A         [ss] 2b:Vg/106 ss:Av/100
+ Wilson,J           [ss] ss:Av/0
+ Wynns              [c] c:Vg/80 Cthr:Fr PB:1
+
+## San Diego
+ Adam               [mr] p:Av/77
+ Andujar            [dh] 1b:Pr/99 3b:Pr/111
+ Bogaerts           [ss] ss:Av/75
+*Bowen              [lf] lf:Ex/43 cf:Vg/43 rf:Ex/43 OF:Ex
+ Brito,Jh           [mr] p:Av/100
+ Buehler            [sp] p:Av/49
+ Campusano          [c] c:Av/94 Cthr:Fr PB:1
+ Canning            [mr] p:Vg/82
+ Castellanos        [rf] 1b:Fr/97 lf:Fr/64 rf:Fr/64 OF:Fr
+ Cronenworth        [2b] 1b:Vg/122 2b:Fr/106 3b:Av/90 ss:Fr/96
+*Duran,R            [c] c:Vg/80 Cthr:Av PB:1
+ Estrada,J          [mr] p:Fr/79
+ Fermin,F           [c] c:Vg/138 Cthr:Ex PB:0
+ France,T           [1b] 1b:Vg/53 3b:Fr/99
+*Giolito            [sp] p:Fr/144
+*Harris,D           [lf] lf:Vg/62 cf:Av/62 rf:Vg/62 OF:Vg
+ Hart               [mr] p:Av/57
+*Hays               [dh] lf:Av/90 rf:Av/90 OF:Av
+*Hunt               [c] c:Ex/98 Cthr:Av PB:4
+*Jacob              [mr] p:Vg/97
+ Johnson,B          [rf] lf:Vg/77 cf:Av/77 rf:Vg/77 OF:Av
+ King,M             [sp] p:Av/42
+ Laureano           [lf] lf:Av/16 rf:Av/16 OF:Vg
+ Machado            [3b] 3b:Av/25
+ Marinaccio         [mr] p:Av/69
+ Marquez            [sp] p:Fr/65
+ Matsui             [mr] p:Av/121
+ Merrill            [cf] cf:Av/68 OF:Av
+ Miller,M           [cl] p:Av/183
+*Mize               [sp] p:Av/135
+ Morejon            [mr] p:Ex/87
+ Morgan,D           [mr] p:Vg/78
+ Musgrove           [mr] p:Vg/100
+ Peralta,W          [mr] p:Av/48
+ Pivetta            [sp] p:Av/77
+*Ray                [sp] p:Av/71
+*Rengifo            [lf] 2b:Fr/116 3b:Av/96 lf:Fr/157 OF:Av
+ Rodriguez,B        [mr] p:Av/179
+*Salas              [c] c:Fr/140 Cthr:Av PB:3
+*Sears,J            [sp] p:Av/78
+ Sheets             [1b] 1b:Av/34 lf:Fr/41 rf:Fr/41 OF:Fr
+*Solak              [dh] 
+ Song               [2b] 2b:Av/64 3b:Av/81 ss:Fr/94
+ Tatis Jr.          [rf] 2b:Av/137 rf:Vg/140 OF:Vg
+*Taylor,S           [lf] 2b:Av/98 lf:Av/104 rf:Av/104 OF:Vg
+ Vasquez            [sp] p:Av/86
+ Wagner             [dh] 2b:Fr/120 3b:Fr/98
+ Waldron            [mr] p:Av/78
+*Workman            [lf] 3b:Pr/100 lf:Av/99 OF:Fr
+
+## San Francisco
+*Abner              [mr] p:Av/100
+ Adames             [ss] ss:Fr/140
+ Arraez             [2b] 2b:Fr/81
+ Bader              [cf] cf:Vg/52 OF:Fr
+ Bailey             [c] c:Ex/132 Cthr:Vg PB:2
+*Bandura            [lf] lf:Av/87 rf:Av/87 OF:Av
+*Basabe             [2b] 2b:Pr/103 3b:Pr/125 ss:Pr/100
+*Beck,T             [mr] p:Av/87
+*Bericoto           [lf] 1b:Av/142 lf:Av/260 rf:Av/260 OF:Pr
+*Bivens             [mr] p:Vg/100
+ Borucki            [mr] p:Av/100
+*Brennan            [rf] lf:Fr/91 rf:Fr/91 OF:Av
+ Brubaker           [mr] p:Av/60
+ Butto              [mr] p:Vg/99
+*Cavanaugh          [c] c:Vg/159 Cthr:Fr PB:4
+ Chapman,M          [3b] 3b:Vg/99
+*Cox                [cf] 2b:Av/133 lf:Vg/47 cf:Av/47 OF:Fr
+*Davidson           [rf] rf:Av/91 OF:Av
+*Davitt             [mr] p:Av/100
+ Devers             [1b] 1b:Av/150
+*Doval              [mr] p:Av/100
+*Eldridge           [dh] 1b:Av/66
+ Encarnacion        [rf] 1b:Fr/135 lf:Vg/91 rf:Vg/91 OF:Av
+ Foley              [mr] p:Av/167
+*Furman             [2b] 2b:Av/86
+ Gage               [mr] p:Fr/259
+*Gilbert,D          [cf] lf:Av/75 cf:Av/75 rf:Av/75 OF:Vg
+*Haase              [c] c:Ex/160 lf:Pr/100 OF:Fr Cthr:Fr PB:4
+*Harris,B           [1b] 1b:Vg/121 3b:Av/94
+*Harris,T           [mr] p:Av/84
+ Hentges            [mr] p:Av/195
+*Hill,Tu            [lf] lf:Av/233 cf:Av/233 OF:Av
+ Houser             [sp] p:Vg/122
+*Kennedy            [3b] 2b:Av/100 3b:Av/107
+ Kilian             [mr] p:Av/70
+*Knizner            [c] c:Vg/64 Cthr:Fr PB:4
+ Koss               [ss] 2b:Av/94 3b:Vg/69 ss:Av/148
+*Kuhnel             [mr] p:Av/94
+ Lee,J              [rf] cf:Fr/107 rf:Fr/107 OF:Av
+*Leonard            [lf] lf:Av/95 OF:Av
+*Lonsway            [mr] p:Av/100
+ Mahle              [sp] p:Av/102
+*Marte,Y2           [sp] p:Av/147
+*Mayer              [dh] 2b:Av/98 3b:Av/97
+*McCray             [lf] lf:Av/57 cf:Fr/57 rf:Av/57 OF:Av
+*McDonald           [sp] p:Vg/155
+ Miller,E           [mr] p:Av/163
+*Molina             [sp] p:Av/81
+ Oliva              [cf] lf:Av/96 cf:Av/96 OF:Av
+ Peguero            [mr] p:Fr/92
+*Perdomo,C          [sp] p:Av/84
+*Porter             [c] c:Fr/100 Cthr:Av PB:4
+ Ramos,H            [lf] lf:Pr/0 rf:Pr/0 OF:Vg
+*Ramos,W            [mr] p:Av/100
+ Ray                [sp] p:Av/206
+*Rodriguez,Je       [c] c:Fr/147 2b:Pr/99 lf:Pr/94 rf:Pr/94 OF:Av Cthr:Pr PB:4
+ Roupp              [sp] p:Av/67
+*Roxby              [mr] p:Av/96
+ Sanmartin          [mr] p:Vg/155
+*Santos,G           [mr] p:Fr/97
+ Schmitt            [lf] 1b:Vg/140 2b:Av/119 3b:Av/87 ss:Fr/93 lf:Fr/54 OF:Pr
+*Seymour,C          [mr] p:Av/138
+*Smith,Dy           [mr] p:Av/74
+ Susac              [c] c:Ex/85 Cthr:Av PB:1
+*Tidwell            [sp] p:Av/154
+ Walker,R           [mr] p:Vg/78
+ Webb,L             [sp] p:Av/63
+*Whisenhunt         [sp] p:Vg/77
+*Whitcomb           [3b] 1b:Vg/98 2b:Av/118 3b:Av/89
+*Wilkinson          [sp] p:Av/82
+ Winn,K             [mr] p:Vg/71
+
+## Seattle
+*Anderson,K         [sp] p:Av/76
+ Arozarena          [lf] lf:Av/62 cf:Fr/62 OF:Ex
+*Arroyo,M           [2b] 2b:Av/127 lf:Av/96 OF:Av
+ Bazardo            [mr] p:Av/143
+ Bliss              [2b] 2b:Av/96
+ Brash              [mr] p:Fr/89
+ Canzone            [dh] rf:Av/273 OF:Av
+ Castillo           [sp] p:Av/98
+ Crawford,JP        [ss] 3b:Av/145 ss:Fr/73
+ Criswell,C         [mr] p:Av/73
+*Davila             [mr] p:Av/141
+*Diaz,J             [mr] p:Av/100
+*Dominguez,S        [mr] p:Av/84
+ Donovan            [3b] 2b:Av/99 3b:Av/147
+*Emerson            [ss] 3b:Av/93 ss:Av/153
+*Fairchild          [cf] cf:Av/100 OF:Av
+ Ferrer             [mr] p:Av/225
+ Garver             [c] c:Av/115 Cthr:Pr PB:4
+ Gilbert,L          [sp] p:Fr/75
+*Gonzalez,D         [mr] p:Av/100
+ Hancock            [sp] p:Vg/68
+*Hoppe              [mr] p:Av/81
+*Joe                [rf] 1b:Av/132 lf:Fr/292 rf:Fr/292 OF:Av
+*Kennedy            [3b] 2b:Av/100 3b:Av/95
+ Kirby              [sp] p:Av/89
+ Legumina           [mr] p:Av/92
+ Mastrobuoni        [3b] 1b:Av/96 2b:Av/98 3b:Av/94 lf:Vg/96 rf:Vg/96 OF:Av
+ Miller,Br          [sp] p:Av/21
+*Milner             [mr] p:Av/96
+*Montes             [rf] lf:Av/85 rf:Av/85 OF:Vg
+ Munoz,A            [cl] p:Fr/62
+ Naylor,J           [1b] 1b:Av/99
+*Pereda             [c] c:Av/50 Cthr:Av PB:2
+ Raleigh            [c] c:Av/89 Cthr:Fr PB:2
+ Raley,L            [rf] lf:Fr/70 cf:Pr/70 rf:Fr/70 OF:Av
+ Refsnyder          [dh] lf:Av/80 rf:Av/80 OF:Av
+ Rivas              [3b] 3b:Av/68 ss:Fr/92
+ Robles             [rf] lf:Av/170 cf:Fr/170 rf:Av/170 OF:Vg
+*Rodden             [3b] 2b:Av/98 3b:Vg/131 ss:Av/134
+ Rodriguez,Ju       [cf] cf:Fr/73 OF:Ex
+*Rucker             [mr] p:Av/128
+*Simpson,Jo         [mr] p:Fr/95
+ Speier             [mr] p:Av/69
+*Suarez,J           [mr] p:Fr/100
+*Taylor,Tr          [mr] p:Av/100
+ Vargas,C           [mr] p:Vg/87
+*Ward,T             [rf] rf:Av/158 OF:Fr
+ Wilcox             [mr] p:Av/82
+*Wilson,We          [3b] 1b:Fr/96 3b:Pr/68 lf:Pr/93 rf:Pr/93 OF:Av
+*Wilson,Wi          [3b] 3b:Av/97
+*Wisdom             [3b] 1b:Fr/93 3b:Pr/104
+ Woo                [sp] p:Av/150
+ Young,C            [2b] 2b:Vg/66 ss:Av/135
+
+## St. Louis
+*Baez,Jo            [lf] lf:Av/146 rf:Av/146 OF:Av
+*Bernal             [c] c:Fr/300 1b:Pr/94 Cthr:Fr PB:4
+*Blewett            [mr] p:Av/100
+ Bruihl             [mr] p:Fr/108
+ Burleson           [1b] 1b:Av/103
+ Church             [cf] lf:Av/125 cf:Av/125 rf:Av/125 OF:Vg
+*Crooks             [c] c:Pr/67 Cthr:Vg PB:5
+ Dobbins            [sp] p:Av/181
+*Ferguson,C         [mr] p:Fr/94
+ Fermin,Jose        [3b] 1b:Av/99 2b:Av/103 3b:Av/104 ss:Fr/95 lf:Av/34 cf:Fr/34 rf:Av/34 OF:Fr
+*Fernandez,R        [mr] p:Vg/300
+*Gastelum           [mr] p:Vg/76
+ Gorman             [3b] 1b:Fr/99 3b:Fr/85
+*Graceffo           [mr] p:Av/46
+ Herrera,I          [dh] c:Av/98 Cthr:Fr PB:1
+*Hjerpe             [mr] p:Av/100
+*Jordan             [3b] 1b:Av/88 3b:Av/106
+ Leahy              [sp] p:Av/7
+ Liberatore         [sp] p:Av/0
+*Mathews            [sp] p:Av/67
+*Mautz              [mr] p:Av/90
+ May                [sp] p:Av/27
+ McGreevy           [sp] p:Ex/48
+ Nootbaar           [lf] lf:Av/89 cf:Av/89 rf:Av/89 OF:Fr
+ O'Brien            [cl] p:Vg/141
+ Pages,P            [c] c:Av/134 1b:Pr/99 Cthr:Vg PB:2
+ Pallante           [sp] p:Av/0
+*Pereira            [cf] lf:Av/89 cf:Fr/89 OF:Av
+ Pozo               [dh] c:Av/98 Cthr:Fr PB:3
+*Prieto             [3b] 2b:Fr/97 3b:Av/89 ss:Fr/98
+ Pushard            [mr] p:Av/95
+*Rajcic             [mr] p:Av/100
+*Rincon             [mr] p:Av/98
+ Romero             [mr] p:Av/71
+ Roycroft           [mr] p:Fr/96
+ Saggese            [ss] 2b:Av/83 3b:Av/89 ss:Fr/66 lf:Av/80 OF:Vg
+ Scott II           [cf] lf:Vg/124 cf:Vg/124 rf:Vg/124 OF:Pr
+*Shuster            [mr] p:Av/100
+ Soriano,G          [mr] p:Av/56
+ Stanek             [mr] p:Av/58
+*Strzelecki         [mr] p:Vg/91
+ Svanson            [mr] p:Fr/71
+*Torres,B           [lf] 2b:Av/104 3b:Av/98 lf:Av/157 OF:Fr
+ Urias,R            [3b] 1b:Av/129 2b:Av/94 3b:Av/127 ss:Fr/99
+*Velazquez,N        [lf] lf:Pr/166 rf:Pr/166 OF:Pr
+ Walker,Jor         [rf] rf:Fr/159 OF:Av
+ Wetherholt         [2b] 2b:Av/26 ss:Fr/81
+ Winn,M             [ss] ss:Vg/66
+*Winquest           [mr] p:Av/150
+*Zimmermann         [mr] p:Av/97
+
+## Tampa Bay
+ Aranda             [1b] 1b:Av/104
+ Baker,B            [cl] p:Av/132
+*Bigge              [mr] p:Fr/171
+*Booser             [mr] p:Av/300
+ Boyle              [sp] p:Fr/87
+*Brooks             [mr] p:Av/100
+ Caminero           [3b] 3b:Av/134
+ Cleavinger         [mr] p:Av/72
+*Cook,A             [mr] p:Av/100
+ Deluca             [rf] lf:Ex/40 cf:Ex/40 rf:Ex/40 OF:Pr
+ Diaz,Yan           [dh] 
+*Dunn,O             [ss] 3b:Av/99 ss:Fr/115
+ Englert            [mr] p:Vg/74
+ Feduccia           [c] c:Av/158 Cthr:Pr PB:4
+ Fortes             [c] c:Av/165 Cthr:Fr PB:1
+ Fraley             [rf] rf:Av/129 OF:Fr
+ Gomez              [mr] p:Av/100
+*Grove              [mr] p:Av/95
+*Heasley            [mr] p:Fr/97
+*Hicks,L            [c] c:Av/48 1b:Pr/96 Cthr:Pr PB:3
+*Hopkins            [mr] p:Av/100
+ Jax                [sp] p:Fr/300
+*Johnson,T          [mr] p:Av/95
+ Kelly,K            [mr] p:Av/51
+*Kimbrel            [mr] p:Av/100
+*Legumina           [mr] p:Av/60
+*Madrigal           [2b] 2b:Vg/96 ss:Av/98
+*Martin,T           [mr] p:Av/92
+ Martinez,N         [sp] p:Av/0
+*Mateo              [ss] 2b:Av/194 3b:Fr/99 ss:Fr/124
+ Matz               [mr] p:Av/46
+ McClanahan         [sp] p:Vg/300
+*Mesa Jr.           [rf] lf:Vg/174 cf:Vg/174 rf:Vg/174 OF:Av
+ Mullins            [cf] cf:Av/57 OF:Fr
+ Palacios           [2b] 2b:Av/123 3b:Av/98 lf:Fr/100 rf:Fr/100 OF:Fr
+*Peralta,F          [sp] p:Av/63
+*Piper              [c] c:Fr/93 Cthr:Av PB:5
+ Rasmussen          [sp] p:Av/0
+ Rodriguez,M        [mr] p:Av/100
+*Roycroft           [mr] p:Fr/87
+*Scholtens          [mr] p:Vg/68
+ Seymour,I          [mr] p:Av/184
+ Simpson,C          [lf] lf:Av/86 cf:Av/86 OF:Fr
+*Slater             [rf] lf:Av/90 rf:Av/90 OF:Av
+*Solesky            [mr] p:Av/100
+ Sulser             [mr] p:Vg/62
+ Vilade             [rf] 1b:Fr/106 2b:Pr/161 3b:Pr/99 lf:Av/31 rf:Av/31 OF:Av
+ Walls              [ss] ss:Vg/72
+*Wantz              [mr] p:Av/100
+*Wells,T            [mr] p:Av/88
+ Williams,C         [ss] 2b:Av/95 ss:Av/106
+ Williamson,Be      [2b] 2b:Vg/41 3b:Vg/98 ss:Av/110
+*Woodford           [mr] p:Av/100
+
+## Texas
+*Ahlstrom           [mr] p:Fr/75
+ Alexander,T        [mr] p:Av/170
+ Baumler            [mr] p:Av/96
+ Beeks              [mr] p:Vg/100
+ Bradford           [sp] p:Av/214
+*Bride              [3b] 3b:Av/97
+ Burger             [1b] 1b:Av/75
+ Carter             [cf] cf:Vg/56 OF:Av
+*Cauley             [cf] 2b:Av/119 ss:Av/100 lf:Av/85 cf:Av/85 rf:Av/85 OF:Fr
+*Collyer            [mr] p:Av/83
+*Corniell           [mr] p:Vg/97
+*Curvelo            [mr] p:Ex/127
+ deGrom             [sp] p:Vg/0
+*Diaz,El            [c] c:Ex/138 Cthr:Ex PB:2
+ Duran,E            [ss] 1b:Vg/96 2b:Vg/113 3b:Vg/77 ss:Vg/37 lf:Av/47 cf:Av/47 rf:Av/47 OF:Ex
+ Eovaldi            [sp] p:Av/3
+*Foscue             [2b] 1b:Av/96 2b:Av/92
+ Freeman,C          [3b] 2b:Av/89 3b:Av/99 lf:Fr/97 OF:Av
+ Garcia,Ro          [mr] p:Fr/88
+*Gonzales,M         [cl] p:Vg/96
+ Gore               [sp] p:Av/0
+*Gray,P             [mr] p:Fr/63
+ Haggerty           [lf] lf:Av/79 cf:Fr/79 OF:Av
+*Helman             [cf] ss:Av/131 lf:Av/88 cf:Av/88 rf:Av/88 OF:Fr
+ Higashioka         [c] c:Av/210 Cthr:Av PB:1
+ Jansen,D           [c] c:Av/134 Cthr:Av PB:1
+ Jung,Jo            [3b] 3b:Av/60
+ Junis              [mr] p:Av/64
+*Kelenic            [lf] lf:Av/91 rf:Av/91 OF:Vg
+*Kingham            [mr] p:Av/100
+ Langford           [lf] lf:Vg/38 cf:Av/38 OF:Vg
+ Latz               [cl] p:Av/52
+ Leiter             [sp] p:Av/47
+*Lopez,N            [2b] 2b:Av/108 ss:Av/67 lf:Pr/99 OF:Fr
+*Macko              [mr] p:Av/100
+ Martin,Ch          [mr] p:Av/91
+ McCutchen          [dh] lf:Fr/87 rf:Fr/87 OF:Fr
+ Montgomery,J       [mr] p:Av/83
+ Nimmo              [rf] rf:Av/102 OF:Fr
+*O'Hoppe            [dh] c:Fr/100 Cthr:Av PB:3
+*Osuna              [lf] lf:Pr/81 cf:Pr/81 rf:Pr/81 OF:Fr
+*Paddack            [mr] p:Av/97
+ Pederson           [dh] 1b:Pr/122 rf:Pr/98 OF:Fr
+*Peoples            [mr] p:Av/89
+*Quantrill          [mr] p:Av/27
+ Rocker             [sp] p:Av/1
+*Ross,J             [mr] p:Fr/95
+*Santos,W           [mr] p:Av/100
+ Seager             [ss] ss:Av/54
+*Silseth            [mr] p:Av/86
+ Smith,J            [2b] 1b:Av/98 2b:Fr/116 3b:Av/92 lf:Fr/96 OF:Av
+*Teodo              [mr] p:Av/100
+*Williams,T         [mr] p:Av/168
+ Winn,C             [mr] p:Av/68
+*Wynns              [c] c:Vg/168 Cthr:Fr PB:1
+
+## Toronto
+*Andrews            [mr] p:Av/98
+*Arrighetti         [mr] p:Fr/183
+ Barger             [rf] rf:Fr/89 OF:Ex
+*Bateman            [cf] lf:Vg/30 cf:Av/30 rf:Vg/30 OF:Vg
+ Bieber             [sp] p:Av/63
+*Cameron,D          [lf] lf:Pr/90 OF:Av
+ Cease              [sp] p:Av/234
+*Cellucci           [mr] p:Av/100
+*Clase              [lf] lf:Vg/89 OF:Vg
+ Clement            [2b] 2b:Av/139 3b:Av/98 ss:Av/101 lf:Av/100 OF:Fr
+*Corbin             [sp] p:Av/47
+*Dallas             [mr] p:Av/90
+*Estrada,L          [mr] p:Av/91
+ Fisher             [mr] p:Av/234
+*Fleming            [mr] p:Vg/117
+ Fluharty           [mr] p:Fr/58
+ Gausman            [sp] p:Av/173
+ Gimenez            [ss] ss:Ex/54
+ Guerrero Jr.       [1b] 1b:Vg/135
+ Heineman           [c] c:Vg/128 Cthr:Fr PB:3
+ Hoffman,J          [mr] p:Av/137
+*Jimenez,E          [dh] 
+*Juenger            [mr] p:Av/100
+*Keys               [1b] 1b:Av/163 3b:Fr/100 lf:Av/100 OF:Fr
+ Kirk               [c] c:Vg/81 Cthr:Fr PB:1
+*Klein,J            [mr] p:Av/100
+ Lauer              [sp] p:Av/76
+*Lee,C              [mr] p:Fr/94
+ Little,B           [mr] p:Av/81
+*Lorenzen           [mr] p:Av/92
+ Lukes              [rf] lf:Av/44 cf:Av/44 rf:Av/44 OF:Ex
+*Macko              [mr] p:Av/85
+*Mantiply           [mr] p:Av/82
+*Martin Jr.         [lf] lf:Av/100 OF:Fr
+*McAdoo             [2b] 1b:Av/85 2b:Fr/83 3b:Av/91 lf:Av/96 OF:Av
+ Miles              [mr] p:Av/36
+ Nance              [mr] p:Av/221
+ Okamoto            [3b] 1b:Av/113 3b:Av/167
+*Pinango            [lf] lf:Av/114 rf:Av/114 OF:Av
+ Ponce              [sp] p:Av/129
+*Rodriguez,Jos      [mr] p:Av/97
+*Rodriguez,Y        [mr] p:Vg/215
+ Rogers,Ty          [mr] p:Av/53
+ Sanchez,J          [lf] lf:Fr/225 rf:Fr/225 OF:Ex
+ Scherzer           [sp] p:Av/166
+ Schneider          [lf] 2b:Fr/131 lf:Av/44 OF:Pr
+*Seabold            [mr] p:Vg/98
+*Sewald             [mr] p:Vg/90
+*Smith,J            [2b] 2b:Fr/86 3b:Av/87 lf:Fr/88 rf:Fr/88 OF:Av
+*Soriano,J          [sp] p:Vg/64
+*Sosa,L             [2b] 1b:Av/85 2b:Fr/81
+ Springer           [dh] lf:Pr/97 OF:Fr
+ Straw              [cf] lf:Vg/0 cf:Av/0 rf:Vg/0 OF:Av
+*Taillon            [sp] p:Av/100
+*Tiedemann          [mr] p:Av/100
+*Urias,L            [2b] 2b:Fr/109
+*Valenzuela         [c] c:Ex/191 1b:Av/142 Cthr:Vg PB:1
+*Van Eyk            [mr] p:Av/92
+ Varland,L          [cl] p:Vg/300
+ Varsho             [cf] cf:Vg/87 OF:Av
+*Voth               [mr] p:Av/96
+*Waldron            [mr] p:Av/100
+*Woods Richardso    [mr] p:Av/88
+ Yesavage           [sp] p:Av/126
+
+## Washington
+ Abrams             [ss] 2b:Fr/79 ss:Fr/146
+*Alvarez,A          [sp] p:Fr/111
+ Beeter             [mr] p:Av/224
+*Bird               [mr] p:Av/94
+ Cavalli            [sp] p:Av/172
+ Chaparro           [1b] 1b:Av/115 3b:Fr/124
+*Cornelio           [mr] p:Vg/119
+*Cosgrove           [mr] p:Av/89
+*Crews              [rf] lf:Av/40 cf:Av/40 rf:Av/40 OF:Av
+*Cruz,Y             [mr] p:Av/93
+*Dion               [mr] p:Av/80
+*Early              [sp] p:Vg/100
+*Fernandez,Ju       [mr] p:Av/100
+*Ford               [c] c:Vg/49 Cthr:Av PB:2
+ Garcia Jr.         [1b] 1b:Vg/106
+ Granillo           [mr] p:Fr/94
+ Gray,J             [cl] p:Av/97
+ Griffin,F          [sp] p:Av/14
+ Henry              [mr] p:Fr/100
+ Herz               [sp] p:Av/95
+ House              [3b] 1b:Av/99 3b:Av/167
+ Irvin,J            [sp] p:Vg/29
+*Kent,J             [sp] p:Av/123
+*Kent,Z             [mr] p:Av/133
+*Kranick            [mr] p:Av/88
+*Krook              [mr] p:Av/97
+*Lawrence           [mr] p:Av/96
+ Lile               [lf] lf:Av/72 rf:Av/72 OF:Av
+ Littell            [sp] p:Av/129
+ Lord               [mr] p:Av/105
+*Lovelady           [mr] p:Av/153
+*Mead               [3b] 1b:Av/192 2b:Pr/96 3b:Fr/96
+ Mikolas            [mr] p:Av/102
+ Millas             [c] c:Av/58 Cthr:Av PB:6
+*Morales,Y          [1b] 1b:Av/83
+ Nunez,N            [2b] 2b:Ex/129 ss:Vg/168
+*Ortiz,A            [1b] 1b:Av/61
+*Palmquist          [mr] p:Ex/89
+*Parker             [mr] p:Av/74
+*Perales            [mr] p:Av/100
+ Perez,C            [mr] p:Vg/89
+*Pinckney           [lf] lf:Av/169 cf:Av/169 rf:Av/169 OF:Vg
+ Poulin             [mr] p:Av/76
+*Ribalta            [mr] p:Av/133
+ Ruiz,K             [c] c:Av/85 Cthr:Av PB:2
+*Rutledge           [mr] p:Av/99
+ Schultz,P          [mr] p:Av/78
+*Simpson,Ja         [mr] p:Av/100
+*Sinclair           [mr] p:Av/93
+ Tena               [dh] 2b:Pr/82 3b:Pr/98 lf:Fr/91 rf:Fr/91 OF:Fr
+*Tolman             [cl] p:Av/90
+ Varland,G          [mr] p:Fr/164
+ Vivas              [2b] 2b:Av/57 3b:Av/175
+ Waldichuk          [mr] p:Av/94
+*Waldron            [mr] p:Av/96
+ Wiemer             [rf] cf:Av/66 rf:Vg/66 OF:Fr
+ Williams,T         [mr] p:Av/89
+ Wood               [rf] lf:Fr/161 rf:Fr/161 OF:Fr
+*Yean               [mr] p:Av/93
+ Young,Jac          [cf] cf:Vg/55 OF:Av
