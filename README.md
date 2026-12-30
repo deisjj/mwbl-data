@@ -11,7 +11,7 @@ so the data lives here and each skill downloads what it needs at the start of a 
   contracts.csv      MWBL roster + contracts, from the league player list
   roster-stats.csv   MLB stats carried on the player list (PA, OPS splits, IP, OPS-against splits)
   war.csv            FanGraphs WAR export (to add): ID, off_war, war, def
-  defense.txt        DMB fielding ratings from the season disk (to add when the disk ships)
+  defense.txt        DMB fielding ratings from the season disk
 score.py             surplus value calculator (python3 score.py trade.json)
 dmb/                 DMB defense study: defense_study.json (used by score.py) + README.md (all tables, methodology)
   dmbproj.py         next-disk DMB rating projector (mwbl-dmb-projections skill)
