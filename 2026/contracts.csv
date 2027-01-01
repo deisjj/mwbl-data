@@ -1,10 +1,8 @@
 ID,Team,First,LAST,Name,playID,DOB,Type,YR,AMT,BatElig,PitchElig
 26548,Aurora,Luisangel,Acuna,Luisangel Acuna,26548,,ML2,0,0.2,3 Games,
 27962,Aurora,Adael,Amador,Adael Amador,27962,,ML0,0,0.0,,
-20666,Aurora,Felix,Bautista,Felix Bautista,20666,,OPT,0,0.0,,
 26259,Aurora,Hunter,Bigge,Hunter Bigge,26259,,ML0,0,0.0,,
 24586,Aurora,Kyle,Bradish,Kyle Bradish,24586,,ML3,0,0.2,,3 Starts
-25756,Aurora,Matt,Brash,Matt Brash,25756,,OPT,0,0.0,,
 23335,Aurora,Joey,Cantillo,Joey Cantillo,23335,,ML2,0,0.2,,3 Starts
 33253,Aurora,Cole,Carrigg,Cole Carrigg,33253,,ML1,0,0.2,9 Games,
 17338,Aurora,Willi,Castro,Willi Castro,17338,,LT,2,0.7,Full Time,
@@ -21,14 +19,11 @@ sa3069100,Aurora,Ethan,Holliday,Ethan Holliday,sa3069100,,ML0,0,0.0,,
 17606,Aurora,Cristian,Javier,Cristian Javier,17606,,LT,4,3.6,,1 Start
 31595,Aurora,Brooks,Lee,Brooks Lee,31595,,ML3,0,0.2,Full Time,
 12916,Aurora,Francisco,Lindor,Francisco Lindor,12916,,LT,1,9.0,Full Time,
-26378,Aurora,Nick,Lodolo,Nick Lodolo,26378,,OPT,0,0.0,,3 Starts
 21622,Aurora,Jake,McCarthy,Jake McCarthy,21622,,LT,2,1.0,Full Time,
 27474,Aurora,Max,Meyer,Max Meyer,27474,,ML3,0,0.2,,3 Starts
 31757,Aurora,Mason,Miller,Mason Miller,31757,,ML3,0,0.2,,Bullpen
 18373,Aurora,Ryan,Mountcastle,Ryan Mountcastle,18373,,LT,1,2.8,,
-26253,Aurora,Ryne,Nelson,Ryne Nelson,26253,,OPT,0,0.0,,2 Starts
 15711,Aurora,Tyler,O'Neill,Tyler O'Neill,15711,,LT,2,1.2,6 Games,
-27646,Aurora,Luis L.,Ortiz,Luis L. Ortiz,27646,,OPT,0,0.0,,
 21951,Aurora,Joel,Peguero,Joel Peguero,21951,,ML0,0,0.0,,
 28148,Aurora,Luis,Perales,Luis Perales,28148,,ML0,0,0.0,,
 22799,Aurora,Geraldo,Perdomo,Geraldo Perdomo,22799,,O2,0,5.0,Full Time,
@@ -53,7 +48,7 @@ sa3025381,Boston,Blake,Burke,Blake Burke,sa3025381,,ML0,0,0.0,,
 26319,Boston,Michael,Busch,Michael Busch,26319,,ML3,0,0.2,Full Time,
 sa3028360,Boston,Cam,Cannarella,Cam Cannarella,sa3028360,,ML0,0,0.0,,
 sa3028930,Boston,Jurrangelo,Cijntje,Jurrangelo Cijntje,sa3028930,,ML0,0,0.0,,
-27463,Boston,Garrett,Crochet,Garrett Crochet,27463,,OPT,0,0.0,,
+27463,Boston,Garrett,Crochet,Garrett Crochet,27463,,O1,0,3.0,,
 sa3022880,Boston,Luis,De La Torre,Luis De La Torre,sa3022880,,ML0,0,0.0,,
 13774,Boston,Zach,Eflin,Zach Eflin,13774,,LT,1,0.5,,
 sa3020891,Boston,Jackson,Ferris,Jackson Ferris,sa3020891,,ML0,0,0.0,,
@@ -92,10 +87,9 @@ sa3023450,Boston,Charlee,Soto,Charlee Soto,sa3023450,,ML0,0,0.0,,
 sa3069150,Boston,Tate,Southisene,Tate Southisene,sa3069150,,ML0,0,0.0,,
 31505,Boston,Sal,Stewart,Sal Stewart,31505,,ML1,0,0.2,Full Time,
 33927,Boston,Grant,Taylor,Grant Taylor,33927,,ML2,0,0.2,,Bullpen
-20178,Boston,Miguel,Vargas,Miguel Vargas,20178,,OPT,0,0.0,Full Time,
+20178,Boston,Miguel,Vargas,Miguel Vargas,20178,,O1,0,3.0,Full Time,
 sa3020134,Boston,Jett,Williams,Jett Williams,sa3020134,,ML0,0,0.0,,
 sa3045488,Boston,Malachi,Witherspoon,Malachi Witherspoon,sa3045488,,ML0,0,0.0,,
-19896,Boston,Connor,Wong,Connor Wong,19896,,OPT,0,0.0,3 Games,
 16609,California,Bryan,Abreu,Bryan Abreu,16609,,LT,1,1.8,,Bullpen
 19290,California,Randy,Arozarena,Randy Arozarena,19290,,LT,2,4.1,Full Time,
 24598,California,Addison,Barger,Addison Barger,24598,,ML2,0,0.2,,
@@ -112,14 +106,13 @@ sa3067329,California,Luke,Dickerson,Luke Dickerson,sa3067329,,ML0,0,0.0,,
 28552,California,Yanquiel,Fernandez,Yanquiel Fernandez,28552,,ML0,0,0.0,,
 24017,California,Jose A.,Ferrer,Jose A. Ferrer,24017,,LT,2,0.8,,Bullpen
 15009,California,Kyle,Finnegan,Kyle Finnegan,15009,,LT,1,1.2,,Bullpen
-22715,California,Maikel,Garcia,Maikel Garcia,22715,,OPT,0,0.0,6 Games,
+22715,California,Maikel,Garcia,Maikel Garcia,22715,,O1,0,3.0,6 Games,
 26224,California,Darell,Hernaiz,Darell Hernaiz,26224,,ML2,0,0.2,3 Games,
 23782,California,Leo,Jimenez,Leo Jimenez,23782,,ML2,0,0.2,3 Games,
 19955,California,Gavin,Lux,Gavin Lux,19955,,LT,2,3.3,,
 20369,California,Matt,Manning,Matt Manning,20369,,LT,3,1.0,,
 23698,California,Ronny,Mauricio,Ronny Mauricio,23698,,ML1,0,0.2,,
 22197,California,MJ,Melendez,MJ Melendez,22197,,LT,1,0.2,,
-21865,California,Bo,Naylor,Bo Naylor,21865,,OPT,0,0.0,,
 30055,California,Cade,Povich,Cade Povich,30055,,ML2,0,0.2,,
 25977,California,Quinn,Priester,Quinn Priester,25977,,ML2,0,0.2,,
 13164,California,Eduardo,Rodriguez,Eduardo Rodriguez,13164,,LT,1,0.2,,3 Starts
@@ -131,10 +124,9 @@ sa3067045,California,Andrew,Salas,Andrew Salas,sa3067045,,ML0,0,0.0,,
 29839,California,Emmet,Sheehan,Emmet Sheehan,29839,,ML3,0,0.2,,3 Starts
 33677,California,Paul,Skenes,Paul Skenes,33677,,ML3,0,0.2,,3 Starts
 27467,California,Tyler,Soderstrom,Tyler Soderstrom,27467,,ML3,0,0.2,Full Time,
-23792,California,Alek,Thomas,Alek Thomas,23792,,OPT,0,0.0,,
 27465,California,Spencer,Torkelson,Spencer Torkelson,27465,,O2,0,5.0,Full Time,
 14765,California,Julio,Urias,Julio Urias,14765,,LT,2,1.8,,
-25764,California,Bobby,Witt Jr.,Bobby Witt Jr.,25764,,O2,0,5.0,Full Time,
+25764,Havana,Bobby,Witt Jr.,Bobby Witt Jr.,25764,,O2,0,5.0,Full Time,
 17780,Capital,Jose,Alvarado,Jose Alvarado,17780,,LT,1,0.3,,Bullpen
 23550,Capital,Aaron,Ashby,Aaron Ashby,23550,,ML3,0,0.2,,Bullpen
 sa3067684,Capital,Yorger,Bautista,Yorger Bautista,sa3067684,,ML0,0,0.0,,
@@ -148,7 +140,7 @@ sa3021087,Capital,Welbyn,Francisca,Welbyn Francisca,sa3021087,,ML0,0,0.0,,
 19611,Capital,Vladimir,Guerrero Jr.,Vladimir Guerrero Jr.,19611,,LT,3,13.0,Full Time,
 22207,Capital,DL,Hall,DL Hall,22207,,ML1,0,0.2,,Bullpen
 18138,Capital,Ryan,Helsley,Ryan Helsley,18138,,LT,2,0.7,,
-26289,Capital,Gunnar,Henderson,Gunnar Henderson,26289,,OPT,0,0.0,Full Time,
+26289,Capital,Gunnar,Henderson,Gunnar Henderson,26289,,O1,0,3.0,Full Time,
 20599,Capital,Ivan,Herrera,Ivan Herrera,20599,,ML3,0,0.2,Full Time,
 22239,Capital,Jeremiah,Jackson,Jeremiah Jackson,22239,,LT,1,0.3,6 Games,
 27653,Capital,Christian,Koss,Christian Koss,27653,,LT,1,0.2,3 Games,
@@ -159,9 +151,9 @@ sa3021087,Capital,Welbyn,Francisca,Welbyn Francisca,sa3021087,,ML0,0,0.0,,
 sa3037300,Capital,Cole,Mathis,Cole Mathis,sa3037300,,ML0,0,0.0,,
 sa3069273,Capital,Briggs,McKenzie,Briggs McKenzie,sa3069273,,ML0,0,0.0,,
 31761,Capital,Owen,Murphy,Owen Murphy,31761,,ML0,0,0.0,,
-31347,Capital,Zach,Neto,Zach Neto,31347,,OPT,0,0.0,Full Time,
+31347,Capital,Zach,Neto,Zach Neto,31347,,O1,0,3.0,Full Time,
 25782,Capital,Pedro,Pages,Pedro Pages,25782,,LT,1,0.5,3 Games,
-27782,Capital,Brandon,Pfaadt,Brandon Pfaadt,27782,,OPT,0,0.0,,2 Starts
+27782,Capital,Brandon,Pfaadt,Brandon Pfaadt,27782,,O1,0,3.0,,2 Starts
 28022,Capital,Edgar,Quero,Edgar Quero,28022,,ML2,0,0.2,3 Games,
 30166,Capital,Marco,Raya,Marco Raya,30166,,ML0,0,0.0,,
 sa3041559,Capital,Jonathan,Santucci,Jonathan Santucci,sa3041559,,ML0,0,0.0,,
@@ -174,7 +166,7 @@ sa3025413,Capital,Joseph,Sullivan,Joseph Sullivan,sa3025413,,ML0,0,0.0,,
 25327,Capital,Abner,Uribe,Abner Uribe,25327,,ML3,0,0.2,,Bullpen
 27691,Capital,Louis,Varland,Louis Varland,27691,,ML3,0,0.2,,Bullpen
 20375,Capital,Greg,Weissert,Greg Weissert,20375,,ML3,0,0.2,,Bullpen
-30122,Capital,Gavin,Williams,Gavin Williams,30122,,OPT,0,0.0,,3 Starts
+30122,Capital,Gavin,Williams,Gavin Williams,30122,,O1,0,3.0,,3 Starts
 33825,Capital,Yoshinobu,Yamamoto,Yoshinobu Yamamoto,33825,,ML3,0,0.2,,3 Starts
 UNK,Cedarvale,Cap Charge,1,Cap Charge (Cedarvale),UNK,,LT,1,1.9,,
 16556,Cedarvale,Ozzie,Albies,Ozzie Albies,16556,,LT,1,4.1,Full Time,
@@ -182,13 +174,10 @@ sa3025249,Cedarvale,Billy,Amick,Billy Amick,sa3025249,,ML0,0,0.0,,
 9777,Cedarvale,Nolan,Arenado,Nolan Arenado,9777,,LT,1,12.0,Full Time,
 sa3026785,Cedarvale,Drew,Beam,Drew Beam,sa3026785,,ML0,0,0.0,,
 31635,Cedarvale,Hayden,Birdsong,Hayden Birdsong,31635,,ML2,0,0.2,,
-25961,Cedarvale,Kerry,Carpenter,Kerry Carpenter,25961,,OPT,0,0.0,6 Games,
 30085,Cedarvale,Ben,Casparius,Ben Casparius,30085,,ML1,0,0.2,,
 29573,Cedarvale,Billy,Cook,Billy Cook,29573,,ML0,0,0.0,,
-7048,Cedarvale,Fernando,Cruz,Fernando Cruz,7048,,OPT,0,0.0,,Bullpen
 27468,Cedarvale,Reid,Detmers,Reid Detmers,27468,,LT,2,1.5,,3 Starts
-23003,Cedarvale,Yainer,Diaz,Yainer Diaz,23003,,OPT,0,0.0,9 Games,
-25479,Cedarvale,Brenton,Doyle,Brenton Doyle,25479,,OPT,0,0.0,3 Games,
+23003,Cedarvale,Yainer,Diaz,Yainer Diaz,23003,,O1,0,3.0,9 Games,
 sa3030726,Cedarvale,Joseph,Dzierwa,Joseph Dzierwa,sa3030726,,ML0,0,0.0,,
 sa3024273,Cedarvale,Yhoiker,Fajardo,Yhoiker Fajardo,sa3024273,,ML0,0,0.0,,
 21746,Cedarvale,Jose,Fermin,Jose Fermin,21746,,ML1,0,0.2,9 Games,
@@ -225,7 +214,6 @@ sa3039828,Cedarvale,Ethan,Petry,Ethan Petry,sa3039828,,ML0,0,0.0,,
 sa3069203,Cedarvale,Kruz,Schoolcraft,Kruz Schoolcraft,sa3069203,,ML0,0,0.0,,
 31701,Cedarvale,Blade,Tidwell,Blade Tidwell,31701,,ML1,0,0.2,,Bullpen
 sa3024080,Cedarvale,Stharlin,Torres,Stharlin Torres,sa3024080,,ML0,0,0.0,,
-24064,Cedarvale,Ezequiel,Tovar,Ezequiel Tovar,24064,,OPT,0,0.0,Full Time,
 sa3023268,Cedarvale,Thomas,White,Thomas White,sa3023268,,ML0,0,0.0,,
 35456,Cedarvale,Trey,Yesavage,Trey Yesavage,35456,,ML1,0,0.2,,3 Starts
 29931,Cedarvale,Jacob,Young,Jacob Young,29931,,ML3,0,0.2,Full Time,
@@ -275,7 +263,7 @@ sa3020135,Cleveland,Luke,Adams,Luke Adams,sa3020135,,ML0,0,0.0,,
 sa3022567,Cleveland,Max,Anderson,Max Anderson,sa3022567,,ML0,0,0.0,,
 28824,Cleveland,Samuel,Basallo,Samuel Basallo,28824,,ML1,0,0.2,9 Games,
 22264,Cleveland,Shane,Baz,Shane Baz,22264,,ML3,0,0.2,,3 Starts
-22543,Cleveland,Taj,Bradley,Taj Bradley,22543,,OPT,0,0.0,,3 Starts
+22543,Cleveland,Taj,Bradley,Taj Bradley,22543,,O1,0,3.0,,3 Starts
 35333,Cleveland,Chase,Burns,Chase Burns,35333,,ML1,0,0.2,,3 Starts
 sa3024329,Cleveland,Juneiker,Caceres,Juneiker Caceres,sa3024329,,ML0,0,0.0,,
 27790,Cleveland,Evan,Carter,Evan Carter,27790,,ML3,0,0.2,Full Time,
@@ -334,7 +322,6 @@ sa3018421,Cleveland,Nelson,Rada,Nelson Rada,sa3018421,,ML0,0,0.0,,
 sa3043325,Cleveland,Brendan,Summerhill,Brendan Summerhill,sa3043325,,ML0,0,0.0,,
 33891,Cleveland,Zac,Thornton,Zac Thornton,33891,,ML1,0,0.2,,2 Starts
 22541,Cleveland,George,Valera,George Valera,22541,,ML0,0,0.0,,
-22184,Cleveland,Mark,Vientos,Mark Vientos,22184,,OPT,0,0.0,6 Games,
 35061,Cleveland,Ryan,Waldschmidt,Ryan Waldschmidt,35061,,ML1,0,0.2,6 Games,
 20423,Cleveland,Ryan,Walker,Ryan Walker,20423,,LT,1,0.5,,Bullpen
 31680,Cleveland,Cole,Young,Cole Young,31680,,ML2,0,0.2,Full Time,
@@ -348,7 +335,7 @@ sa3015346,Cuyahoga,Moises,Chace,Moises Chace,sa3015346,,ML0,0,0.0,,
 sa3068633,Cuyahoga,Freddy,Contreras,Freddy Contreras,sa3068633,,ML0,0,0.0,,
 sa3029303,Cuyahoga,Jake,Cook,Jake Cook,sa3029303,,ML0,0,0.0,,
 sa3015446,Cuyahoga,Yoniel,Curet,Yoniel Curet,sa3015446,,ML0,0,0.0,,
-26668,Cuyahoga,Elly,de la Cruz,Elly de la Cruz,26668,,OPT,0,0.0,Full Time,
+26668,Cuyahoga,Elly,de la Cruz,Elly de la Cruz,26668,,O1,0,3.0,Full Time,
 33666,Cuyahoga,Connelly,Early,Connelly Early,33666,,ML1,0,0.2,,2 Starts
 33390,Cuyahoga,Bryce,Eldridge,Bryce Eldridge,33390,,ML1,0,0.2,Full Time,
 sa3067320,Cuyahoga,Devin,Fitz-Gerald,Devin Fitz-Gerald,sa3067320,,ML0,0,0.0,,
@@ -389,7 +376,6 @@ sa3019386,Cuyahoga,Santiago,Suarez,Santiago Suarez,sa3019386,,ML0,0,0.0,,
 sa3021144,Cuyahoga,Carlos,Virahonda,Carlos Virahonda,sa3021144,,ML0,0,0.0,,
 sa3069259,Cuyahoga,Aaron,Watson,Aaron Watson,sa3069259,,ML0,0,0.0,,
 27581,Cuyahoga,Hayden,Wesneski,Hayden Wesneski,27581,,ML3,0,0.2,,1 Start
-27815,Cuyahoga,Jordan,Westburg,Jordan Westburg,27815,,OPT,0,0.0,,
 sa3045487,Cuyahoga,Kyson,Witherspoon,Kyson Witherspoon,sa3045487,,ML0,0,0.0,,
 UNK,Dearborn,Cap Charge,1,Cap Charge (Dearborn),UNK,,LT,1,6.0,,
 27552,Dearborn,Graham,Ashcraft,Graham Ashcraft,27552,,LT,1,0.5,,Bullpen
@@ -422,7 +408,6 @@ sa3023420,Dearborn,Josh,Knoth,Josh Knoth,sa3023420,,ML0,0,0.0,,
 30361,Dearborn,Lazaro,Montes,Lazaro Montes,30361,,ML0,0,0.0,,
 29712,Dearborn,Colson,Montgomery,Colson Montgomery,29712,,ML2,0,0.2,Full Time,
 sa3069252,Dearborn,Xavier,Neyens,Xavier Neyens,sa3069252,,ML0,0,0.0,,
-19354,Dearborn,Luke,Raley,Luke Raley,19354,,OPT,0,0.0,6 Games,
 sa3018571,Dearborn,Jefferson,Rojas,Jefferson Rojas,sa3018571,,ML0,0,0.0,,
 32051,Dearborn,Ethan,Salas,Ethan Salas,32051,,ML0,0,0.0,,
 19901,Dearborn,Gavin,Sheets,Gavin Sheets,19901,,LT,1,1.0,Full Time,
@@ -456,7 +441,6 @@ sa3031537,Durham,Patrick,Forbes,Patrick Forbes,sa3031537,,ML0,0,0.0,,
 sa3031539,Durham,Ryan,Forcucci,Ryan Forcucci,sa3031539,,ML0,0,0.0,,
 21538,Durham,Nick,Fortes,Nick Fortes,21538,,LT,1,1.6,6 Games,
 29896,Durham,Christian,Franklin,Christian Franklin,29896,,ML0,0,0.0,,
-22532,Durham,Tyler,Freeman,Tyler Freeman,22532,,OPT,0,0.0,6 Games,
 10243,Durham,Randal,Grichuk,Randal Grichuk,10243,,LT,1,0.2,6 Games,
 30250,Durham,Jaden,Hill,Jaden Hill,30250,,LT,1,0.2,,Bullpen
 33903,Durham,Brody,Hopkins,Brody Hopkins,33903,,ML0,0,0.0,,
@@ -478,17 +462,16 @@ sa3025060,Durham,Caden,Scarborough,Caden Scarborough,sa3025060,,ML0,0,0.0,,
 17677,Durham,Jeffrey,Springs,Jeffrey Springs,17677,,LT,1,0.7,,3 Starts
 16727,Durham,Brock,Stewart,Brock Stewart,16727,,LT,1,0.2,,Bullpen
 sa3043560,Durham,Devin,Taylor,Devin Taylor,sa3043560,,ML0,0,0.0,,
-22186,Durham,Brice,Turang,Brice Turang,22186,,OPT,0,0.0,Full Time,
+22186,Durham,Brice,Turang,Brice Turang,22186,,O1,0,3.0,Full Time,
 21558,Durham,Matt,Vierling,Matt Vierling,21558,,LT,1,0.3,6 Games,
 34985,Durham,JJ,Wetherholt,JJ Wetherholt,34985,,ML1,0,0.2,Full Time,
-30279,Durham,Bryan,Woo,Bryan Woo,30279,,OPT,0,0.0,,3 Starts
+30279,Durham,Bryan,Woo,Bryan Woo,30279,,O1,0,3.0,,3 Starts
 24494,Durham,Simeon,Woods Richardson,Simeon Woods Richardson,24494,,ML3,0,0.2,,1 Start
 31204,Durham,Justin,Wrobleski,Justin Wrobleski,31204,,ML2,0,0.2,,3 Starts
 sa3069254,Durham,Jordan,Yost,Jordan Yost,sa3069254,,ML0,0,0.0,,
 27819,Durham,Brandon,Young,Brandon Young,27819,,LT,1,0.2,,3 Starts
 15094,Durham,Rob,Zastryzny,Rob Zastryzny,15094,,LT,1,0.2,,
 23772,Havana,Wilyer,Abreu,Wilyer Abreu,23772,,ML3,0,0.2,Full Time,
-19864,Havana,Riley,Adams,Riley Adams,19864,,OPT,0,0.0,,
 sa3015802,Havana,Jadher,Areinamo,Jadher Areinamo,sa3015802,,ML0,0,0.0,,
 16990,Havana,Tanner,Banks,Tanner Banks,16990,,LT,1,0.3,,Bullpen
 31959,Havana,Jake,Bennett,Jake Bennett,31959,,ML1,0,0.2,,2 Starts
@@ -503,26 +486,22 @@ sa3067682,Havana,Wilfri,De La Cruz,Wilfri De La Cruz,sa3067682,,ML0,0,0.0,,
 sa3068089,California,Sadbiel,Delzine,Sadbiel Delzine,sa3068089,,ML0,0,0.0,,
 sa3067421,Havana,Ethan,Dorchies,Ethan Dorchies,sa3067421,,ML0,0,0.0,,
 27814,Havana,Shane,Drohan,Shane Drohan,27814,,ML1,0,0.2,,2 Starts
-sa3031104,Havana,Anthony,Eyanson,Anthony Eyanson,sa3031104,,ML0,0,0.0,,
+sa3031104,California,Anthony,Eyanson,Anthony Eyanson,sa3031104,,ML0,0,0.0,,
 sa3075075,Havana,Albert,Fermin,Albert Fermin,sa3075075,,ML0,0,0.0,,
 21479,Havana,Nico,Hoerner,Nico Hoerner,21479,,LT,2,8.0,Full Time,
 31437,Havana,Jace,Jung,Jace Jung,31437,,ML0,0,0.0,,
 31776,Havana,Orion,Kerkering,Orion Kerkering,31776,,ML3,0,0.2,,Bullpen
 24610,Havana,Steven,Kwan,Steven Kwan,24610,,O2,0,5.0,Full Time,
-22294,Havana,Matthew,Liberatore,Matthew Liberatore,22294,,OPT,0,0.0,,3 Starts
-28036,Havana,Luke,Little,Luke Little,28036,,ML1,0,0.2,,
-26517,Havana,Noelvi,Marte,Noelvi Marte,26517,,ML3,0,0.2,3 Games,
 26540,Havana,Angel,Martinez,Angel Martinez,26540,,ML3,0,0.2,Full Time,
 33826,Havana,Yuki,Matsui,Yuki Matsui,33826,,ML3,0,0.2,,Bullpen
 29668,Havana,Marcelo,Mayer,Marcelo Mayer,29668,,ML1,0,0.2,3 Games,
-22664,Havana,Gabriel,Moreno,Gabriel Moreno,22664,,OPT,0,0.0,Full Time,
+22664,Havana,Gabriel,Moreno,Gabriel Moreno,22664,,O1,0,3.0,Full Time,
 31616,Havana,David,Morgan,David Morgan,31616,,LT,2,0.7,,Bullpen
 19352,Havana,Sean,Murphy,Sean Murphy,19352,,LT,2,2.5,,
-21636,Havana,Jeremy,Pena,Jeremy Pena,21636,,O2,0,5.0,Full Time,
+21636,California,Jeremy,Pena,Jeremy Pena,21636,,O2,0,5.0,Full Time,
 29576,Havana,Ben,Rice,Ben Rice,29576,,ML3,0,0.2,Full Time,
 sa3067705,Havana,Harold,Rivas,Harold Rivas,sa3067705,,ML0,0,0.0,,
 31743,Havana,David,Sandlin,David Sandlin,31743,,ML0,0,0.0,,
-23565,Havana,Davis,Schneider,Davis Schneider,23565,,ML3,0,0.2,3 Games,
 25648,Havana,Justin,Slaten,Justin Slaten,25648,,ML3,0,0.2,,Bullpen
 17277,Havana,Ranger,Suarez,Ranger Suarez,17277,,LT,1,8.0,,3 Starts
 31967,Havana,Drew,Thorpe,Drew Thorpe,31967,,ML0,0,0.0,,
@@ -551,7 +530,6 @@ sa3021567,Hollywood,Marlon,Nieves,Marlon Nieves,sa3021567,,ML0,0,0.0,,
 27676,Hollywood,Vinnie,Pasquantino,Vinnie Pasquantino,27676,,O2,0,5.0,Full Time,
 31363,Hollywood,Graham,Pauley,Graham Pauley,31363,,ML2,0,0.2,3 Games,
 sa3024107,Hollywood,Jorge,Quintana,Jorge Quintana,sa3024107,,ML0,0,0.0,,
-21846,Hollywood,Cole,Ragans,Cole Ragans,21846,,OPT,0,0.0,,
 11486,Hollywood,Robbie,Ray,Robbie Ray,11486,,LT,2,0.7,,3 Starts
 sa3024305,Hollywood,Yandel,Ricardo,Yandel Ricardo,sa3024305,,ML0,0,0.0,,
 23697,Hollywood,Julio,Rodriguez,Julio Rodriguez,23697,,O2,0,5.0,Full Time,
@@ -620,7 +598,6 @@ sa3069271,Lake Erie,Kaleb,Wing,Kaleb Wing,sa3069271,,ML0,0,0.0,,
 sa3023764,New Hampshire,Enddy,Azocar,Enddy Azocar,sa3023764,,ML0,0,0.0,,
 sa3018507,New Hampshire,Jesus,Baez,Jesus Baez,sa3018507,,ML0,0,0.0,,
 28820,New Hampshire,Moises,Ballesteros,Moises Ballesteros,28820,,ML1,0,0.2,9 Games,
-26123,New Hampshire,Brett,Baty,Brett Baty,26123,,OPT,0,0.0,Full Time,
 sa3069151,New Hampshire,Nick,Becker,Nick Becker,sa3069151,,ML0,0,0.0,,
 sa3075074,New Hampshire,Fabricio,Blanco,Fabricio Blanco,sa3075074,,ML0,0,0.0,,
 sa3019722,New Hampshire,Tony,Blanco Jr.,Tony Blanco Jr.,sa3019722,,ML0,0,0.0,,
@@ -674,7 +651,6 @@ sa3069251,New Hampshire,Daniel,Pierce,Daniel Pierce,sa3069251,,ML0,0,0.0,,
 sa3075054,New Hampshire,Santiago,Solarte,Santiago Solarte,sa3075054,,ML0,0,0.0,,
 27707,New Hampshire,Mitch,Spence,Mitch Spence,27707,,ML2,0,0.2,,
 sa3022612,New Hampshire,Sammy,Stafura,Sammy Stafura,sa3022612,,ML0,0,0.0,,
-27498,New Hampshire,Spencer,Strider,Spencer Strider,27498,,OPT,0,0.0,,
 sa3066458,New Hampshire,Diego,Tornes,Diego Tornes,sa3066458,,ML0,0,0.0,,
 sa3022817,New Hampshire,George,Wolkow,George Wolkow,sa3022817,,ML0,0,0.0,,
 30031,North Dallas,Julian,Aguiar,Julian Aguiar,30031,,ML0,0,0.0,,
@@ -716,7 +692,6 @@ sa3022602,North Dallas,RJ,Schreck,RJ Schreck,sa3022602,,ML0,0,0.0,,
 29036,North Dallas,Miguel,Ullola,Miguel Ullola,29036,,ML0,0,0.0,,
 18413,North Dallas,Jose,Urquidy,Jose Urquidy,18413,,LT,1,0.2,,
 29634,North Dallas,Will,Wagner,Will Wagner,29634,,ML0,0,0.0,,
-26466,North Dallas,Matt,Wallner,Matt Wallner,26466,,OPT,0,0.0,,
 sa3025592,North Dallas,Will,Watson,Will Watson,sa3025592,,ML0,0,0.0,,
 16977,North Dallas,Trevor,Williams,Trevor Williams,16977,,LT,1,0.2,,
 22113,North Dallas,Cole,Winn,Cole Winn,22113,,LT,1,0.5,,Bullpen
@@ -778,7 +753,6 @@ sa3025202,Onett,Fenwick,Trimble,Fenwick Trimble,sa3025202,,ML0,0,0.0,,
 27770,Onett,Zac,Veen,Zac Veen,27770,,ML0,0,0.0,,
 20505,Onett,Drew,Waters,Drew Waters,20505,,ML2,0,0.2,,
 sa3069275,Onett,Aidan,West,Aidan West,sa3069275,,ML0,0,0.0,,
-31837,Onett,Masataka,Yoshida,Masataka Yoshida,31837,,OPT,0,0.0,6 Games,
 sa3022562,PEI,Kemp,Alderman,Kemp Alderman,sa3022562,,ML0,0,0.0,,
 15130,PEI,Drew,Anderson,Drew Anderson,15130,,ML1,0,0.2,,1 Start
 29596,PEI,Joshua,Baez,Joshua Baez,29596,,ML0,0,0.0,,
@@ -797,7 +771,6 @@ sa3022864,PEI,Jonathon,Long,Jonathon Long,sa3022864,,ML0,0,0.0,,
 21448,PEI,Davis,Martin,Davis Martin,21448,,LT,1,1.0,,3 Starts
 sa3019859,PEI,Ivan,Melendez,Ivan Melendez,sa3019859,,ML0,0,0.0,,
 26374,PEI,Kameron,Misner,Kameron Misner,26374,,ML1,0,0.2,,
-19956,PEI,Mickey,Moniak,Mickey Moniak,19956,,OPT,0,0.0,Full Time,
 29770,PEI,Mason,Montgomery,Mason Montgomery,29770,,ML2,0,0.2,,Bullpen
 12970,PEI,Joe,Musgrove,Joe Musgrove,12970,,LT,1,2.2,,
 21454,PEI,Lars,Nootbaar,Lars Nootbaar,21454,,LT,3,3.7,6 Games,
@@ -811,16 +784,13 @@ sa3021330,PEI,Edgleen,Perez,Edgleen Perez,sa3021330,,ML0,0,0.0,,
 31564,PEI,Alan,Roden,Alan Roden,31564,,ML1,0,0.2,,
 19452,PEI,Jake,Rogers,Jake Rogers,19452,,ML3,0,0.2,3 Games,
 29423,PEI,Kendry,Rojas,Kendry Rojas,29423,,ML0,0,0.0,,
-24336,PEI,Johan,Rojas,Johan Rojas,24336,,OPT,0,0.0,,
 21894,PEI,Gregory,Santos,Gregory Santos,21894,,ML1,0,0.2,,
 32095,PEI,Cam,Schlittler,Cam Schlittler,32095,,ML2,0,0.2,,3 Starts
 30107,PEI,Christian,Scott,Christian Scott,30107,,ML1,0,0.2,,3 Starts
 29960,PEI,AJ,Smith-Shawver,AJ Smith-Shawver,29960,,ML0,0,0.0,,
-22896,PEI,Lenyn,Sosa,Lenyn Sosa,22896,,OPT,0,0.0,,
 30116,PEI,Seiya,Suzuki,Seiya Suzuki,30116,,LT,2,6.6,Full Time,
 sa3023557,PEI,Travis,Sykora,Travis Sykora,sa3023557,,ML0,0,0.0,,
 29795,PEI,James,Triantos,James Triantos,29795,,ML0,0,0.0,,
-25807,PEI,Jared,Triolo,Jared Triolo,25807,,OPT,0,0.0,9 Games,
 19918,PEI,Daulton,Varsho,Daulton Varsho,19918,,LT,1,3.3,Full Time,
 13419,PEI,Christian,Walker,Christian Walker,13419,,LT,2,7.8,Full Time,
 30182,PEI,Will,Warren,Will Warren,30182,,ML2,0,0.2,,3 Starts
@@ -893,12 +863,12 @@ sa3025961,Pueblo,Wehiwa,Aloy,Wehiwa Aloy,sa3025961,,ML0,0,0.0,,
 20536,Pueblo,Vidal,Brujan,Vidal Brujan,20536,,ML2,0,0.2,,
 16258,Pueblo,Aaron,Bummer,Aaron Bummer,16258,,LT,2,0.5,,
 22275,Pueblo,Jake,Burger,Jake Burger,22275,,LT,1,2.5,Full Time,
-27615,Pueblo,Alec,Burleson,Alec Burleson,27615,,OPT,0,0.0,Full Time,
+27615,Pueblo,Alec,Burleson,Alec Burleson,27615,,O1,0,3.0,Full Time,
 19361,Pueblo,Corbin,Burnes,Corbin Burnes,19361,,LT,1,11.8,,
 22217,Pueblo,Luis,Campusano,Luis Campusano,22217,,ML3,0,0.2,3 Games,
 31730,Pueblo,Jonathan,Cannon,Jonathan Cannon,31730,,ML2,0,0.2,,
 11737,Pueblo,Nick,Castellanos,Nick Castellanos,11737,,LT,1,0.5,,
-21711,Pueblo,Oneil,Cruz,Oneil Cruz,21711,,OPT,0,0.0,Full Time,
+21711,Pueblo,Oneil,Cruz,Oneil Cruz,21711,,O1,0,3.0,Full Time,
 30944,Pueblo,Luis,De Leon,Luis De Leon,30944,,ML0,0,0.0,,
 29271,Pueblo,Yilber,Diaz,Yilber Diaz,29271,,ML0,0,0.0,,
 21446,Pueblo,Ryan,Feltner,Ryan Feltner,21446,,ML3,0,0.2,,3 Starts
@@ -911,7 +881,6 @@ sa3025961,Pueblo,Wehiwa,Aloy,Wehiwa Aloy,sa3025961,,ML0,0,0.0,,
 sa3025526,Pueblo,Vance,Honeycutt,Vance Honeycutt,sa3025526,,ML0,0,0.0,,
 sa3025254,Pueblo,Walker,Janek,Walker Janek,sa3025254,,ML0,0,0.0,,
 25816,Pueblo,Shea,Langeliers,Shea Langeliers,25816,,O2,0,5.0,Full Time,
-20437,Pueblo,Royce,Lewis,Royce Lewis,20437,,OPT,0,0.0,Full Time,
 sa3025404,Pueblo,Caleb,Lomavita,Caleb Lomavita,sa3025404,,ML0,0,0.0,,
 15038,Pueblo,German,Marquez,German Marquez,15038,,LT,1,2.0,,1 Start
 27462,Pueblo,Austin,Martin,Austin Martin,27462,,ML3,0,0.2,9 Games,
@@ -930,9 +899,8 @@ sa3023538,Pueblo,Alejandro,Rosario,Alejandro Rosario,sa3023538,,ML0,0,0.0,,
 33850,Pueblo,Brandon,Sproat,Brandon Sproat,33850,,ML1,0,0.2,,2 Starts
 26294,Pueblo,Bryson,Stott,Bryson Stott,26294,,O2,0,5.0,Full Time,
 31441,Pueblo,Daniel,Susac,Daniel Susac,31441,,ML1,0,0.2,3 Games,
-15905,Pueblo,Luis,Torrens,Luis Torrens,15905,,OPT,0,0.0,6 Games,
 30105,Pueblo,Mike,Vasil,Mike Vasil,30105,,ML1,0,0.2,,
-26121,Rocky Mountain,Francisco,Alvarez,Francisco Alvarez,26121,,OPT,0,0.0,Full Time,
+26121,Rocky Mountain,Francisco,Alvarez,Francisco Alvarez,26121,,O1,0,3.0,Full Time,
 19612,Rocky Mountain,Bo,Bichette,Bo Bichette,19612,,LT,3,4.7,Full Time,
 19296,Rocky Mountain,Alex,Call,Alex Call,19296,,ML3,0,0.2,3 Games,
 19479,Rocky Mountain,Aaron,Civale,Aaron Civale,19479,,LT,1,2.3,,2 Starts
@@ -971,7 +939,7 @@ sa3017330,Rocky Mountain,T.J.,Rumfield,T.J. Rumfield,sa3017330,,ML0,0,0.0,,
 33279,Rocky Mountain,Tommy,Troy,Tommy Troy,33279,,ML0,0,0.0,,
 16622,Rocky Mountain,Luis,Urias,Luis Urias,16622,,LT,1,3.8,,
 26197,Rocky Mountain,Andrew,Vaughn,Andrew Vaughn,26197,,LT,3,1.4,6 Games,
-27475,Rocky Mountain,Jordan,Walker,Jordan Walker,27475,,OPT,0,0.0,Full Time,
+27475,Rocky Mountain,Jordan,Walker,Jordan Walker,27475,,O1,0,3.0,Full Time,
 22458,Rocky Mountain,Taylor,Walls,Taylor Walls,22458,,LT,1,0.5,Full Time,
 29905,Rocky Mountain,Kahlil,Watson,Kahlil Watson,29905,,ML0,0,0.0,,
 sa3023282,Rocky Mountain,Jack,Wenninger,Jack Wenninger,sa3023282,,ML0,0,0.0,,
@@ -1085,15 +1053,13 @@ sa3044483,Springfield,Landyn,Vidourek,Landyn Vidourek,sa3044483,,ML0,0,0.0,,
 sa3067677,Toronto,Kevin,Alvarez,Kevin Alvarez,sa3067677,,ML0,0,0.0,,
 31765,Toronto,Nacho,Alvarez Jr.,Nacho Alvarez Jr.,31765,,ML1,0,0.2,,
 21693,Toronto,Miguel,Amaya,Miguel Amaya,21693,,ML3,0,0.2,6 Games,
-22563,Toronto,Gabriel,Arias,Gabriel Arias,22563,2/27/2000,OPT,0,0.0,,
 19569,Toronto,David,Bednar,David Bednar,19569,,LT,1,0.5,,Bullpen
 13611,Toronto,Mookie,Betts,Mookie Betts,13611,,LT,1,14.7,Full Time,
 33168,Toronto,Jake,Bloss,Jake Bloss,33168,,ML0,0,0.0,,
 sa3024232,Toronto,Anderson,Brito,Anderson Brito,sa3024232,,ML0,0,0.0,,
-25880,Toronto,Hunter,Brown,Hunter Brown,25880,,OPT,0,0.0,,3 Starts
-25878,Toronto,Corbin,Carroll,Corbin Carroll,25878,,OPT,0,0.0,Full Time,
+25880,Toronto,Hunter,Brown,Hunter Brown,25880,,O1,0,3.0,,3 Starts
+25878,Toronto,Corbin,Carroll,Corbin Carroll,25878,,O1,0,3.0,Full Time,
 sa3068480,Toronto,Santiago,Castellanos,Santiago Castellanos,sa3068480,,ML0,0,0.0,,
-20352,Toronto,Ernie,Clement,Ernie Clement,20352,,OPT,0,0.0,Full Time,
 sa3023723,Toronto,Luis,Cova,Luis Cova,sa3023723,,ML0,0,0.0,,
 27769,Toronto,Pete,Crow-Armstrong,Pete Crow-Armstrong,27769,,ML3,0,0.2,Full Time,
 sa3025115,Toronto,Humberto,Cruz,Humberto Cruz,sa3025115,,ML0,0,0.0,,
@@ -1114,7 +1080,7 @@ sa3067123,Toronto,Johnny,King,Johnny King,sa3067123,,ML0,0,0.0,,
 19350,Toronto,Dean,Kremer,Dean Kremer,19350,,LT,1,4.0,,2 Starts
 30675,Toronto,Luis,Lara,Luis Lara,30675,,ML1,0,0.2,3 Games,
 sa3024583,Toronto,Esteban,Mejia,Esteban Mejia,sa3024583,,ML0,0,0.0,,
-29837,Toronto,Bryce,Miller,Bryce Miller,29837,,OPT,0,0.0,,3 Starts
+29837,Toronto,Bryce,Miller,Bryce Miller,29837,,O1,0,3.0,,3 Starts
 sa3018580,Toronto,Franyerber,Montilla,Franyerber Montilla,sa3018580,,ML0,0,0.0,,
 sa3023887,Toronto,Emil,Morales,Emil Morales,sa3023887,,ML0,0,0.0,,
 sa3023925,Toronto,Yairo,Padilla,Yairo Padilla,sa3023925,,ML0,0,0.0,,
@@ -1156,7 +1122,7 @@ sa3067070,Westwood,Dasan,Hill,Dasan Hill,sa3067070,,ML0,0,0.0,,
 31853,Westwood,Cooper,Hjerpe,Cooper Hjerpe,31853,,ML0,0,0.0,,
 27477,Westwood,Bryce,Jarvis,Bryce Jarvis,27477,,ML1,0,0.2,,
 sa3067384,Westwood,Dylan,Jordan,Dylan Jordan,sa3067384,,ML0,0,0.0,,
-26299,Westwood,Josh,Jung,Josh Jung,26299,,OPT,0,0.0,Full Time,
+26299,Westwood,Josh,Jung,Josh Jung,26299,,O1,0,3.0,Full Time,
 35094,Westwood,Sean,Keys,Sean Keys,35094,,ML0,0,0.0,,
 30146,Westwood,Jack,Leiter,Jack Leiter,30146,,ML2,0,0.2,,2 Starts
 sa3066457,Westwood,Nick,Montgomery,Nick Montgomery,sa3066457,,ML0,0,0.0,,
@@ -1169,7 +1135,7 @@ sa3066663,Westwood,Eddie,Rynders,Eddie Rynders,sa3066663,,ML0,0,0.0,,
 31912,Westwood,Chandler,Simpson,Chandler Simpson,31912,,ML2,0,0.2,Full Time,
 sa3067255,Westwood,Brady,Smith,Brady Smith,sa3067255,,ML0,0,0.0,,
 sa3025611,Westwood,Trey,Snyder,Trey Snyder,sa3025611,,ML0,0,0.0,,
-18383,Westwood,Michael,Soroka,Michael Soroka,18383,,OPT,0,0.0,,3 Starts
+18383,Westwood,Michael,Soroka,Michael Soroka,18383,,O1,0,3.0,,3 Starts
 29575,Westwood,Trey,Sweeney,Trey Sweeney,29575,,ML1,0,0.2,,
 17027,Westwood,Alex,Verdugo,Alex Verdugo,17027,,LT,1,0.7,,
 30038,Westwood,Carson,Williams,Carson Williams,30038,,ML0,0,0.0,,
